@@ -2,9 +2,9 @@
 History
 *******
 
-The History editor lists the undo steps of the open puppet.  Every change that you make is a step, and the list shows them in order, with the step you are at highlighted.  You can click any step to go straight back, or forward, to it.
+The History editor lists the undo steps of the open puppet in order.  Click any step to go back or forward to it.
 
-The history belongs to the session.  It is not saved with the puppet file, and a puppet file that you open starts with a history of one step.  See :doc:`/files/uma`.
+The history is not saved into the puppet file.  A puppet file that you open starts with a single step.
 
 .. admonition:: Screenshot needed
 	:class: screenshot-needed
@@ -18,22 +18,20 @@ The history belongs to the session.  It is not saved with the puppet file, and a
 Reading the List
 ================
 
-The oldest step is at the top.  The first one, ``Open``, is the puppet as it was when you opened it.  Each row after it has the name of what you did, such as ``Move Vertices`` or ``Insert Keyframe``.  See `Step Label Reference`_.
+The oldest step is at the top.  The first step, ``Open``, is the puppet as it was when opened.  Each step after it is named for the operation, such as ``Move Vertices`` or ``Insert Keyframe``.  See `Step Label Reference`_.
 
-* The **current step** is the row with the colored band.  It is what you see in the other editors.
-* The steps **below** it are dimmed.  They are steps you took back, and can do again.
-* A **dot** at the right end of a row marks the step that was saved last.  The title of the window shows a ``*`` when you are at any other step.
+* **Current step** - The highlighted row.
+* **Undone steps** - The dimmed rows below the current step.  They can be redone.
+* **Saved step** - Marked with a dot at the right end of the row.  The window title shows a ``*`` when you are at any other step.
 
-Doing something new while you are at an earlier step throws the dimmed steps away, so the history is a straight line with no branches.
-
-A long list scrolls so that the current step stays in view when you undo or redo from the keyboard.
+Making a change while at an earlier step discards the undone steps.
 
 Jumping to a Step
 =================
 
-Click a row to go to that step.  Umamo undoes or redoes as many steps as it takes, in one move.  The puppet, the selection, and the mode are as they were then.  Click a dimmed row to go forward again.
+Click a row to go to that step.  The puppet, the selection, and the mode are restored to what they were at that step.  Click a dimmed row to go forward again.
 
-A jump ends the operation strip, because it belongs to the newest step only.  See :doc:`/interface/operation_strip`.
+Jumping to a step closes the operation strip.  See :doc:`/interface/operation_strip`.
 
 Undo and Redo
 =============
@@ -47,7 +45,7 @@ Undo
 	:Menu: :menuselection:`Edit --> Undo`
 	:Shortcut: :kbd:`Ctrl-Z`
 
-Goes back one step.  The menu entry is greyed out when there is nothing to go back to.
+Goes back one step.
 
 Redo
 ----
@@ -58,21 +56,19 @@ Redo
 	:Menu: :menuselection:`Edit --> Redo`
 	:Shortcut: :kbd:`Ctrl-Shift-Z`
 
-Goes forward one step, to a step that you took back.  The Cubism keymap also binds :kbd:`Ctrl-Y`.  Greyed out when there is nothing to do again.
-
-Undoing a step does not mean that the puppet file is unchanged.  The ``*`` in the title goes away only when you are back at the step that was saved.
+Goes forward one step.  The Cubism keymap also binds :kbd:`Ctrl-Y`.
 
 History Steps Setting
 =====================
 
-The number of steps that Umamo keeps is a setting, :guilabel:`History Steps` in the :guilabel:`Interface` category of :menuselection:`Edit --> Settings…`.  It is 200 by default and can be from 1 to 1000.  When the list is longer, the oldest steps are dropped as new ones are made.
+The number of steps that are kept is set by :guilabel:`History Steps` in the :guilabel:`Interface` category of :menuselection:`Edit --> Settings…`.  The default is 200 and it can be from 1 to 1000.  The oldest steps are dropped once the limit is reached.
 
-Lowering the number trims the history of the open puppet at once.  It never removes the current step or the steps that you can redo.  Steps use memory, so a low number helps a very large puppet.  See :doc:`/interface/settings` and :doc:`/troubleshooting/performance_and_memory`.
+Lowering the limit trims the history of the open puppet immediately, but never removes the current step or the steps that can be redone.  Steps use memory, so a lower limit can help with very large puppets.  See :doc:`/interface/settings` and :doc:`/troubleshooting/performance_and_memory`.
 
 Step Label Reference
 ====================
 
-The label of a step is the name of the operation, and it is the same name that the operation strip uses as its title.
+The label of a step is the name of its operation, the same name that the operation strip uses as its title.
 
 .. list-table::
 	:header-rows: 1

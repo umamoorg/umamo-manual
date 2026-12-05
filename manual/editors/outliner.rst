@@ -2,7 +2,7 @@
 Outliner
 ********
 
-The Outliner lists everything in the rig as a tree: the deformers, and the parts with the drawables and the parts inside them.  It is the place to find an object by name, to select it, to hide it or make it unselectable, to rename it, to delete it, and to move it to another parent.
+The Outliner lists everything in the rig as a tree.  Use it to find, select, hide, rename, delete, and reparent objects.
 
 .. admonition:: Screenshot needed
 	:class: screenshot-needed
@@ -16,76 +16,76 @@ The Outliner lists everything in the rig as a tree: the deformers, and the parts
 The Tree
 ========
 
-There is one root, :guilabel:`Puppet`, and everything is under it.
+Everything is under a single root, :guilabel:`Puppet`.
 
-* The :guilabel:`Armature` comes first.  It holds the deformers, nested the way the rig nests them: a deformer is inside the deformer that is its parent.  The Armature is there even when the rig has no deformers.
-* The **parts** follow, with any drawables that sit at the top level, in the order of the rig.  Each part lists its drawables and the parts inside it, in their order.
+* The :guilabel:`Armature` comes first and holds the deformers, each nested inside its parent deformer.
+* The **parts** and top level drawables follow in rig order.  Each part lists the drawables and parts inside it.
 
-Each row has an arrow to open or close it, a small icon for what it is, and its name.  Only the root is open at first.  A closed part that has a selected object somewhere inside it is marked, so that you can tell where the selection is.
+Only the root is open at first.  A closed row that has a selected object somewhere inside it is marked.
 
-When you select an object somewhere else, such as by clicking it in the 2D Viewport, the Outliner opens the branches above its row and scrolls to it.  A click in the Outliner itself never scrolls the list.
+Selecting an object in another editor opens the branches above its row and scrolls to it.
 
-Which branches are open, which kinds of rows and which columns are shown, belong to the area and are saved in the puppet file.  See :doc:`/files/uma`.
+The open branches, row filters, and shown columns are saved into the puppet file.
 
 Header
 ======
 
-The header of an Outliner has a search field in the middle and a filter button at the right end.  Neither shows without an open puppet.
+The header has a search field in the middle and a filter button at the right end.  They only appear while a puppet is open.
 
 Search
 ------
 
-Type part of a name to see only the rows that match, with the branches above them.  The match ignores upper and lower case.  Every branch opens while a search is on, so a match is never hidden in a closed branch, and the arrows do nothing until the search is cleared.
+Shows only the rows whose name contains the search text, ignoring case, along with the branches above them.  Every branch is held open while searching.
 
-If you clicked a row among the results, clearing the search brings the tree back with that row in view.  The search text is not saved with the puppet file, so the file always reopens to the whole tree.
+If a row was clicked in the results, clearing the search scrolls the tree to that row.  The search text is not saved into the puppet file.
 
 Filters
 -------
 
-The filter button opens a list with two groups.
+The filter button opens a list with two groups:
 
 :guilabel:`Restriction Toggles`
-	Two buttons, :guilabel:`Selectable Column` and :guilabel:`Visibility Column`.  A lit button shows that column on every row.  Hide a column you do not use to give the names more room.
+	The :guilabel:`Selectable Column` and :guilabel:`Visibility Column` buttons show or hide those columns.
 
 :guilabel:`Filters`
-	Three checkboxes, :guilabel:`Parts`, :guilabel:`Drawables`, and :guilabel:`Deformers`, for the kinds of rows that are listed.  Turn off :guilabel:`Drawables` to see only the structure.  Turning off :guilabel:`Parts` does not hide their drawables: they are listed directly under the root, as if there were no parts.
+	The :guilabel:`Parts`, :guilabel:`Drawables`, and :guilabel:`Deformers` checkboxes choose which kinds of rows are listed.  With :guilabel:`Parts` off, drawables are listed directly under the root.
 
-The button shows a different glyph while any of the three kinds is turned off.
+The button's icon changes while any kind of row is hidden.
 
 Selecting Rows
 ==============
 
-Click a row to select its object.  The selection is shared with the other editors, so the object is selected in the 2D Viewport too.  An object that cannot be selected in the viewport can still be selected here.
+The selection is shared with the other editors.  An object that is not selectable in the viewport can still be selected here.
 
-* **Click** selects the row and clears the rest.
-* :kbd:`Ctrl`-click (:kbd:`Cmd` on macOS) adds the row to the selection, or removes it if it is selected.
-* :kbd:`Shift`-click selects every visible row from the active one to the clicked one, and adds them to the selection.  Rows that a search or a filter hides are not in the run.
+* **Click** - Selects the row and clears the rest.
+* :kbd:`Ctrl`-click (:kbd:`Cmd` on macOS) - Adds the row to the selection or removes it.
+* :kbd:`Shift`-click - Adds every visible row from the active row to the clicked row.
 
-The last row you clicked is the active one.  The status bar shows its name.  See :doc:`/interface/status_bar`.  The Armature and the root have no object and cannot be selected.
+The last clicked row is the active one and its name is shown on the status bar.  The root and the Armature cannot be selected.
 
-A click is also how a field of the Properties editor takes its pick, when you have armed it to choose a parent from the Outliner.  The row is then given to the field, and the selection stays as it was.  See :doc:`/editors/properties/object_tab`.
+When a field in the Properties editor is waiting for you to pick a parent, clicking a row gives it to the field instead of selecting it.  See :doc:`/editors/properties/object_tab`.
 
 Visibility and Selectability Columns
 ====================================
 
-Two columns of small icons are at the right end of each row, the pointer first and the eye after it.
+Two columns of icons are at the right end of each row:
 
-* The **pointer** column says whether the object can be selected in the viewport.  Click it to switch it.  An object that cannot be selected is skipped by clicks and boxes in the 2D Viewport.  Parts, drawables, and deformers all have a pointer.
-* The **eye** column says whether the object is shown.  Click it to hide or show it.  The eye is struck through while the object is hidden.  Parts and drawables have an eye.  Deformers do not.
+* **Pointer** - Whether the object can be selected in the 2D Viewport.  Parts, drawables, and deformers have this.
+* **Eye** - Whether the object is shown.  Only parts and drawables have this.
 
-Clicking an icon changes the flag and does not select the row.  :kbd:`Shift`-click an icon to set the row and everything under it to one value, the opposite of the clicked row's, so that a mixed branch ends up the same.  Each change is one undo step, and it is saved with the puppet file.
+Click an icon to toggle it.  :kbd:`Shift`-click to apply the change to the row and everything under it.
 
-Hiding a part hides everything inside it in the viewport, whatever the eye of each of them says.  Only the part's own row is dimmed.  See :doc:`/modeling/parts_and_drawables`.
+Hiding a part hides everything inside it regardless of their own visibility.  See :doc:`/modeling/parts_and_drawables`.
 
 Renaming
 ========
 
-Double-click the name of a row to rename it in place.  The whole name is selected, so typing replaces it.  :kbd:`Enter`, or a click anywhere else, keeps the new name, and :kbd:`Escape` goes back to the old one.  Spaces at the start and the end are removed, and a blank name keeps the old name.  The ID of the object does not change when you rename it.  Rename is also in the row menu.
+Double-click the name of a row, or choose :guilabel:`Rename` in the row menu, to rename it in place.  Press :kbd:`Enter` or click elsewhere to confirm and :kbd:`Escape` to cancel.  A blank name is ignored.  Renaming does not change the ID of the object.
 
 Row Menu
 ========
 
-Right-click a row for its menu.  A right-click does not select the row, and the entries that change a flag, rename, or delete work on the row you clicked.
+Right-click a row to open its menu.  Right-clicking does not select the row.
 
 .. admonition:: Screenshot needed
 	:class: screenshot-needed
@@ -99,7 +99,7 @@ Right-click a row for its menu.  A right-click does not select the row, and the 
 Select Hierarchy
 ----------------
 
-Selects the row and everything under it: a part with all the drawables and parts inside it, or a deformer with all the deformers nested in it.  The drawables that a deformer moves are not included, because the Outliner lists them under their parts.  It replaces the selection, and the row becomes the active one.  :guilabel:`Select Hierarchy` is in the command palette too, where it expands the current selection in the same way.
+Selects the row and everything under it, replacing the selection.  For a deformer this is its nested deformers, not the drawables that it deforms.  Also available in the command palette, where it expands the current selection.
 
 Toggle Visibility
 -----------------
@@ -110,17 +110,12 @@ Toggle Visibility
 	:Menu: Outliner row menu
 	:Shortcut: :kbd:`H`
 
-Shows or hides the object, like the eye.  Parts and drawables only.  The menu entry changes the row you clicked.  The shortcut works on the whole selection: it flips the state of the active object, and gives the same state to the rest, so a mixed selection ends up the same.
+Shows or hides a part or drawable.  The menu entry changes the clicked row.  The shortcut toggles the active object and sets the rest of the selection to match.
 
 Toggle Selectability
 --------------------
 
-Switches whether the object can be selected in the viewport, like the pointer.  It is in the menu of every row.
-
-Rename
-------
-
-Opens the inline editor on the name.
+Toggles whether the object can be selected in the viewport.
 
 Create Warp Deformer
 --------------------
@@ -131,54 +126,48 @@ Create Warp Deformer
 	:Mode: Object Mode
 	:Menu: Outliner row menu, Context menu
 
-Wraps the selection in a new warp deformer.  It takes the selected drawables that have a mesh, every drawable inside a selected part, and the selected deformers, and it leaves out whatever a selected deformer already carries.  The operation strip then adjusts the number of rows and columns and the margin.  See :doc:`/rigging/deformers` and :doc:`/interface/operation_strip`.
-
-The command works on the selection, not on the row you right-clicked, so select what you want to wrap first.  The entry is only in the menu in Object Mode, and it is dimmed when nothing in the selection can be wrapped.
+Wraps the selection in a new warp deformer.  This uses the selection, not the row that was right-clicked.  It includes selected drawables that have a mesh, every drawable inside a selected part, and selected deformers.  The rows, columns, and margin of the deformer can then be adjusted in the operation strip.  See :doc:`/rigging/deformers` and :doc:`/interface/operation_strip`.
 
 Delete
 ------
 
-Deletes the row, with no question asked.  Undo brings it back.
+Deletes the row immediately without confirmation.
 
-* Deleting a **part** keeps what is inside it, which moves up into the part's parent.
-* Deleting a **deformer** moves the deformers nested directly in it, and the drawables that it moves, to its parent, keeping them where they rest.  If one of them cannot be kept where it was, Umamo tells you in a notice, and the log lists them.
-* Deleting a **drawable** deletes the drawable.
+* **Part** - The contents of the part are kept and move up into its parent.
+* **Deformer** - The deformers and drawables directly under it move to its parent and keep their rest position.  A notice is shown if any of them could not keep its position.
+* **Drawable** - The drawable is deleted.
 
 Delete Hierarchy
 ----------------
 
-Only for parts.  Deletes the part with everything inside it.
-
-Each delete is one undo step.
+Deletes a part along with everything inside it.
 
 Drag and Drop Reparenting
 =========================
 
-Press a row and hold it for a moment to pick it up, and drag it to another row.  A faded copy of the row stays where it was, and a label with its name follows the pointer.  The place where it will land is shown before you let go.
+Press and hold a row for a moment to pick it up, then drag it to another row.  An indicator shows where it will land.  Press :kbd:`Escape` while dragging to cancel.
 
-* Over the **top third** of a part or a deformer, a line along the top edge means *before*: the row goes in front of it, under the same parent.
-* Over the **bottom third**, a line along the bottom edge means *after*.
-* Over the **middle third**, the whole row is filled, which means *into*: the row becomes the last child of it.  The destination opens afterwards so that you see the row arrive.
+* Drop on the top or bottom edge of a row to place the dragged row before or after it.
+* Drop on the middle of a part or deformer to make the dragged row its last child.
 
-A drawable cannot hold anything, so over a drawable the top half means *before* and the bottom half means *after*.  A drop onto a drawable is a way to put a part or another drawable next to it, among the parts and drawables of the same level.
-
-Parts and drawables move only among the parts, and deformers only among the deformers, so a drawable cannot be dropped on a deformer.  Set the parent deformer of a drawable in the Properties editor instead.  See :doc:`/editors/properties/object_tab`.  A move that would put a row inside itself does nothing.
-
-Press :kbd:`Escape` while you drag to cancel.  A drop is one undo step.
+Parts and drawables can only be moved among parts, and deformers among deformers.  To change the parent deformer of a drawable, use the Properties editor.  See :doc:`/editors/properties/object_tab`.
 
 Keep in Place
 =============
 
-Moving a deformer under a different parent changes the chain of deformers that moves it, and so it would move on the screen.  After such a drop, the operation strip has a :guilabel:`Keep in Place` checkbox, which is on at first.  On, the deformer stays where it rests under its new parent, with its keyed motion.  Off, it keeps its numbers and follows the new parent.  If the new chain cannot map the deformer, Umamo tells you in a notice, and the deformer is moved without its place.  See :doc:`/interface/operation_strip`.
+After a deformer is moved under a different parent, the operation strip shows a :guilabel:`Keep in Place` checkbox that is on by default.
 
-Moving a deformer in front of or behind a sibling, under the same parent, only changes the order and has no strip.  Moves among the parts change no space either.
+* **On** - The deformer keeps its rest position and its keyed motion under the new parent.
+* **Off** - The deformer keeps its values and follows the new parent.
+
+A notice is shown if the position could not be kept.  See :doc:`/interface/operation_strip`.
 
 Hover Preview and Dimmed Rows
 =============================
 
-Rest the pointer on a drawable row for a moment and a picture of its art pops up beside it, with its name.  It helps to tell ``ArtMesh12`` from ``ArtMesh13``.  A part row shows its art together, as one picture.  A deformer has none, and neither does a drawable or a part without art.
+Hover over a drawable or part row for a moment to see a preview of its art.
 
-A row is dimmed when the object is hidden, and when it is a part marked as a guide image.  A dimmed row is still there and can be selected.  See :doc:`/editors/properties/data_tab` for the guide-image setting.
+A row is dimmed when its object is hidden or when it is a part marked as a guide image.  Dimmed rows can still be selected.  See :doc:`/editors/properties/data_tab` for the guide image setting.
 
 .. seealso::
 
