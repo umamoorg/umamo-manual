@@ -2,7 +2,7 @@
 Logs
 ****
 
-The Logs editor shows the messages that Umamo writes about what it is doing: which file it opened, which export it ran, what it could not do and why.  It is for finding out what happened when something does not work as you expect.  It is also there for people who start Umamo from a shortcut and have no terminal to read the messages in.
+The Logs area shows application messages such as file operations, errors, notices, and other diagnostics.  If you're having an issue with the application this is the place to look when debugging.  The developers of Umamo will also ask you for a log export from here if you ask for help.
 
 .. admonition:: Screenshot needed
 	:class: screenshot-needed
@@ -16,38 +16,30 @@ The Logs editor shows the messages that Umamo writes about what it is doing: whi
 Reading the Log
 ===============
 
-The log lists the lines in the order they were written, oldest at the top.  A long line wraps, so it can be read whole.  Each line is colored by its severity:
+The log lists the lines in the order they were written, oldest at the top.  Each line is colored by its severity:
 
-* **Information** is dimmed.  It says what Umamo did.
-* **Warnings** are in the normal text color.  They say that something was not as expected but the work went on, such as a file that could not be read for an optional part.
-* **Errors** are in the accent color.  They say that something failed.
-
-The first lines of every session say which version of Umamo is running, on which Java and operating system, how Umamo was started, and how much memory it may use.  They are the lines to quote in a bug report.  See :doc:`/troubleshooting/reporting_bugs`.
-
-While you are at the bottom of the list, new lines scroll into view as they arrive.  Scroll up and the list stays where you put it.  An empty log says ``No log output yet``.
+* **Information** - Provides general information about an action the application performed.
+* **Warnings** - Something that is important to note, but won't stop the application from functioning.
+* **Errors** - A major error that may stop the application from functionaing properly.
 
 The editor keeps the last 2000 lines.  Older lines are dropped from the editor, but the log file of the session still has them.  See `Session Log Files`_.
 
-Two buttons are at the right end of the header.
+There are two buttons are at the right end of the header for copying and exporting the logs.
 
 Copy to Clipboard
 =================
 
-The first button copies every line in the editor to the clipboard as plain text, one line for each entry.  Paste it into a message or an issue.
-
-It copies what the editor shows.  The error lines have the short cause that follows the message, and not the full report with all of its steps.  For a crash, attach the log file instead.
+The second button from the right in the header copies every line in the editor to the clipboard as plain text.
 
 Exporting to a File
 ===================
 
-The second button, :guilabel:`Export to File…`, writes the same lines to a text file.  A file dialog asks where, and suggests the name ``umamo-log.txt``.  It writes the log as it is when you confirm the dialog.  The command is also in the command palette as :guilabel:`Export to File…`.
+The second button, :guilabel:`Export to File…`, writes the log lines to a text file.  A file dialog will appear asking where to save the log.
 
 Session Log Files
 =================
 
-Besides the editor, Umamo writes every session to a file of its own, with a time and a severity on each line, and the full report of each error.  That is the file to attach to a bug report.  The folder is opened by :menuselection:`Help --> Open Log Folder…`.  Umamo keeps the last ten sessions.  See :doc:`/getting_started/configuration` for where the folder is, and :doc:`/troubleshooting/reporting_bugs` for how to use it.
-
-The editor and the file are the same log: the editor is the latest 2000 lines of it, without the times.
+Log files are written out per application session and are regularly rotated with the last ten sessions being kept.  To see all of the log files go to :menuselection:`Help --> Open Log Folder…`.  See :doc:`/getting_started/configuration` for where the folder is and :doc:`/troubleshooting/reporting_bugs` for what to do with log files.
 
 .. seealso::
 
