@@ -14,13 +14,11 @@ The 2D Viewport shows the puppet model and is where all the primary editing inte
 Layout
 ======
 
-Surrounding the puppet the viewport has:
-
-* **The header**, a strip across the top, with the mode and the editing controls.  See `Header Controls`_.
-* **The toolbar**, a short column of tools floating at the left edge.  See `Toolbar`_.
-* **The sidebar**, floating at the right edge.  It has a thin pull tab to open it when closed.  See :doc:`/editors/viewport_2d/sidebar`.
-* **The HUD**: a chip at the top left that names the active object, a percentage at the bottom left shows the zoom level, and a badge at the top center while a transform is in progress.  See `HUD`_.
-* **The operation strip**, at the bottom left, after an operation has run.
+* **Header** - A strip across the top with the mode and the editing controls.  See `Header Controls`_.
+* **Toolbar** - A column of tools at the left edge.  See `Toolbar`_.
+* **Sidebar** - Panels at the right edge that are closed by default.  See :doc:`/editors/viewport_2d/sidebar`.
+* **HUD** - The active object at the top left, the zoom at the bottom left, and a badge at the top center during a transform.  See `HUD`_.
+* **Operation strip** - Appears at the bottom left after an operation has run.
 
 .. figure:: /images/editors/viewport_layout.png
 
@@ -29,7 +27,7 @@ Surrounding the puppet the viewport has:
 Header Controls
 ===============
 
-The header has, from left to right, the controls below.  Where there is not enough room for all of them the controls that do not fit overflow into in a menu at the end of the header.
+The controls below are listed from left to right.  If the header is too narrow, the controls that do not fit move into an overflow menu at its end.
 
 Editor Mode
 -----------
@@ -91,33 +89,33 @@ The toolbar is the short collapsible column at the left edge.  Its five buttons 
 	  - Moves the selection.
 	* - :guilabel:`Rotate Vertices`
 	  - :kbd:`R`
-	  - Turns the selection about the pivot point.
+	  - Rotates the selection around the pivot point.
 	* - :guilabel:`Scale Vertices`
 	  - :kbd:`S`
-	  - Scales the selection about the pivot point.
+	  - Scales the selection around the pivot point.
 
-The names say vertices, but in Object Mode the same three buttons move, turn, and scale whole objects, and in Pose Mode they work on lattice points.  A button is lit while its tool or transform is in progress.  See :doc:`/modeling/transforming`.
+Despite their names, the three transform buttons work on whole objects in Object Mode and on lattice points in Pose Mode.  See :doc:`/modeling/transforming`.
 
-The toolbar is shown at first.  :kbd:`T` hides it and shows it again for the area under the pointer, and :guilabel:`Show Toolbar by Default` in :doc:`/interface/settings` sets what a new area does.
+:kbd:`T` toggles the toolbar for the area under the pointer.  :guilabel:`Show Toolbar by Default` in :doc:`/interface/settings` sets whether new areas show it.
 
 Selecting in Object Mode
 ========================
 
-In Object Mode a click works on whole objects: the art of a drawable, or the lattice of a warp deformer.
+In Object Mode whole objects are selected: drawables by their art and warp deformers by their lattice.
 
-* **Click** an object to select it.  It replaces the selection.
-* **Shift-click** (or :kbd:`Ctrl`-click) adds the object, or removes it if it is selected already.
-* **Click on empty canvas** clears the selection.  With :kbd:`Shift` held it leaves the selection as it is.
-* **Alt-click** picks among objects that overlap at that spot.  When there is more than one, a list opens with the name of each object and its part in brackets.  When there is one, it is selected.
-* **Drag** a box to select the objects it encloses.  :kbd:`Shift` adds to the selection.
-* **Shift-right-click** places the 2D cursor.
+* **Click** - Selects the object and replaces the selection.
+* :kbd:`Shift`-click or :kbd:`Ctrl`-click - Adds the object to the selection or removes it.
+* **Click on empty canvas** - Clears the selection, unless :kbd:`Shift` is held.
+* :kbd:`Alt`-click - Opens a list of the objects that overlap under the pointer to choose from.
+* **Drag** - Selects the objects inside the box.  :kbd:`Shift` adds to the selection.
+* :kbd:`Shift`-right-click - Places the 2D cursor.
 
-Objects that are hidden or marked as not selectable are skipped by every one of these.  :kbd:`Escape` clears the selection in Object Mode.  :kbd:`A` selects all, and :kbd:`Ctrl-I` inverts the selection.  See :doc:`/modeling/selecting`.
+Objects that are hidden or not selectable are skipped.  :kbd:`A` selects all, :kbd:`Ctrl-I` inverts the selection, and :kbd:`Escape` clears it.  See :doc:`/modeling/selecting`.
 
 Context Menu
 ============
 
-A right-click on the viewport, when no gesture is in progress, opens a menu of the common commands of the mode, each with its shortcut.  A menu entry that cannot be used right now is greyed out.  Entries that open a pie show its choices as a submenu.
+Right-click in the viewport to open a menu of common commands for the current mode.  Entries that open a pie show its choices as a submenu.
 
 .. figure:: /images/editors/viewport_context_menu.png
 
@@ -131,47 +129,45 @@ Object Mode
 Edit Mode
 ---------
 
-:guilabel:`Merge Vertices` (a submenu), :guilabel:`Connect Vertices`, :guilabel:`Duplicate`, :guilabel:`Select All`, :guilabel:`Invert Selection`, :guilabel:`Select Linked`, :guilabel:`Snap`, :guilabel:`Generate Mesh from Art`, :guilabel:`Generate Quad Mesh`, :guilabel:`Subdivide Lattice`, and :guilabel:`Frame Selected`.
+:guilabel:`Merge Vertices`, :guilabel:`Connect Vertices`, :guilabel:`Duplicate`, :guilabel:`Select All`, :guilabel:`Invert Selection`, :guilabel:`Select Linked`, :guilabel:`Snap`, :guilabel:`Generate Mesh from Art`, :guilabel:`Generate Quad Mesh`, :guilabel:`Subdivide Lattice`, and :guilabel:`Frame Selected`.
 
 Pose Mode
 ---------
 
-:guilabel:`Insert Keyframe`, :guilabel:`Delete Keyframe`, :guilabel:`Insert Key by Type` (a submenu), :guilabel:`Clear Pose Edits`, :guilabel:`Select All`, :guilabel:`Invert Selection`, :guilabel:`Snap`, and :guilabel:`Frame Selected`.
+:guilabel:`Insert Keyframe`, :guilabel:`Delete Keyframe`, :guilabel:`Insert Key by Type`, :guilabel:`Clear Pose Edits`, :guilabel:`Select All`, :guilabel:`Invert Selection`, :guilabel:`Snap`, and :guilabel:`Frame Selected`.
 
-Rip and Vertex Slide are not in the menu, because they depend on where the pointer is, and from a menu the pointer is on the menu.
+Rip and Vertex Slide are not in the menu because they depend on the position of the pointer.
 
 Pie Menus
 =========
 
-Four pies open over the viewport: Pivot Point on :kbd:`Period`, Snap on :kbd:`Shift-S`, Merge on :kbd:`M` in Edit Mode, and Insert Key on :kbd:`K` in Pose Mode.  They open under the pointer and pick by direction.  See :doc:`/interface/pie_menus`.
+Four pie menus open in the viewport: Pivot Point on :kbd:`Period`, Snap on :kbd:`Shift-S`, Merge on :kbd:`M` in Edit Mode, and Insert Key on :kbd:`K` in Pose Mode.  See :doc:`/interface/pie_menus`.
 
 HUD
 ===
 
-The text and chips drawn over the viewport do not take clicks.
+* **Active object** - At the top left.  Shows the active drawable as ``Part | Name`` with its parent deformer below it.  For a warp deformer it shows the deformer, its part, and its parent deformer.
+* **Zoom** - At the bottom left, as a percentage.
+* **Operator badge** - At the top center during a transform.  Shows the transform, the locked axis if any, and whether proportional editing is in use.
 
-* The **active object chip**, at the top left, names the active drawable with its part, as ``Part | Name``, and the deformer that is its parent below it.  For an active warp deformer it names the deformer, its part, and its parent deformer.  The names are shown as they are in the puppet.
-* The **zoom readout**, at the bottom left, is the zoom as a percentage.  100% is one pixel of the canvas for each pixel of the screen.
-* The **operator badge**, at the top center, shows while a transform is in progress, in the area where it started.  It names the transform, the axis if one is locked with :kbd:`X` or :kbd:`Z`, and the proportional editing in use.
-
-The chip and the readout belong to the General Information overlay.  The badge is feedback, and always shows.
+The active object and zoom can be hidden with the :guilabel:`General Information` overlay.  The badge is always shown.
 
 The 2D Cursor
 =============
 
-The 2D cursor is a marker on the canvas.  The :guilabel:`2D Cursor` pivot turns about it, and the snap commands move things to it and it to things.  It is not drawn until it is placed, and an unplaced cursor counts as being at the world origin.
+The 2D cursor is a marker on the canvas that can be used as a pivot and as a snapping target.  Until it is placed it is not drawn and is treated as being at the world origin.
 
-You place it with :kbd:`Shift`-right-click, with the cursor entries of the Snap menu or pie, or by typing its position in the :guilabel:`View` tab of the sidebar.  Moving it is not an undo step.  The overlay can hide it without removing it.  See :doc:`/editors/viewport_2d/sidebar`.
+To place it, use :kbd:`Shift`-right-click, the cursor entries of the Snap menu, or the :guilabel:`View` tab of the sidebar.  Moving the cursor is not recorded in the undo history.  See :doc:`/editors/viewport_2d/sidebar`.
 
 Operation Strip
 ===============
 
-After an operation, such as a grab, a merge, or a mesh generation, its settings appear in a small card at the bottom left of the viewport.  See :doc:`/interface/operation_strip`.
+After an operation such as a grab, a merge, or a mesh generation, its settings appear at the bottom left of the viewport.  See :doc:`/interface/operation_strip`.
 
 Editor Shortcuts
 ================
 
-These are the shortcuts of the default keymap that work over the 2D Viewport.  The commands for a mode do nothing in the others.
+These are the shortcuts of the default keymap for the 2D Viewport.  The full lists for all three keymaps are in :doc:`/appendices/default_shortcuts`.
 
 .. list-table::
 	:header-rows: 1
@@ -212,8 +208,6 @@ These are the shortcuts of the default keymap that work over the 2D Viewport.  T
 	  - Toggle Overlays
 	* - :kbd:`Ctrl-0`, :kbd:`Home`, :kbd:`NumpadDecimal`, :kbd:`Ctrl-1`
 	  - Fit View, Frame All, Frame Selected, Actual Size
-
-The full lists, for all three keymaps, are in :doc:`/appendices/default_shortcuts`.
 
 .. seealso::
 
