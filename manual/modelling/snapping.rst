@@ -17,7 +17,7 @@ There are eight snaps for the 2D Viewport and seven for the UV Editor.  The Snap
 	:Show: The Snap pie open over a model in the 2D Viewport, with the eight choices around it.
 	:Setup: Open a model, enter Edit Mode, select a few vertices, and press Shift-S with the pointer over the viewport.
 	:Crop: The pie and the model around it.
-	:Save as: ``images/modeling/snap_pie.png``
+	:Save as: ``images/modelling/snap_pie.png``
 	:Caption: The Snap pie in the 2D Viewport.
 
 2D Viewport Snap
@@ -47,7 +47,7 @@ The snaps over the 2D Viewport are in two kinds.  Four move the 2D cursor, and f
 	* - :guilabel:`Selection to Active`
 	  - Moves the selection onto the active element.  With no active element nothing happens.
 
-In **Object Mode** an object is placed by its center, so the selection snaps move each selected object so that its center, or, for the Keep Offset form, the middle of all the centers, goes to the place.  As with any move of an object, they work only at the default pose.  See :doc:`/modeling/transforming`.
+In **Object Mode** an object is placed by its center, so the selection snaps move each selected object so that its center, or, for the Keep Offset form, the middle of all the centers, goes to the place.  As with any move of an object, they work only at the default pose.  See :doc:`/modelling/transforming`.
 
 In **Edit Mode** and **Pose Mode** the snaps work on the points of the selection: the vertices of the meshes, or the points of the lattice.  Whatever the select mode, an edge or a face counts as the vertices it covers.
 
@@ -108,6 +108,6 @@ Current Limitations
 .. seealso::
 
 	* :doc:`/interface/pie_menus`
-	* :doc:`/modeling/transforming`
+	* :doc:`/modelling/transforming`
 	* :doc:`/editors/viewport_2d/overlays`
 	* :doc:`/editors/uv_editor/editing`

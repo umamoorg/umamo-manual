@@ -121,7 +121,7 @@ Most of these appear by the pointer, because they explain why a gesture did noth
 	* - Parameter deleted.  *N* object(s) now look different at the default pose.
 	  - A parameter was deleted, and what it drove collapsed to its look at the default.  Undo if that was not what you meant.
 	* - Merge needs two or more selected vertices (vertex mode).  Connect needs exactly two selected vertices (vertex mode).
-	  - Select the vertices first, in vertex select mode.  See :doc:`/modeling/meshes`.
+	  - Select the vertices first, in vertex select mode.  See :doc:`/modelling/meshes`.
 	* - Can't connect: The cut crosses nothing, or the geometry is degenerate.
 	  - The two vertices cannot be joined by an edge that crosses a face.
 	* - Nothing to rip here: The selection has no fan to split.
@@ -141,7 +141,7 @@ Most of these appear by the pointer, because they explain why a gesture did noth
 	* - *name* was moved to its new parent but could not keep its place: The new deformers could not map its position.  *N* object(s) were moved to their new parent but could not keep their place: The new deformers could not map their positions.
 	  - Keep in Place could not hold the object where it was under its new parent.  Move it by hand.
 	* - Proportional editing on.  Proportional editing off.  Proportional editing: Connected only.  Proportional editing: All within radius.
-	  - Confirmations of a toggle.  See :doc:`/modeling/proportional_editing`.
+	  - Confirmations of a toggle.  See :doc:`/modelling/proportional_editing`.
 	* - The selection has no editable UVs.  Nothing is selected to mirror.
 	  - A UV Editor command needs a selection that has UVs.  See :doc:`/editors/uv_editor/editing`.
 	* - Nothing to edit here.  None of the meshes you are editing are on the page or layer being shown.
@@ -196,7 +196,7 @@ Reloading, Relinking, and Matching
 	* - Artwork reloaded: *N* updated, *N* added, *N* matched, *N* need review.
 	  - Some layers went missing or were renamed.  They are marked for review in the Sources editor, and are not dropped.
 	* - …some layers now reach past the edges of their meshes.
-	  - Reloaded, relinked, matched, or replaced art grew beyond the mesh over it.  Run Generate Mesh from Art on those drawables.  See :doc:`/modeling/generate_mesh`.
+	  - Reloaded, relinked, matched, or replaced art grew beyond the mesh over it.  Run Generate Mesh from Art on those drawables.  See :doc:`/modelling/generate_mesh`.
 	* - The artwork file(s) have not changed.  No artwork file could be read; nothing was reloaded.
 	  - Nothing to reload, or the files are missing.  Check where they are.
 	* - *N* artwork file(s) changed on disk.  Press Reload to take the changes.

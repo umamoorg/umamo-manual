@@ -19,7 +19,7 @@ The line, ``Mesh: 128 verts, 214 tris``, counts the vertices and triangles, or `
 * :guilabel:`Generate Mesh from Art` makes a new mesh from the drawable's artwork.
 * :guilabel:`Generate Quad Mesh` makes a plain quad mesh in its place.
 
-The buttons run the commands with the same names, over the selected drawable, and they are greyed out when the command is not available.  See :doc:`/modeling/generate_mesh`.
+The buttons run the commands with the same names, over the selected drawable, and they are greyed out when the command is not available.  See :doc:`/modelling/generate_mesh`.
 
 Texture
 -------
@@ -61,7 +61,7 @@ How the drawable is stacked and composited.
 :guilabel:`Invert Mask`
 	A checkbox.  Shows the mesh only where its masks have no art.  It is only there for runtime targets of Cubism 4.0 and later.
 
-Each edit is one undo step, and History names it, such as ``Set Blend Mode`` or ``Set Opacity``.  See :doc:`/modeling/blending_and_masking`.
+Each edit is one undo step, and History names it, such as ``Set Blend Mode`` or ``Set Opacity``.  See :doc:`/modelling/blending_and_masking`.
 
 Masks
 ^^^^^
@@ -167,8 +167,8 @@ A runtime target before Cubism 5.3 offers only :guilabel:`Over`, plus the mode t
 
 .. seealso::
 
-	* :doc:`/modeling/blending_and_masking`
-	* :doc:`/modeling/generate_mesh`
+	* :doc:`/modelling/blending_and_masking`
+	* :doc:`/modelling/generate_mesh`
 	* :doc:`/rigging/deformers`
 	* :doc:`/editors/keyform_sheet`
 	* :doc:`/files/runtime_targets`

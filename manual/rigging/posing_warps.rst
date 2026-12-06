@@ -32,7 +32,7 @@ Rotation Deformers Are Not Poseable
 
 .. seealso::
 
-	* :doc:`/modeling/modes`
+	* :doc:`/modelling/modes`
 	* :doc:`/rigging/keyforms`
 	* :doc:`/rigging/deformers`
 	* :doc:`/editors/keyform_sheet`

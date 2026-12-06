@@ -4,7 +4,7 @@ Editing UVs
 
 In Edit Mode the UV Editor changes the **texture coordinates** of a mesh, the UVs that decide which part of the picture each vertex shows.  Moving a vertex here does not move it in the 2D Viewport.  Instead the art slides, rotates, or stretches under the mesh.  Use it to fit a mesh to its art or to make two meshes share one piece of art, such as both eyes using one eye texture.
 
-Edit Mode is shared by all editors.  Enter it with :kbd:`Tab` in the 2D Viewport and the UV Editor shows the meshes being edited.  See :doc:`/modeling/modes`.
+Edit Mode is shared by all editors.  Enter it with :kbd:`Tab` in the 2D Viewport and the UV Editor shows the meshes being edited.  See :doc:`/modelling/modes`.
 
 .. figure:: /images/editors/uv_editing.png
 
@@ -15,8 +15,8 @@ Selecting and Editing Elements
 
 The selection and the select mode are shared with the 2D Viewport.
 
-* **Selecting** - Click, box select (:kbd:`B`), circle select (:kbd:`C`), and select linked (:kbd:`L` and :kbd:`Ctrl-L`) work as they do in the viewport.  See :doc:`/modeling/selecting`.
-* **Transforming** - :kbd:`G`, :kbd:`R`, and :kbd:`S` move, rotate, and scale the selected texture coordinates with the same axis locks and pivot as in the viewport.  The 2D Viewport updates as you move.  See :doc:`/modeling/transforming`.
+* **Selecting** - Click, box select (:kbd:`B`), circle select (:kbd:`C`), and select linked (:kbd:`L` and :kbd:`Ctrl-L`) work as they do in the viewport.  See :doc:`/modelling/selecting`.
+* **Transforming** - :kbd:`G`, :kbd:`R`, and :kbd:`S` move, rotate, and scale the selected texture coordinates with the same axis locks and pivot as in the viewport.  The 2D Viewport updates as you move.  See :doc:`/modelling/transforming`.
 * **UV cursor** - :kbd:`Shift`-right-click places the UV cursor, which works like the 2D cursor for pivots and snapping.
 
 After a transform the operation strip shows its values.  See :doc:`/interface/operation_strip`.
@@ -63,23 +63,23 @@ The :kbd:`Shift-S` pie and the snap menu in the header snap the selected texture
 * :guilabel:`Selection to Cursor (Keep Offset)` - Moves the selection so that its median is on the cursor.
 * :guilabel:`Cursor to Selected` - Moves the cursor to the median of the selection.
 
-In Object Mode the same choices move the art on its page instead.  See :doc:`/editors/uv_editor/placement` and :doc:`/modeling/snapping`.
+In Object Mode the same choices move the art on its page instead.  See :doc:`/editors/uv_editor/placement` and :doc:`/modelling/snapping`.
 
 Proportional Editing
 ====================
 
-Proportional editing works as it does in the 2D Viewport: :kbd:`O` toggles it and :kbd:`Alt-O` toggles :guilabel:`Connected Only`.  The falloff and :guilabel:`Connected Only` are shared with the viewport.  See :doc:`/modeling/proportional_editing`.
+Proportional editing works as it does in the 2D Viewport: :kbd:`O` toggles it and :kbd:`Alt-O` toggles :guilabel:`Connected Only`.  The falloff and :guilabel:`Connected Only` are shared with the viewport.  See :doc:`/modelling/proportional_editing`.
 
 The size of the influence is separate from the viewport's because it is measured in texels.  It is set with :guilabel:`Proportional Size` in the header or with the wheel during a transform.  Each page and source layer keeps its own size.  The size is not saved into the puppet file.
 
 View-Only in Pose Mode
 ======================
 
-In Pose Mode nothing in the UV Editor can be selected or moved.  You can still change the picture and navigate.  See :doc:`/modeling/modes`.
+In Pose Mode nothing in the UV Editor can be selected or moved.  You can still change the picture and navigate.  See :doc:`/modelling/modes`.
 
 .. seealso::
 
 	* :doc:`/editors/uv_editor/index`
-	* :doc:`/modeling/snapping`
-	* :doc:`/modeling/proportional_editing`
+	* :doc:`/modelling/snapping`
+	* :doc:`/modelling/proportional_editing`
 	* :doc:`/interface/pie_menus`

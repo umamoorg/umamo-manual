@@ -2,7 +2,7 @@
 Meshes
 ******
 
-A mesh is the shape that a drawable's art is stretched over.  Editing a mesh is how you decide where the art bends, and how finely.  This page is about editing a mesh by hand.  Making a mesh from the art, which is where most meshes begin, is in :doc:`/modeling/generate_mesh`.
+A mesh is the shape that a drawable's art is stretched over.  Editing a mesh is how you decide where the art bends, and how finely.  This page is about editing a mesh by hand.  Making a mesh from the art, which is where most meshes begin, is in :doc:`/modelling/generate_mesh`.
 
 What a Drawable Mesh Is
 =======================
@@ -43,7 +43,7 @@ In **Object Mode** it copies whole objects: every selected drawable that has a m
 * The copy is named like the original with a number, ``.001``, ``.002``, and so on, and its id too.
 * It sits right after the original in the Outliner, in the same part and under the same parent deformer.
 * It carries the keyforms and the blend shapes of the original.  The two share them until you edit one, and then only that one changes.
-* It draws the same art as the original, from the same place on the atlas.  See :doc:`/modeling/parts_and_drawables`.
+* It draws the same art as the original, from the same place on the atlas.  See :doc:`/modelling/parts_and_drawables`.
 * It joins no glue, so it is not welded to anything.  Glue cannot be made in this version.
 * If a warp deformer and a drawable inside it are both selected, the copy of the drawable goes inside the copy of the warp.
 
@@ -99,7 +99,7 @@ Connect is strict.  If the two vertices are already joined, if the line crosses 
 	:Show: A mesh in Edit Mode, before and after Connect Vertices, side by side: two vertices across a face selected, and then the same mesh with the cut made, the crossed edges split, and the new line selected.
 	:Setup: Open a model, enter Edit Mode on a drawable with a generated mesh, select two vertices on opposite sides of a few triangles, and press J.
 	:Crop: The mesh, in two pictures put side by side.
-	:Save as: ``images/modeling/connect.png``
+	:Save as: ``images/modelling/connect.png``
 	:Caption: Connect Vertices cuts a line between two vertices.
 
 Rip
@@ -141,8 +141,8 @@ Current Limitations
 
 .. seealso::
 
-	* :doc:`/modeling/selecting`
-	* :doc:`/modeling/transforming`
-	* :doc:`/modeling/generate_mesh`
+	* :doc:`/modelling/selecting`
+	* :doc:`/modelling/transforming`
+	* :doc:`/modelling/generate_mesh`
 	* :doc:`/rigging/deformers`
 	* :doc:`/editors/uv_editor/editing`

@@ -113,4 +113,4 @@ The UV Editor does not have :guilabel:`X/Z Axis`, :guilabel:`Selection Tint`, :g
 	* :doc:`/editors/viewport_2d/navigation`
 	* :doc:`/editors/uv_editor/index`
 	* :doc:`/interface/settings`
-	* :doc:`/modeling/snapping`
+	* :doc:`/modelling/snapping`

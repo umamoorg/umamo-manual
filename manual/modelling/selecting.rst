@@ -2,7 +2,7 @@
 Selecting
 *********
 
-Nearly everything in Umamo works on the selection: a move, a merge, a duplicate, a key.  What a selection is made of depends on the mode.  In Object Mode it is a set of objects, and in Edit Mode and Pose Mode it is a set of vertices, edges, faces, or lattice points.  This page is about the tools that make it.  See :doc:`/modeling/modes`.
+Nearly everything in Umamo works on the selection: a move, a merge, a duplicate, a key.  What a selection is made of depends on the mode.  In Object Mode it is a set of objects, and in Edit Mode and Pose Mode it is a set of vertices, edges, faces, or lattice points.  This page is about the tools that make it.  See :doc:`/modelling/modes`.
 
 Selecting in Object Mode
 ========================
@@ -59,7 +59,7 @@ Unlike the box, the brush stays armed after a stroke, so you can go on painting.
 	:Show: A mesh in Edit Mode with the circle brush over it, part of the mesh's vertices selected and the circle's outline visible.
 	:Setup: Open a model, enter Edit Mode on a drawable with a mesh, press C, and paint over part of the mesh.
 	:Crop: The viewport.
-	:Save as: ``images/modeling/circle_select.png``
+	:Save as: ``images/modelling/circle_select.png``
 	:Caption: Painting a selection with the circle brush.
 
 Select All, Invert, and Clear
@@ -126,7 +126,7 @@ Changing the select mode converts the selection.  Going down to vertices keeps e
 
 The click and the box work as they do in Object Mode.  A click replaces the selection, :kbd:`Shift`, :kbd:`Ctrl`, or :kbd:`Cmd` toggles the element, and a click on empty canvas clears.  The last element you clicked is the **active** element.  Where a command asks for it, like Vertex Slide, or a pivot of :guilabel:`Active Element`, this is the one it means.
 
-Some commands care about the mode.  Merge Vertices and Connect Vertices work on vertices only, and Rip is not available in face select mode.  See :doc:`/modeling/meshes`.
+Some commands care about the mode.  Merge Vertices and Connect Vertices work on vertices only, and Rip is not available in face select mode.  See :doc:`/modelling/meshes`.
 
 Select Linked
 =============
@@ -190,7 +190,7 @@ Current Limitations
 
 .. seealso::
 
-	* :doc:`/modeling/modes`
+	* :doc:`/modelling/modes`
 	* :doc:`/editors/outliner`
 	* :doc:`/editors/viewport_2d/overlays`
 	* :doc:`/editors/uv_editor/editing`

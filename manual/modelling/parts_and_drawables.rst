@@ -21,7 +21,7 @@ So putting a drawable in another part changes its stacking and its visibility, a
 	:Show: The Outliner and the Object tab of the Properties editor side by side, for a drawable inside a part and under a warp deformer: the Armature with the warp, the part with the drawable, and the Parent Part and Parent Deformer fields filled in.
 	:Setup: Open a model whose drawable sits under a warp deformer, and select that drawable.
 	:Crop: The Outliner and the Properties editor, in one picture.
-	:Save as: ``images/modeling/two_hierarchies.png``
+	:Save as: ``images/modelling/two_hierarchies.png``
 	:Caption: A drawable in the organization tree, and in the deformer chain.
 
 Parts
@@ -41,7 +41,7 @@ How the contents of a part are stacked with the rest of the model.  There are th
 	The part and all that is inside it take **one place** in the stack, at the draw order of the part.  Inside, the drawables are stacked among themselves.  Nothing from outside can come between them.
 
 :guilabel:`Isolated`
-	Like :guilabel:`Grouped`, and the part is also drawn as one picture, which is then put on the model with the opacity, blend mode, colors, and masks of the part.  This is the offscreen drawing of Cubism 5.3.  See :doc:`/modeling/blending_and_masking`.
+	Like :guilabel:`Grouped`, and the part is also drawn as one picture, which is then put on the model with the opacity, blend mode, colors, and masks of the part.  This is the offscreen drawing of Cubism 5.3.  See :doc:`/modelling/blending_and_masking`.
 
 A new part imported from a folder is :guilabel:`Pass Through`, unless the folder's blend mode or opacity asks for more.  See :doc:`/artwork/importing`.
 
@@ -69,7 +69,7 @@ Both are in the row menu of a part in the Outliner, and both ask nothing.  Undo 
 Drawables
 =========
 
-A drawable is one piece of art with its mesh.  Its settings are in the Data tab of the Properties editor, and the ones that decide how it is stacked, blended, and masked are on this page and the next.  See :doc:`/editors/properties/data_tab` and :doc:`/modeling/blending_and_masking`.
+A drawable is one piece of art with its mesh.  Its settings are in the Data tab of the Properties editor, and the ones that decide how it is stacked, blended, and masked are on this page and the next.  See :doc:`/editors/properties/data_tab` and :doc:`/modelling/blending_and_masking`.
 
 Draw Order
 ----------
@@ -116,7 +116,7 @@ The command works in any mode, but the context menu has it only in Object Mode.
 Duplicate and Delete
 ====================
 
-Duplicate, :kbd:`Shift-D`, makes a copy of each selected drawable that has a mesh and each selected warp deformer, in Object Mode.  The copy has the name of the original with a number, ``.001`` and so on, and sits right after it in the same part, under the same deformer.  It shares the art of the original.  Parts are not copied, so to copy the contents of a part, select them with :guilabel:`Select Hierarchy` in the Outliner and duplicate.  The details are in :doc:`/modeling/meshes`.
+Duplicate, :kbd:`Shift-D`, makes a copy of each selected drawable that has a mesh and each selected warp deformer, in Object Mode.  The copy has the name of the original with a number, ``.001`` and so on, and sits right after it in the same part, under the same deformer.  It shares the art of the original.  Parts are not copied, so to copy the contents of a part, select them with :guilabel:`Select Hierarchy` in the Outliner and duplicate.  The details are in :doc:`/modelling/meshes`.
 
 To delete a drawable, use :guilabel:`Delete` in its row menu in the Outliner.  Deleting a drawable does not take the art from its copies.  See :doc:`/editors/outliner`.
 
@@ -124,5 +124,5 @@ To delete a drawable, use :guilabel:`Delete` in its row menu in the Outliner.  D
 
 	* :doc:`/editors/outliner`
 	* :doc:`/editors/properties/data_tab`
-	* :doc:`/modeling/blending_and_masking`
+	* :doc:`/modelling/blending_and_masking`
 	* :doc:`/rigging/deformers`

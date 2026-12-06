@@ -26,8 +26,8 @@ It is available when the document has art on an atlas and the mode is not Pose M
 	:Show: A drawable in the 2D Viewport before and after Generate Mesh from Art, as two pictures side by side, with the wireframe on: a plain quad on the left and a mesh that follows the outline of a strand of hair on the right.
 	:Setup: Add a layered file whose Initial Mesh setting is Quad, select a hair layer, turn the Wireframe overlay on, and press Shift-M.
 	:Crop: The drawable, at the same zoom in both pictures.
-	:Save as: ``images/modeling/generate_mesh.png``
-	:Caption: A plain quad, and the mesh that Generate Mesh from Art makes.
+	:Save as: ``images/modelling/generate_mesh.webp``
+	:Caption: A plain quad and the mesh that Generate Mesh from Art makes.
 
 Presets
 =======
@@ -235,7 +235,7 @@ The first run starts from the preset in the Settings.  Later runs start from the
 
 .. seealso::
 
-	* :doc:`/modeling/meshes`
+	* :doc:`/modelling/meshes`
 	* :doc:`/artwork/importing`
 	* :doc:`/interface/operation_strip`
 	* :doc:`/command_line/mesh`

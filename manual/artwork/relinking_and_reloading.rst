@@ -71,7 +71,7 @@ Meshes on Reload
 
 * Meshes keep their vertices.  The texture coordinates are adjusted so that each vertex stays on the same pixel of the canvas.
 * An untouched quad mesh on a drawable with no deformer is regenerated to fit the new art.
-* Art that has grown past its mesh is not drawn outside of it.  The reload notice mentions this.  Use :guilabel:`Generate Mesh from Art` to make a new mesh.  See :doc:`/modeling/generate_mesh`.
+* Art that has grown past its mesh is not drawn outside of it.  The reload notice mentions this.  Use :guilabel:`Generate Mesh from Art` to make a new mesh.  See :doc:`/modelling/generate_mesh`.
 
 Needs Review
 ============
@@ -169,4 +169,4 @@ If the puppet is changed while the an artwork operation is in progress then the 
 	* :doc:`/editors/sources`
 	* :doc:`/artwork/source_watcher`
 	* :doc:`/artwork/supported_formats`
-	* :doc:`/modeling/generate_mesh`
+	* :doc:`/modelling/generate_mesh`

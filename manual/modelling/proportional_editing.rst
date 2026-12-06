@@ -12,8 +12,12 @@ It works in Edit Mode and in Pose Mode, with Grab, Rotate, and Scale, on vertice
 	:Show: A mesh in the middle of a grab with proportional editing on: one vertex pulled away, the vertices around it following by less, the circle of the reach drawn, and the badge at the top reading Proportional Smooth.
 	:Setup: Open a model, enter Edit Mode on a drawable with a fine mesh, select one vertex, press O, press G, and move the pointer.
 	:Crop: The viewport.
-	:Save as: ``images/modeling/proportional.png``
+	:Save as: ``images/modelling/proportional.mp4``
 	:Caption: Proportional editing during a grab.
+
+.. figure:: /images/modelling/proportional.mp4
+
+	Proportional editing during a grab.
 
 Enabling It
 ===========
@@ -95,6 +99,6 @@ Current Limitations
 
 .. seealso::
 
-	* :doc:`/modeling/transforming`
+	* :doc:`/modelling/transforming`
 	* :doc:`/interface/operation_strip`
 	* :doc:`/editors/uv_editor/editing`

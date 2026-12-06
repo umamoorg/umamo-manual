@@ -12,7 +12,7 @@ The three transforms are **modal**.  You press the key or the toolbar button, an
 * :kbd:`Enter`, or the primary button, **confirms**.
 * :kbd:`Escape`, or the right button, **cancels**, and the selection goes back to where it was.
 * The pointer wraps around when it reaches the edge of the area, so a long drag does not run out of room.
-* With proportional editing on, the mouse wheel changes its radius while the transform runs.  See :doc:`/modeling/proportional_editing`.
+* With proportional editing on, the mouse wheel changes its radius while the transform runs.  See :doc:`/modelling/proportional_editing`.
 * A badge at the top of the viewport names the transform, the axis that is locked, and the proportional editing in use.
 
 One confirmed transform is one undo step.  The operation strip then offers the transform by number.
@@ -41,7 +41,7 @@ The commands are named for vertices, as :guilabel:`Grab Vertices`, because that 
 	:Show: A mesh in Edit Mode in the middle of a grab: a few vertices moved from their old places, the Move badge at the top of the viewport, and the proportional falloff on.
 	:Setup: Open a model, enter Edit Mode, select a vertex, turn proportional editing on, press G, and move the pointer without confirming.
 	:Crop: The viewport.
-	:Save as: ``images/modeling/grab.png``
+	:Save as: ``images/modelling/grab.png``
 	:Caption: A grab in progress.
 
 Grab
@@ -101,7 +101,7 @@ The pivot is the point that a rotation turns about and a scale grows from.  A gr
 	* - :guilabel:`Active Element`
 	  - The active element: the one you selected last.
 	* - :guilabel:`2D Cursor`
-	  - The 2D cursor.  See :doc:`/modeling/snapping`.
+	  - The 2D cursor.  See :doc:`/modelling/snapping`.
 
 Choose the pivot in the Transform Pivot Point list of the 2D Viewport's header, in the Pivot Point pie on :kbd:`Period`, or with the commands of the same names in the command palette.  The pivot belongs to the session: the viewport and the UV Editor use the same one.  See :doc:`/interface/pie_menus`.
 
@@ -133,7 +133,7 @@ Duplicate
 
 Copies the selection and then starts a Grab on the copy: move the pointer to place the copy, and confirm.  If you cancel the grab, the copy stays where it was made, on top of the original.  The copy is one undo step, and the grab another.  The Grab starts only when the pointer is over a viewport.
 
-In Object Mode it copies objects, and in Edit Mode it copies mesh elements.  Pose Mode has no duplicate.  What is copied, and what is not, is in :doc:`/modeling/meshes` and in :doc:`/modeling/parts_and_drawables`.
+In Object Mode it copies objects, and in Edit Mode it copies mesh elements.  Pose Mode has no duplicate.  What is copied, and what is not, is in :doc:`/modelling/meshes` and in :doc:`/modelling/parts_and_drawables`.
 
 Exact Values
 ============
@@ -173,13 +173,13 @@ Current Limitations
 
 * Only drawables with a mesh and warp deformers can be transformed as objects.  Parts, rotation deformers, and drawables with no mesh are skipped, and if nothing eligible is left, the notice ``Only drawables and warp deformers can be transformed.  Parts and rotation deformers are not yet supported.`` appears.
 * In Object Mode a transform is allowed only while every parameter is at its default, otherwise ``Can't transform while mesh is deformed.  Reset all parameters first.`` appears.  Reset them in the Parameters editor first.
-* A transform does not snap to anything while it runs, and it has no key for fine control.  To land on the grid, the 2D cursor, or another point, run a snap command afterwards, or type the value.  See :doc:`/modeling/snapping`.
+* A transform does not snap to anything while it runs, and it has no key for fine control.  To land on the grid, the 2D cursor, or another point, run a snap command afterwards, or type the value.  See :doc:`/modelling/snapping`.
 * The Cubism keymap preset has no keys for :kbd:`G`, :kbd:`R`, :kbd:`S`, or the others on this page.  Use the toolbar and the context menu, or assign keys.  See :doc:`/interface/keymap`.
 
 .. seealso::
 
 	* :doc:`/interface/pie_menus`
 	* :doc:`/interface/operation_strip`
-	* :doc:`/modeling/proportional_editing`
-	* :doc:`/modeling/snapping`
+	* :doc:`/modelling/proportional_editing`
+	* :doc:`/modelling/snapping`
 	* :doc:`/rigging/deformers`

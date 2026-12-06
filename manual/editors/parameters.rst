@@ -173,7 +173,7 @@ Edit Mode works on the puppet while it is at its rest pose, so the pose and para
 * :guilabel:`Reset All` does nothing.
 * The pose from Object Mode comes back when you leave Edit Mode.
 
-Changes to the puppet itself still work: Ranges, links, names, adding, deleting, and reordering.  Pose Mode does not lock the sliders.  See :doc:`/modeling/modes`.
+Changes to the puppet itself still work: Ranges, links, names, adding, deleting, and reordering.  Pose Mode does not lock the sliders.  See :doc:`/modelling/modes`.
 
 Deleting a Parameter
 ====================

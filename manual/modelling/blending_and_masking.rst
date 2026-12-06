@@ -12,13 +12,13 @@ Some of these settings are features that only newer versions of Cubism can play.
 	:Show: The same piece of art three times, side by side: drawn normally, drawn with a different blend mode, and masked by another drawable with Invert Mask on.
 	:Setup: Use a model with the runtime target No Target.  Duplicate a drawable that overlaps another, and set the blend mode of one, and the mask of another.
 	:Crop: The viewport, around the three drawables.
-	:Save as: ``images/modeling/blend_and_mask.png``
+	:Save as: ``images/modelling/blend_and_mask.png``
 	:Caption: Blend mode and mask on the same art.
 
 Opacity
 =======
 
-Opacity says how much of the drawable shows, from 0, which is invisible, to 1, which is fully opaque.  It is keyable, so a drawable can fade in and out as a parameter moves.  Opacity is different from the eye: the eye hides the drawable in the editor's view, and opacity is part of the model's motion.  See :doc:`/modeling/parts_and_drawables`.
+Opacity says how much of the drawable shows, from 0, which is invisible, to 1, which is fully opaque.  It is keyable, so a drawable can fade in and out as a parameter moves.  Opacity is different from the eye: the eye hides the drawable in the editor's view, and opacity is part of the model's motion.  See :doc:`/modelling/parts_and_drawables`.
 
 Opacity is not only for drawables.
 
@@ -157,5 +157,5 @@ The target limits what you can *author*, and nothing is taken out of the documen
 .. seealso::
 
 	* :doc:`/editors/properties/data_tab`
-	* :doc:`/modeling/parts_and_drawables`
+	* :doc:`/modelling/parts_and_drawables`
 	* :doc:`/files/runtime_targets`

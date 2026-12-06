@@ -27,7 +27,7 @@ Object, Edit, and Pose Mode
 	  - At the pose the parameters give it
 	  - Can be keyed
 
-The :guilabel:`Select Mode` buttons, with the keys :kbd:`1`, :kbd:`2`, and :kbd:`3`, belong to Edit Mode and Pose Mode only.  See :doc:`/modeling/selecting`.
+The :guilabel:`Select Mode` buttons, with the keys :kbd:`1`, :kbd:`2`, and :kbd:`3`, belong to Edit Mode and Pose Mode only.  See :doc:`/modelling/selecting`.
 
 .. admonition:: Screenshot needed
 	:class: screenshot-needed
@@ -35,7 +35,7 @@ The :guilabel:`Select Mode` buttons, with the keys :kbd:`1`, :kbd:`2`, and :kbd:
 	:Show: The mode list of the 2D Viewport's header open, with its three entries, and the Select Mode buttons beside it.
 	:Setup: Open a model, enter Edit Mode, and open the list.
 	:Crop: The header of the viewport, with the list.
-	:Save as: ``images/modeling/mode_list.png``
+	:Save as: ``images/modelling/mode_list.png``
 	:Caption: The mode list in the header of the 2D Viewport.
 
 Object Mode
@@ -43,14 +43,14 @@ Object Mode
 
 Object Mode is the mode for the whole model.  A click selects an object, a box selects the objects it encloses, and :kbd:`G`, :kbd:`R`, and :kbd:`S` move, turn, and scale whole objects.
 
-The model is drawn at the pose of the parameters.  Because an object is placed at rest, moving, turning, or scaling one is only allowed while every parameter is at its default.  See :doc:`/modeling/transforming`.
+The model is drawn at the pose of the parameters.  Because an object is placed at rest, moving, turning, or scaling one is only allowed while every parameter is at its default.  See :doc:`/modelling/transforming`.
 
 Edit Mode
 ---------
 
 Edit Mode works on the inside of an object, at rest.  It edits one of two kinds of thing:
 
-* The **mesh** of a drawable.  Select vertices, edges, or faces, move them, merge them, connect them, tear them apart.  Several drawables can be edited at once, and what is selected is kept apart for each of them.  See :doc:`/modeling/meshes`.
+* The **mesh** of a drawable.  Select vertices, edges, or faces, move them, merge them, connect them, tear them apart.  Several drawables can be edited at once, and what is selected is kept apart for each of them.  See :doc:`/modelling/meshes`.
 * The **lattice** of a warp deformer.  Its grid points are moved the same way as vertices, and the keyed motion of the warp is resampled to follow.  See :doc:`/rigging/deformers`.
 
 What Edit Mode opens on depends on what is selected:
@@ -134,14 +134,14 @@ A mode that cannot open leaves you where you are.  Most of the refusals say why 
 	  - Show the parent, or select something else.
 	* - Edit
 	  - Nothing selected can be edited, and the document has no drawable with a mesh.
-	  - No notice appears.  Generate a mesh for a drawable first.  See :doc:`/modeling/generate_mesh`.
+	  - No notice appears.  Generate a mesh for a drawable first.  See :doc:`/modelling/generate_mesh`.
 	* - Pose
 	  - The document has no deformers.  ``Pose mode needs a deformer to pose.``
 	  - Create a warp deformer.  See :doc:`/rigging/deformers`.
 
 .. seealso::
 
-	* :doc:`/modeling/selecting`
-	* :doc:`/modeling/transforming`
+	* :doc:`/modelling/selecting`
+	* :doc:`/modelling/transforming`
 	* :doc:`/rigging/posing_warps`
 	* :doc:`/editors/viewport_2d/index`
