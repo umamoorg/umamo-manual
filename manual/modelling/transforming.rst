@@ -35,14 +35,11 @@ What is transformed depends on the mode and on the area under the pointer:
 
 The commands are named for vertices, such as :guilabel:`Grab Vertices`, and have the same names in all of these places.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
-
-	:Show: A mesh in Edit Mode in the middle of a grab: a few vertices moved from their old places, the Move badge at the top of the viewport, and the proportional falloff on.
-	:Setup: Open a model, enter Edit Mode, select a vertex, turn proportional editing on, press G, and move the pointer without confirming.
-	:Crop: The viewport.
-	:Save as: ``images/modelling/grab.png``
-	:Caption: A grab in progress.
+.. video:: /images/modelling/proportional.mp4
+	:caption: A grab in progress.
+	:autoplay:
+	:loop:
+	:muted:
 
 Grab
 ----
