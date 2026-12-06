@@ -6,15 +6,6 @@ How a drawable is drawn onto the model is set by its opacity, how its colors ble
 
 Some of these settings need a newer version of Cubism.  See `Runtime Target Limits`_.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
-
-	:Show: The same piece of art three times, side by side: drawn normally, drawn with a different blend mode, and masked by another drawable with Invert Mask on.
-	:Setup: Use a model with the runtime target No Target.  Duplicate a drawable that overlaps another, and set the blend mode of one, and the mask of another.
-	:Crop: The viewport, around the three drawables.
-	:Save as: ``images/modelling/blend_and_mask.png``
-	:Caption: Blend mode and mask on the same art.
-
 Opacity
 =======
 
