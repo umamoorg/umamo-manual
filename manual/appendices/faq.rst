@@ -32,7 +32,7 @@ Features and Roadmap
 ====================
 
 Does Umamo do animation yet?
-	Not yet.  It is a long term goal.  The modelling tools, the UV editor, and the physics interface come first.
+	Not yet.  It is a long-term goal.  The modelling tools, the UV editor, and the physics interface come first.
 
 Does Umamo have physics?
 	Not yet.  Umamo does not edit or play physics.  It keeps the physics of a model that has them, and writes them back when you export.  See :doc:`/rigging/physics`.
@@ -44,10 +44,10 @@ Is there an Android or an iPad version?
 	Not yet.  See :doc:`/about/introduction`.
 
 Can I make rotation deformers, glue, or blend shapes?
-	Not yet.  Umamo can carry them, play them, and write them back, and it can make warp deformers.  See :doc:`/rigging/index`.
+	Not yet.  Umamo keeps them from an import, plays them, and writes them back on export, and it can create warp deformers.  See :doc:`/rigging/index`.
 
 Why are some controls missing?
-	The Runtime Target of the document hides the controls of the features that the target version of Cubism cannot play.  Nothing is removed from the document.  Set the target to :guilabel:`No Target (All Features)` to see all of them.  See :doc:`/files/runtime_targets`.
+	The Runtime Target of the puppet hides the controls of the features that the target version of Cubism cannot play.  Nothing is removed from the puppet.  Set the target to :guilabel:`No Target (All Features)` to see all of them.  See :doc:`/files/runtime_targets`.
 
 Files and Formats
 =================
@@ -62,7 +62,7 @@ Will a CMO3 that Umamo writes open in the Cubism Editor?
 	It is made to.  The report that follows an export lists what could not be carried over.  See :doc:`/files/export_notices`.
 
 Can I edit a MOC3?
-	You can import one and edit its rig.  A MOC3 has no layers, so there is no artwork to edit, and adding artwork to it is refused.  To add artwork, export the document as a CMO3, import that, and add the artwork there.  See :doc:`/files/cubism_interchange`.
+	You can import one and edit its rig.  A MOC3 has no layers, so there is no artwork to edit, and adding artwork to it is refused.  To add artwork, export the puppet as a CMO3, import that, and add the artwork there.  See :doc:`/files/cubism_interchange`.
 
 Does Umamo change my artwork files?
 	No.  PSD, CLIP, and KRA files are only read, and an import never changes the file that you imported.  See :doc:`/artwork/importing`.
@@ -83,9 +83,9 @@ Does Umamo save automatically?
 	No.  There is no autosave and no automatic backup.  See :doc:`/troubleshooting/backups_and_data_safety`.
 
 Does Umamo warn me about unsaved changes?
-	Yes.  It asks before it replaces or closes a document that has unsaved changes.  The title of the window shows a ``*`` while there are some.
+	Yes.  It asks before it replaces or closes a puppet that has unsaved changes.  The title of the window shows a ``*`` while there are some.
 
-What does a UMA file not keep?
+What does an UMA file not keep?
 	The undo history, the data that only Cubism knows, such as physics, and the artwork files themselves.  See :doc:`/files/uma`.
 
 Settings and Logs
