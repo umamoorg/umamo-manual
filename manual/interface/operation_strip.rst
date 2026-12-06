@@ -65,9 +65,15 @@ The title is the name of the step: ``Move Vertices``, ``Rotate Lattice Points``,
 	* - :guilabel:`Move X`, :guilabel:`Move Z`
 	  - A grab
 	  - How far the selection moved, right and up, in pixels.  In the UV Editor the second row is :guilabel:`Move Y` and runs down the page.
+	* - :guilabel:`Move Depth`
+	  - A grab of lattice points
+	  - How far the points moved away from the viewer, in pixels.  A negative value moves them closer.
 	* - :guilabel:`Angle`
 	  - A rotation
 	  - How far the selection turned, in degrees.
+	* - :guilabel:`Axis`, :guilabel:`Depth`, :guilabel:`Surface`
+	  - A rotation in Pose Mode
+	  - The axis that the lattice points turned about, how far behind the art the pivot is, in pixels, and the surface that the lattice is shaped to.  See :doc:`/rigging/depth_rotation`.
 	* - :guilabel:`Scale X`, :guilabel:`Scale Z`
 	  - A scale
 	  - How much the selection was scaled across and up.  1 is no change.  In the UV Editor the second row is :guilabel:`Scale Y`.
@@ -156,6 +162,25 @@ Subdivide Lattice
 -----------------
 
 :guilabel:`Row Splits` and :guilabel:`Column Splits`: How many cells each row of cells and each column of cells is split into.  Changing the :guilabel:`Rows` and :guilabel:`Columns` of a lattice in the Properties area shows a strip titled ``Lattice Resolution`` with those two rows instead.
+
+To Shape
+--------
+
+The strip of :guilabel:`To Shape (Cylinder)` and :guilabel:`To Shape (Sphere)` is the same one, so a cylinder can be changed into a sphere afterwards.  See :doc:`/rigging/depth_rotation`.
+
+.. list-table::
+	:header-rows: 1
+
+	* - Row
+	  - What it sets
+	* - :guilabel:`Shape`
+	  - The surface that the selected lattice points wrap onto, seen from the front: :guilabel:`Cylinder` or :guilabel:`Sphere`.
+	* - :guilabel:`Axis`
+	  - The axis that the cylinder runs along, :guilabel:`X` or :guilabel:`Z`.  The sphere does not use it.
+	* - :guilabel:`Degrees`
+	  - How far round the shape the selection wraps, from 0 to 360.  180 covers the front half, 360 goes all the way round, and 0 leaves it flat.
+	* - :guilabel:`Factor`
+	  - How far the points move toward the shape, from where they were at 0 to fully on it at 1.
 
 Keep in Place
 -------------

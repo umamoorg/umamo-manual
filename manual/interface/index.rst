@@ -25,7 +25,7 @@ The Window
 
 * :doc:`window_system` explains areas: How to split, join, resize, and switch them, and which area the keyboard goes to.
 * :doc:`workspaces` covers the tabs along the top, and how to make your own.
-* :doc:`menus` lists every row of the four menus.
+* :doc:`menus` lists every row of the five menus.
 * :doc:`status_bar` explains the strip at the bottom, its notices, and its progress bar.
 
 Running Commands

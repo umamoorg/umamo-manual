@@ -143,7 +143,7 @@ A layer that should not be in the rig, such as a sketch or a reference, can be *
 * Right-click an unbound layer in the Sources area, or use the button at its end, and choose :guilabel:`Ignore Layer`.  :guilabel:`Stop Ignoring` removes the mark.
 * Only a layer with no tile bound to it can be ignored.
 * The mark is saved into the puppet file.
-* The setting :guilabel:`When deleting art in the sources, also mark the layer as ignored` makes :guilabel:`Delete Art` ignore the layer as well.  See :doc:`/interface/settings`.
+* The setting :guilabel:`Also Mark Layer as Ignored`, under :guilabel:`Deleting Art`, makes :guilabel:`Delete Art` ignore the layer as well.  See :doc:`/interface/settings`.
 
 Missing Files
 =============

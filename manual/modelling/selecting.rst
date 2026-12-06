@@ -80,7 +80,7 @@ Select All
 .. admonition:: Reference
 	:class: refbox
 
-	:Menu: Context menu
+	:Menu: :menuselection:`Select --> Select All`
 	:Shortcut: :kbd:`A`
 
 Selects everything.
@@ -91,7 +91,7 @@ Invert Selection
 .. admonition:: Reference
 	:class: refbox
 
-	:Menu: Context menu
+	:Menu: :menuselection:`Select --> Invert Selection`
 	:Shortcut: :kbd:`Ctrl-I`
 
 Selects what is not selected and deselects what is.
@@ -105,6 +105,30 @@ Clear Selection
 	:Command palette: :guilabel:`Clear Selection`
 
 Deselects everything.  It has no default shortcut.  Clicking on empty canvas clears the selection in every mode, and :kbd:`Escape` clears it in Object Mode.
+
+Select All of Type
+------------------
+
+.. admonition:: Reference
+	:class: refbox
+
+	:Mode: Object Mode
+	:Menu: :menuselection:`Select --> Select All of Type`
+
+Replaces the selection with every selectable object of one kind: :guilabel:`Parts`, :guilabel:`Drawables`, :guilabel:`Warp Deformers`, or :guilabel:`Rotation Deformers`.  The active object stays active if it is of that kind.
+
+Invert Selection of Type
+------------------------
+
+.. admonition:: Reference
+	:class: refbox
+
+	:Mode: Object Mode
+	:Menu: :menuselection:`Select --> Invert Selection of Type`
+
+Inverts the selection among the objects of one kind.  Selected objects of the other kinds stay selected.
+
+The entries of the Select menu are also in the :guilabel:`Select` submenu of the 2D Viewport's context menu.  In the command palette each kind has a command of its own, such as :guilabel:`Select All Warp Deformers` or :guilabel:`Invert Part Selection`.  They have no default shortcut.
 
 Mesh Select Modes
 =================

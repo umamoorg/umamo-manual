@@ -23,7 +23,7 @@ You can see your version of Umamo in :menuselection:`Help --> About Umamo…`.
 Installing an Update
 ====================
 
-Download the new version from the download page and install it over the old one in the same way as before.  See :doc:`/getting_started/installing`.  Your settings and puppet files are left untouched.  You should close any open Umamo windows before installing or updating.
+Download the new version from the download page and install it over the old one in the same way as before.  See :doc:`/getting_started/installing`.  Your settings and puppet files are left untouched, with one exception: shortcuts that you changed in 0.5.0 or earlier go back to the preset when you update to 0.6.0, and have to be set again.  See :doc:`/interface/keymap`.  You should close any open Umamo windows before installing or updating.
 
 Verify the download if you want to verify the origin of the files.  See :doc:`/getting_started/verifying_downloads`.
 
@@ -32,7 +32,7 @@ The release notes contain all the changes since the last release.  Since Umamo i
 Turning Off the Startup Check
 =============================
 
-Clear the :guilabel:`Check for updates when Umamo starts` checkbox to turn off update checking.  The setting is in Quick Setup and in the :guilabel:`Interface` category of :menuselection:`Edit --> Settings…`.
+Clear the :guilabel:`At Startup` checkbox, under :guilabel:`Check for Updates`, to turn off update checking.  The setting is in Quick Setup and in the :guilabel:`Interface` category of :menuselection:`Edit --> Settings…`.
 
 .. seealso::
 

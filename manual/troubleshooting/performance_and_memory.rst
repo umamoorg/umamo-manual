@@ -71,11 +71,11 @@ Viewport Cost
 The viewport is drawn by the graphics card, and the model is drawn at twice the resolution of the screen and scaled down, so that its edges are smooth.  You can turn off the default Supersampling toggle to preserve performance, especially on a computer with a weak graphics card, or with only software rendering, such as Windows Subsystem for Linux.
 
 
-:guilabel:`Supersampling (2x Render Quality)`
+:guilabel:`2x Render Quality`, under :guilabel:`Supersampling`
 	In :menuselection:`Edit --> Settings…`, in the :guilabel:`Viewport` category.  It is on by default.  With it off, the viewport is drawn at its own size, which is cheaper and a little rougher.
 
-:guilabel:`Keep supersampling while resizing panels`
-	Only when supersampling is on.  Turn it off to draw at the plain size while you drag a splitter, so that resizing stays smooth, and the smooth edges return when you stop.
+:guilabel:`Continue While Resizing`
+	Only when supersampling is on.  Turn it off to draw at the plain size while you resize the window or drag a splitter, so that resizing stays smooth, and the smooth edges return when you stop.
 
 See :doc:`/interface/settings`.
 

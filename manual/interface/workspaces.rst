@@ -76,6 +76,15 @@ The Workspace menu has the commands that work on workspaces.  They are in the co
 	* - :guilabel:`Reset Workspace`
 	  - —
 	  - See `Reset Workspace`_.
+	* - :guilabel:`Rename`
+	  - —
+	  - Renames the current workspace, as a double-click on its tab does.
+	* - :guilabel:`Duplicate`
+	  - —
+	  - Copies the current workspace into a new tab.
+	* - :guilabel:`Delete`
+	  - —
+	  - Removes the current workspace.  Greyed out when it is the only one.
 	* - :guilabel:`Import Workspace…`
 	  - —
 	  - See `Exporting and Importing Workspaces`_.
@@ -86,7 +95,7 @@ The Workspace menu has the commands that work on workspaces.  They are in the co
 	  - —
 	  - See `Exporting and Importing Workspaces`_.
 
-The shortcuts are those of the default keymap.  See :doc:`/interface/keymap`.
+The command palette lists the three tab commands as :guilabel:`Rename Workspace`, :guilabel:`Duplicate Workspace`, and :guilabel:`Delete Workspace`.  They have no default shortcut, but you can give them one.  The shortcuts are those of the default keymap.  See :doc:`/interface/keymap`.
 
 Reset Workspace
 ===============

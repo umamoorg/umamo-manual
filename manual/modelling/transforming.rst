@@ -81,7 +81,7 @@ During a Grab or a Scale, :kbd:`X` locks the transform to the horizontal axis an
 
 The vertical axis is Z in the viewport.  In the UV Editor it is Y and runs down the page.
 
-Rotate has no axis lock.
+Rotate has no axis lock, except in Pose Mode, where :kbd:`X` and :kbd:`Z` turn the lattice points about that axis in depth.  The badge then shows ``About X`` or ``About Z``.  See :doc:`/rigging/depth_rotation`.
 
 Pivot Point
 ===========
@@ -140,7 +140,7 @@ Exact Values
 Operation Strip
 ---------------
 
-After a transform is confirmed, the operation strip shows its values: :guilabel:`Move X` and :guilabel:`Move Z` for a Grab, :guilabel:`Angle` for a Rotate, and :guilabel:`Scale X` and :guilabel:`Scale Z` for a Scale.  Changing a value redoes the transform from where it started.  To view the values click on the strip's title or press :kbd:`F9`.  The strip also has the proportional editing settings.  See :doc:`/interface/operation_strip`.
+After a transform is confirmed, the operation strip shows its values: :guilabel:`Move X` and :guilabel:`Move Z` for a Grab, :guilabel:`Angle` for a Rotate, and :guilabel:`Scale X` and :guilabel:`Scale Z` for a Scale.  A Grab of lattice points also has :guilabel:`Move Depth`, and a Rotate in Pose Mode also has :guilabel:`Axis`, :guilabel:`Depth`, and :guilabel:`Surface`.  Changing a value redoes the transform from where it started.  To view the values click on the strip's title or press :kbd:`F9`.  The strip also has the proportional editing settings.  See :doc:`/interface/operation_strip`.
 
 Values typed into the Properties area or the sidebar also show in the strip as a Grab or a Scale.
 
@@ -152,7 +152,7 @@ In Object Mode, the Object tab of the Properties area has :guilabel:`Position X`
 Sidebar Fields
 --------------
 
-The :guilabel:`Item` tab of the sidebar has the same fields in Object Mode.  In Edit Mode and Pose Mode it has the X and Z position of the selected vertex or lattice point, or the median of several.  Typing a value moves the selection there.  See :doc:`/areas/viewport_2d/sidebar`.
+The :guilabel:`Item` tab of the sidebar has the same fields in Object Mode.  In Edit Mode and Pose Mode it has the X and Z position of the selected vertex or lattice point, or the median of several, and the :guilabel:`Depth` of lattice points.  Typing a value moves the selection there.  See :doc:`/areas/viewport_2d/sidebar`.
 
 Transforming Warps
 ==================
@@ -161,7 +161,7 @@ A warp deformer can be transformed in all three modes with a different result in
 
 * **Object Mode** - Moves, rotates, or scales the whole warp.  The lattice is transformed at every key, so the motion of the warp is kept.  Everything inside the warp follows.  An object that is selected and is also inside a selected warp is only moved once.
 * **Edit Mode** - Reshapes the lattice at rest.  The contents of the warp are kept in place and the keyed shapes of the lattice are resampled to follow the new shape.  A notice is shown if the new shape folds over or collapses at something inside it, which then does move, or if the keyed shapes could only be resampled approximately.  Check the motion afterwards.  See :doc:`/rigging/deformers`.
-* **Pose Mode** - Reshapes the lattice at the current pose.  The shape is not keyed until a key is inserted with :kbd:`I`.  Moving the parameters before then discards the unkeyed edits.  Undo brings them back.  See :doc:`/rigging/posing_warps`.
+* **Pose Mode** - Reshapes the lattice at the current pose.  The shape is not keyed until a key is inserted with :kbd:`I`.  Moving the parameters before then discards the unkeyed edits.  Undo brings them back.  A rotate can also turn the lattice in depth.  See :doc:`/rigging/posing_warps` and :doc:`/rigging/depth_rotation`.
 
 Current Limitations
 ===================

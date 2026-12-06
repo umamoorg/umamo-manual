@@ -26,7 +26,7 @@ The palette lists the commands that apply to the area that your pointer is over.
 
 Commands that do not apply are left out and not greyed out.  The palette shows the area that the pointer was over when you opened it, and runs the command there.  See :doc:`/interface/window_system`.
 
-Each entry has the name of the command and, at its right end, its shortcut if it has one.  The palette is also how you find the shortcut of something.
+Each entry has the icon of the command if it has one, then its name and, at its right end, its shortcut if it has one.  The palette is also how you find the shortcut of something.
 
 The names are the full names of the commands.  They differ from the labels of the menus, which are shorter because the menu around them says the rest.  The Save row of the File menu is :guilabel:`Save Puppet` here, :guilabel:`Open…` is :guilabel:`Open Puppet…`, and :guilabel:`Import` with :guilabel:`CMO3…` is :guilabel:`Import CMO3…`.
 

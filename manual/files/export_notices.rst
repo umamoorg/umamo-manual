@@ -134,6 +134,9 @@ The subject is the ID of a deformer.
 	* - CMO3
 	  - There is no CMO3 part to move the deformer to, so its part was left unchanged.
 	  - You moved the deformer into a part that the original file does not have.
+	* - CMO3, MOC3
+	  - The warp lattices of *names* have Y depth editing data.  This file format does not handle Y depth so it is not exported.  The deformer(s) will still warp in 2D space.
+	  - The lattices of these warps have depth, from a rotate in depth or from To Shape.  The file keeps each lattice as it is seen from the front, so the model moves the same, and only the depth is left out.  One notice names every such warp.  See :doc:`/rigging/depth_rotation`.
 
 Also seen here: `No matching object`_, `Created in Umamo`_, `One grid for each object`_, and `Ids too long for a MOC3`_.
 
@@ -315,7 +318,7 @@ Created in Umamo
 One grid for each object
 ------------------------
 
-*… is keyed over a narrower span than the object's grid, so it was written as a constant.  MOC3 stores one grid per object.*  *… CMO3 stores one grid per object.*  A MOC3 or a CMO3 keeps the geometry of an object and its opacity, colors, and draw order in a single grid.  If one of them is keyed over a smaller span than the others, it cannot be written as it is.  A MOC3 writes it as a constant.  A CMO3 reports the keys that would not fit:
+*… is keyed over a narrower span than the object's grid, so it was written as a constant.  MOC3 stores one grid per object.*  *… has keys that do not fit the geometry's keyed span, so it was written as a constant.  MOC3 stores one grid per object.*  *…  The object was written without its keyforms.  MOC3 stores one grid per object.*  *… CMO3 stores one grid per object.*  A MOC3 or a CMO3 keeps the geometry of an object and its opacity, colors, and draw order in a single grid.  If one of them is keyed over a smaller span than the others, it cannot be written as it is.  A MOC3 writes it as a constant.  When the keys of an object cannot be put into one grid at all, a MOC3 writes the object without its keyforms.  Both that MOC3 message and the CMO3 message start with the keys that would not fit:
 
 * Keys outside the geometry's keyed span cannot be bundled into one grid.
 * Channel keys with no geometry cannot be bundled into one grid.

@@ -47,6 +47,9 @@ A closed owner row shows **summary marks**, one for each value where any of its 
 * Click it to select them.
 * Drag it to move them.
 * Right-click it and choose :guilabel:`Delete Key` to remove them.
+* Drag a box over it to select them.  See `Selecting Keys`_.
+
+A summary mark is drawn half filled when only some of the keys under it are selected.
 
 Blend shape keys are not included in summary marks.
 
@@ -75,7 +78,7 @@ The key selection is shared by every Keyform Sheet and is part of the undo histo
 
 * **Click** a mark to select it.  The parameter is also moved to the key.
 * :kbd:`Shift`-click a mark to add it to or remove it from the selection without moving the parameter.
-* **Click** or **drag** on an empty part of a track to move the parameter to that value.  This clears the selection unless :kbd:`Shift` is held.
+* **Click** or **drag** on an empty part of a track to move the parameter to that value.  This clears the selection unless :kbd:`Shift` is held.  Hold :kbd:`Ctrl` while dragging to snap the parameter to the shown keys.
 * Press :kbd:`B` and drag a box to select every mark inside it.  :kbd:`Shift` adds to the selection.
 
 Selected marks are drawn in the accent color.
@@ -136,6 +139,7 @@ Drag a mark left or right to move its key to a new value.
 * Dragging a mark that is not selected selects it first.
 * Keys stop at the ends of the range.
 * A key can be moved past its neighbors.
+* Hold :kbd:`Ctrl` while dragging to snap the keys to the keys of the other rows and to the playhead.  This is the Control key itself, on MacOS as well.
 * :kbd:`Left` and :kbd:`Right` nudge the selected keys by one hundredth of the range.  The commands are :guilabel:`Nudge Key Left` and :guilabel:`Nudge Key Right`.
 
 Window Controls

@@ -22,6 +22,8 @@ The lattice is selected and edited as it is in Edit Mode.  The select modes :kbd
 
 :kbd:`G`, :kbd:`R`, and :kbd:`S` move, rotate, and scale the selected points, and :kbd:`Shift-V` slides a point along its grid line.  The pivots, proportional editing, snapping, and the position fields of the sidebar also work.  To move the whole lattice at the pose, select every point and press :kbd:`G`.  See :doc:`/modelling/transforming`, :doc:`/modelling/proportional_editing`, and :doc:`/modelling/snapping`.
 
+In Pose Mode a rotate can also turn the lattice in depth, about the X or the Z axis, and To Shape can wrap it round a cylinder or a sphere.  See :doc:`/rigging/depth_rotation`.
+
 Pose Mode differs from Edit Mode in two ways:
 
 * **The art follows** - The art moves with the lattice as it is shaped, which shows what the warp does to the art at this pose.  The art of the warps nested inside the warp follows as well.
@@ -94,5 +96,6 @@ Pose Mode only shapes the lattices of warp deformers.  A rotation deformer is no
 
 	* :doc:`/modelling/modes`
 	* :doc:`/rigging/keyforms`
+	* :doc:`/rigging/depth_rotation`
 	* :doc:`/rigging/deformers`
 	* :doc:`/areas/keyform_sheet`

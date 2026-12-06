@@ -95,7 +95,7 @@ Drag a box in the area to zoom the view so that the box fills it.  Press :kbd:`E
 Zoom Step Settings
 ==================
 
-The zoom steps are set in :menuselection:`Edit --> Settings…` under the :guilabel:`Viewport` category.  See :doc:`/interface/settings`.
+The zoom steps are set in :menuselection:`Edit --> Settings…` under the :guilabel:`Viewport` category, in the :guilabel:`Navigation` card.  See :doc:`/interface/settings`.
 
 :guilabel:`Zoom Step`
 	The step of one wheel notch, from 0.1 to 100 percent.  The default is 1.
@@ -119,6 +119,7 @@ An area cannot be panned or zoomed while a transform, a select tool, or Zoom Reg
 
 * **Proportional editing** - The wheel changes the size of the influence.
 * **Circle Select** - The wheel changes the size of the brush and the middle button removes from the selection.
+* **Rotate in depth** - In Pose Mode with an axis locked, :kbd:`Ctrl`-wheel moves the pivot behind or in front of the art.  See :doc:`/rigging/depth_rotation`.
 
 Other areas can still be navigated while the operation is running.
 

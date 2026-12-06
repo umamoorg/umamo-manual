@@ -121,9 +121,6 @@ Each feature is available starting with the listed target.  The names here are t
 	* - Part Composite (Offscreen Drawing)
 	  - Cubism 5.3
 	  - Isolated parts, which draw into an offscreen buffer.
-	* - Parameter Repeat
-	  - Cubism 5.3
-	  - Parameters that repeat.
 	* - Art Path
 	  - No Target
 	  - Umamo does not support this feature and it is for informational purposes only.  This is an editor only feature from the Cubism Editor and is not supported by any runtime.

@@ -102,7 +102,7 @@ Each area's state is saved into the puppet file, so the file reopens with the ar
 	* - Properties
 	  - The tab, the folded sections, and the height of the Masked By list
 	* - Parameters
-	  - The open groups, the open range editors, and the selection filter
+	  - The open groups, the open range editors, the selection filter, and the control chosen for a parameter
 	* - Keyform Sheet
 	  - The open owners, the folded parameters, the filters, the visible part of the range, and the width of the names
 	* - Sources

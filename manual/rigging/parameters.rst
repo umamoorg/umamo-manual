@@ -13,6 +13,8 @@ A parameter has:
 * **ID** - What a Cubism runtime or a face tracker uses to find the parameter, such as ``ParamAngleX``.  It is set when the parameter is created or imported.  Renaming does not change it and it cannot be edited in Umamo.
 * **Range** - A minimum, a maximum, and a default, which is the value at rest.
 * **Kind** - Keyform or blend shape.  See `Parameter Kinds`_.
+* **Repeat** - Whether the value wraps round at the ends of the range.  See `Repeating Parameters`_.
+* **Note** - A line of text of your own about the parameter.  See `Notes`_.
 
 The **pose** of the model is the value of every parameter.  The model is at its rest pose when every parameter is at its default.  This is the pose that Edit Mode shows and that transforms in Object Mode need.  The pose is changed in the Parameters area or by clicking a key in the Keyform Sheet.  The values that are not at their default are saved into the UMA file.
 
@@ -49,7 +51,7 @@ A blend shape can also add to opacity, draw order, and colors, and to the pivot 
 Range
 =====
 
-The range is set with the :guilabel:`Min`, :guilabel:`Default`, and :guilabel:`Max` fields of the parameter.  The values are adjusted after each change so that the minimum is not above the maximum and the default is inside the range.  See :doc:`/areas/parameters`.
+The range is set with the :guilabel:`Min`, :guilabel:`Default`, and :guilabel:`Max` fields of the parameter.  The values are adjusted after each change so that the minimum is below the maximum and the default is inside the range.  See :doc:`/areas/parameters`.
 
 The range is how far the slider can move and the span that keys are made over.  It can be changed in any mode.  Changing it does not move any keys, and a key that ends up outside the new range cannot be reached with the slider.
 
@@ -131,19 +133,29 @@ Deleting a Parameter
 
 Files outside the puppet can still refer to the parameter.  The physics settings of a CMO3 and the expression and motion files of a MOC3 are not edited by Umamo and are written unchanged, so the export report lists the ones that refer to a missing parameter.  See :doc:`/files/export_notices`.
 
-Parameter Repeat
-================
+Repeating Parameters
+====================
 
-A parameter can be marked to **repeat**, so that a value past its maximum wraps around to its minimum.  It is meant for motion that loops, such as a wheel or a tail.  It is a Cubism 5.3 feature.
+A parameter can be set to **repeat**, so that a value past one end of its range comes back in at the other.  It is meant for motion that goes round, such as a wheel or a tail.
 
-Umamo keeps the mark, but does not use it.  An imported mark is listed as in use among the restricted features of the runtime target and is written back on export.  It cannot be set in Umamo and the viewport does not wrap the value.  See :doc:`/files/runtime_targets`.
+Turn it on with the :guilabel:`Repeat` checkbox in the range editor of the parameter or with :guilabel:`Toggle Repeat` in its context menu.  The Parameters area then shows the parameter as a dial in an accent color of its own and a drag past one end of the control goes on from the other.  See :doc:`/areas/parameters`.
+
+The value wraps into the range, so the maximum is the same value as the minimum.  For a loop without a jump, give the keys at the two ends the same shape.
+
+Repeat is saved in an UMA file, in a CMO3, and in a MOC3 for any runtime target.
+
+Notes
+=====
+
+Each parameter can hold a **note**, a line of text for whoever works on the rig, such as what the parameter is for.  Type it in the :guilabel:`Note` field of the range editor.  See :doc:`/areas/parameters`.
+
+A note is saved in an UMA file and in a CMO3, where it is the description of the parameter.  In the Cubism Editor it is referred to the parameter description.  A MOC3 does not store notes.
 
 Current Limitations
 ===================
 
 * The ID of a parameter cannot be changed, so a new parameter always has an ID such as ``Param`` or ``Param2``.  A runtime that looks for a standard ID needs the :guilabel:`Humanoid` template or an imported model.
 * The kind of a parameter cannot be changed after it is created.
-* Parameter Repeat is kept, but cannot be set or played.
 * A template is only applied when artwork is imported into a puppet without parameters.
 * Parameters cannot be duplicated.
 

@@ -41,9 +41,9 @@ What It Stores
 	* - ``localization``
 	  - The language of the interface.
 	* - ``input.keybinding``
-	  - The keyboard shortcut preset and changed shortcuts.
+	  - The keyboard shortcut preset and the shortcuts that you changed, listed by command.  See :doc:`/interface/keymap`.
 	* - ``interface``
-	  - The theme, the number of undo steps, the layout of the workspaces, and the size and place of the window.
+	  - The theme, the number of undo steps, the control of repeating parameters, which cards of Settings are folded, the layout of the workspaces, and the size and place of the window.
 	* - ``viewport``
 	  - The zoom steps, the grids, colors, and others.
 	* - ``import``

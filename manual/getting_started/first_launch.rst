@@ -46,7 +46,7 @@ Chooses between :guilabel:`Dark`, :guilabel:`Light`, or :guilabel:`System` which
 Check for Updates
 -----------------
 
-:guilabel:`Check for updates when Umamo starts` is turned on by default.  When it is on, Umamo will check GitHub once a day whether a newer release is available and inform you when one is available.  This check is the only feature in Umamo that uses the network.  Use :menuselection:`Help --> Check for Updates…` to check for an update manually.  See :doc:`/getting_started/updating`.
+:guilabel:`At Startup` is turned on by default.  When it is on, Umamo will check GitHub once a day whether a newer release is available and inform you when one is available.  This check is the only feature in Umamo that uses the network.  Use :menuselection:`Help --> Check for Updates…` to check for an update manually.  See :doc:`/getting_started/updating`.
 
 A New Puppet Opens
 ==================

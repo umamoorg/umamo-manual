@@ -66,11 +66,11 @@ Visibility and Selectability Columns
 Two columns of icons are at the right end of each row:
 
 * **Pointer** - Whether the object can be selected in the 2D Viewport.  Parts, drawables, and deformers have this.
-* **Eye** - Whether the object is shown.  Only parts and drawables have this.
+* **Eye** - Whether the object is shown.  Parts, drawables, and deformers have this.
 
 Click an icon to toggle it.  :kbd:`Shift`-click to apply the change to the row and everything under it.
 
-Hiding a part hides everything inside it regardless of their own visibility.  See :doc:`/modelling/parts_and_drawables`.
+Hiding a part hides everything inside it regardless of their own visibility.  Hiding a deformer hides only its lattice in the viewport: The art that it deforms is still drawn and still moves with it, and the deformers nested in it stay shown.  A deformer is also hidden while the part that it belongs to is hidden.  See :doc:`/modelling/parts_and_drawables`.
 
 Renaming
 ========
@@ -100,7 +100,7 @@ Toggle Visibility
 	:Menu: Outliner row menu
 	:Shortcut: :kbd:`H`
 
-Shows or hides a part or drawable.  The menu entry changes the clicked row.  The shortcut toggles the active object and sets the rest of the selection to match.
+Shows or hides a part, a drawable, or a deformer.  The menu entry changes the clicked row.  The shortcut toggles the active object and sets the rest of the selection to match.
 
 Toggle Selectability
 --------------------
