@@ -2,7 +2,7 @@
 Modes
 *****
 
-A mode decides what the pointer and the keys do to the model, and what a selection means.  Umamo has three: Object Mode, Edit Mode, and Pose Mode.  The mode belongs to the whole document, so every 2D Viewport, and the UV Editor, change mode together.
+The mode sets what is edited and what the selection is made of.  Umamo has three modes: Object Mode, Edit Mode, and Pose Mode.  The mode is shared by every 2D Viewport and the UV Editor, so they all change together.
 
 Object, Edit, and Pose Mode
 ===========================
@@ -11,23 +11,23 @@ Object, Edit, and Pose Mode
 	:header-rows: 1
 
 	* - Mode
-	  - You work on
-	  - The model is drawn
+	  - Edits
+	  - Pose
 	  - Keys
 	* - :guilabel:`Object Mode`
 	  - Whole objects: drawables and warp deformers
-	  - At the pose the parameters give it
+	  - Set by the parameters
 	  - Can be keyed and edited
 	* - :guilabel:`Edit Mode`
-	  - The inside of one object: the vertices of meshes, or the points of one warp's lattice
-	  - At the default pose, whatever the parameters say
+	  - The vertices of meshes or the lattice points of warp deformers
+	  - Always the default pose
 	  - Cannot be changed
 	* - :guilabel:`Pose Mode`
 	  - The lattice points of warp deformers
-	  - At the pose the parameters give it
+	  - Set by the parameters
 	  - Can be keyed
 
-The :guilabel:`Select Mode` buttons, with the keys :kbd:`1`, :kbd:`2`, and :kbd:`3`, belong to Edit Mode and Pose Mode only.  See :doc:`/modelling/selecting`.
+The :guilabel:`Select Mode` buttons and their shortcuts :kbd:`1`, :kbd:`2`, and :kbd:`3` are only available in Edit Mode and Pose Mode.  See :doc:`/modelling/selecting`.
 
 .. figure:: /images/modelling/mode_list.png
 
@@ -36,49 +36,49 @@ The :guilabel:`Select Mode` buttons, with the keys :kbd:`1`, :kbd:`2`, and :kbd:
 Object Mode
 -----------
 
-Object Mode is the mode for the whole model.  A click selects an object, a box selects the objects it encloses, and :kbd:`G`, :kbd:`R`, and :kbd:`S` move, turn, and scale whole objects.
+Object Mode works on whole objects.  Clicking selects an object, dragging a box selects the objects inside it, and :kbd:`G`, :kbd:`R`, and :kbd:`S` move, rotate, and scale the selected objects.
 
-The model is drawn at the pose of the parameters.  Because an object is placed at rest, moving, turning, or scaling one is only allowed while every parameter is at its default.  See :doc:`/modelling/transforming`.
+The model is shown at the pose set by the parameters.  Objects can only be moved, rotated, or scaled while every parameter is at its default.  See :doc:`/modelling/transforming`.
 
 Edit Mode
 ---------
 
-Edit Mode works on the inside of an object, at rest.  It edits one of two kinds of thing:
+Edit Mode works inside an object at the default pose.  It edits one of two things:
 
-* The **mesh** of a drawable.  Select vertices, edges, or faces, move them, merge them, connect them, tear them apart.  Several drawables can be edited at once, and what is selected is kept apart for each of them.  See :doc:`/modelling/meshes`.
-* The **lattice** of a warp deformer.  Its grid points are moved the same way as vertices, and the keyed motion of the warp is resampled to follow.  See :doc:`/rigging/deformers`.
+* **Meshes** - The vertices, edges, and faces of drawables can be selected, moved, merged, connected, and ripped.  Several drawables can be edited at once and each keeps its own selection.  See :doc:`/modelling/meshes`.
+* **Lattices** - The lattice points of warp deformers are moved in the same way as vertices.  The keyed motion of the warp is resampled to follow the new shape.  See :doc:`/rigging/deformers`.
 
-What Edit Mode opens on depends on what is selected:
+What is edited depends on the selection when Edit Mode is entered:
 
-#. If the active object is a warp deformer, it opens on the lattices of the selected warp deformers.
-#. Otherwise it opens on the meshes of the selected drawables.
-#. If none of the selection has a mesh to edit, it opens on the drawable you edited last, or on the first drawable that can be edited, and selects it.
+#. If the active object is a warp deformer, the lattices of the selected warp deformers are edited.
+#. Otherwise the meshes of the selected drawables are edited.
+#. If nothing selected has a mesh, the drawable that was edited last is selected and edited, or else the first drawable that can be.
 
-While you are in Edit Mode the pose is held still.  The viewport draws the model at its default pose, and the Parameters editor shows every slider at its default and locks it.  The values you had are not lost.  They come back when you leave Edit Mode.  Keys cannot change in Edit Mode either: a key mark can be selected in the Keyform Sheet, and not dragged.  See :doc:`/editors/parameters`.
+The pose is locked in Edit Mode.  The viewport shows the model at its default pose and the Parameters editor shows every slider at its default and locks it.  The parameter values come back when leaving Edit Mode.  Keys can be selected in the Keyform Sheet but cannot be changed.  See :doc:`/editors/parameters`.
 
 Pose Mode
 ---------
 
-Pose Mode shapes the lattice of a warp deformer at the pose the parameters are at now, so that the shape can be keyed.  It is how a warp is made to move.  The model is not held still here.  You choose the pose by moving the parameters, and you shape the lattice at that pose.
+Pose Mode shapes the lattices of warp deformers at the current pose so that the shape can be keyed.  The pose is not locked: set the pose with the parameters and then shape the lattice at that pose.
 
-You drag the lattice points as you would in Edit Mode, and the shape is an edit that is **not keyed** yet.  The key, :kbd:`I`, or Insert Key by Type, :kbd:`K`, stores it.  Pose Mode is dealt with in full in :doc:`/rigging/posing_warps`.
+Lattice points are moved as they are in Edit Mode.  The new shape is an edit that is **not keyed** until it is stored with :guilabel:`Insert Keyframe` on :kbd:`I` or :guilabel:`Insert Key by Type` on :kbd:`K`.  See :doc:`/rigging/posing_warps`.
 
-Pose Mode opens on the selected warp deformers that the pose draws.  If there is none, it still opens with nothing to shape, and you can still move the parameters and key.
+Pose Mode edits the selected warp deformers that are drawn at the current pose.  It can still be entered when there are none, to move the parameters and insert keys.
 
 Switching Modes
 ===============
 
-There are three ways to change the mode:
+The mode can be changed with:
 
-* The mode list at the start of the 2D Viewport's header.
-* :kbd:`Tab` and :kbd:`Ctrl-Tab`, the two toggles below.
-* The command palette, which has :guilabel:`Object Mode`, :guilabel:`Edit Mode`, and :guilabel:`Pose Mode` as commands that set the mode directly.
+* The mode list at the left end of the 2D Viewport's header.
+* :kbd:`Tab` and :kbd:`Ctrl-Tab`.  See `Toggle Edit Mode`_ and `Toggle Pose Mode`_.
+* The :guilabel:`Object Mode`, :guilabel:`Edit Mode`, and :guilabel:`Pose Mode` commands in the command palette.
 
-Each change of mode is one undo step.
+Changing the mode is an undo step.
 
-Selecting changes what the next mode shows, so select first.  Going from Edit Mode back to Object Mode keeps the vertex selection of each object that you edited, and it is brought back the next time you enter Edit Mode.
+The selection decides what the next mode edits, so select first.  Leaving Edit Mode keeps the element selection of each object that was edited and restores it the next time Edit Mode is entered.
 
-A document that was saved in Edit Mode or Pose Mode reopens in it, but only if the mode could be entered now.  Otherwise it opens in Object Mode.
+A puppet file that was saved in Edit Mode or Pose Mode opens in that mode if it can still be entered.  Otherwise it opens in Object Mode.
 
 Toggle Edit Mode
 ----------------
@@ -89,9 +89,7 @@ Toggle Edit Mode
 	:Command palette: :guilabel:`Toggle Edit Mode`
 	:Shortcut: :kbd:`Tab`
 
-Enters Edit Mode from Object Mode or Pose Mode.  In Edit Mode it goes back to the mode that Edit Mode was entered from.  If that was Pose Mode and the model can no longer be posed, because its deformers are gone, it goes to Object Mode.
-
-:kbd:`Tab` is not bound in the Cubism keymap preset.  The mode list and the command palette work with every preset.  See :doc:`/interface/keymap`.
+Enters Edit Mode from Object Mode or Pose Mode.  In Edit Mode it returns to the mode that Edit Mode was entered from.  If that was Pose Mode and the puppet no longer has deformers, it returns to Object Mode.
 
 Toggle Pose Mode
 ----------------
@@ -102,12 +100,12 @@ Toggle Pose Mode
 	:Command palette: :guilabel:`Toggle Pose Mode`
 	:Shortcut: :kbd:`Ctrl-Tab`
 
-Enters Pose Mode, and in Pose Mode goes back to the mode it was entered from.  :kbd:`Ctrl-Tab` is the same in all three presets.
+Enters Pose Mode.  In Pose Mode it returns to the mode that Pose Mode was entered from.  On macOS this shortcut uses the Control key and not :kbd:`Cmd`.
 
 When a Mode Refuses to Open
 ===========================
 
-A mode that cannot open leaves you where you are.  Most of the refusals say why in a notice by the pointer; see :doc:`/troubleshooting/common_messages`.
+A mode that cannot be entered leaves the current mode as it is.  In most cases a notice by the pointer says why.  See :doc:`/troubleshooting/common_messages`.
 
 .. list-table::
 	:header-rows: 1
@@ -116,22 +114,22 @@ A mode that cannot open leaves you where you are.  Most of the refusals say why 
 	  - Cause
 	  - What to do
 	* - Edit
-	  - The active object is a rotation deformer.  ``Rotation deformer editing is not yet built.``
+	  - The active object is a rotation deformer.  ``Rotation deformers can't be edited yet.``
 	  - Select a warp deformer or a drawable.
 	* - Edit
 	  - The warp deformer has no lattice.  ``This warp deformer has no lattice to edit.``
-	  - There is nothing to edit in it.
+	  - There is nothing in it to edit.
 	* - Edit
-	  - The warp deformer is hidden at the default pose, because a part or a deformer above it is.  ``This warp deformer is not drawn at the default pose, so its lattice cannot be edited.``
+	  - A part or deformer above the warp deformer is hidden.  ``This warp deformer is not drawn at the default pose, so its lattice cannot be edited.``
 	  - Show what is above it.  See :doc:`/editors/outliner`.
 	* - Edit
-	  - Every selected drawable is hidden by a part or a deformer above it.  ``Nothing to edit, every selected drawable is hidden by a parent.``
-	  - Show the parent, or select something else.
+	  - A part or deformer above every selected drawable is hidden.  ``Nothing to edit, every selected drawable is hidden by a parent.``
+	  - Show the parent or select something else.
 	* - Edit
-	  - Nothing selected can be edited, and the document has no drawable with a mesh.
-	  - No notice appears.  Generate a mesh for a drawable first.  See :doc:`/modelling/generate_mesh`.
+	  - Nothing selected can be edited and the puppet has no drawable with a mesh.  No notice is shown.
+	  - Generate a mesh for a drawable first.  See :doc:`/modelling/generate_mesh`.
 	* - Pose
-	  - The document has no deformers.  ``Pose mode needs a deformer to pose.``
+	  - The puppet has no deformers.  ``Pose mode needs a deformer to pose.``
 	  - Create a warp deformer.  See :doc:`/rigging/deformers`.
 
 .. seealso::

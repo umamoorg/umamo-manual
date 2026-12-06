@@ -2,7 +2,7 @@
 Modelling
 *********
 
-Modelling is the work of giving a model its shape: deciding which pieces of art there are, how they are grouped and stacked, how finely each one is meshed, and how it is cut, blended, and tinted.  It comes between importing the artwork and rigging it.  The art is there, and it does not move yet.  This chapter is about the tools for that work.  Moving the model is in :doc:`/rigging/index`.
+Modelling is the work between importing artwork and rigging it: arranging the parts and drawables, setting how they are stacked, blended, and masked, and building the meshes that the deformers and armature(rig) deforms.  This chapter covers the tools for that work.  See :doc:`/rigging/index` for making the model move.
 
 .. toctree::
 	:maxdepth: 1
@@ -20,44 +20,44 @@ Modelling is the work of giving a model its shape: deciding which pieces of art 
 Parts, Drawables, and Deformers
 ===============================
 
-A model is made of three kinds of objects.
+A model is made of three kinds of objects:
 
 :doc:`Drawables </modelling/parts_and_drawables>`
-	The pieces of art.  A drawable has a mesh, which is what the art is stretched over, and the settings of how it is stacked, blended, and masked.  There is one for each layer of an artwork file.
+	The pieces of art.  A drawable has a mesh that its art is drawn on and settings for how it is stacked, blended, and masked.  Importing artwork creates one for each layer.
 
 :doc:`Parts </modelling/parts_and_drawables>`
-	The folders.  A part groups drawables and other parts, to stack them and to show or hide them together, and it can draw its contents as one picture.
+	Groups of drawables and other parts.  A part stacks, shows, and hides its contents together and can draw them as one layer.
 
 :doc:`Deformers </rigging/deformers>`
-	The things that move drawables.  A warp deformer bends what is inside it with a lattice, and a rotation deformer turns it about a pivot.  They belong to rigging, and modelling is where you make the meshes they will bend.
+	Move the drawables.  A warp deformer bends its contents with a lattice and a rotation deformer rotates them around a pivot.  Deformers are part of rigging, but the meshes that they bend are made here.
 
-The first two are arranged in a tree that sets the stacking order.  The deformers are arranged in another tree that sets how things move.  Every drawable is in both.  See :doc:`/modelling/parts_and_drawables`.
+Parts and drawables are arranged in a tree that sets the stacking order.  Deformers are arranged in a second tree that sets how things move.  Every drawable is in both.  See :doc:`/modelling/parts_and_drawables`.
 
 Where Modelling Happens
-======================
+=======================
 
-Most of it is in the **Modelling** workspace, which Umamo opens in.  See :doc:`/interface/workspaces`.
+Most modelling is done in the default Modelling workspace, which is the workspace that Umamo opens with.  See :doc:`/interface/workspaces`.
 
-:doc:`The 2D Viewport </editors/viewport_2d/index>`
-	Where you select, move, and shape the model.  Its mode decides what the pointer does: whole objects in Object Mode, meshes and lattices in Edit Mode, lattices at a pose in Pose Mode.  See :doc:`/modelling/modes`.
+:doc:`2D Viewport </editors/viewport_2d/index>`
+	Where the model is selected, moved, and shaped.  The mode sets what is edited: whole objects in Object Mode, meshes and lattices in Edit Mode, and lattices at a pose in Pose Mode.  See :doc:`/modelling/modes`.
 
-:doc:`The Outliner </editors/outliner>`
-	The tree of parts, drawables, and deformers.  It selects, renames, hides, deletes, and moves.
+:doc:`Outliner </editors/outliner>`
+	Lists the parts, drawables, and deformers as a tree.  Objects are selected, renamed, hidden, deleted, and reparented here.
 
-:doc:`The Properties editor </editors/properties/index>`
-	The settings of what is selected, such as the draw order, the blend mode, and the masks, and the exact position and size of an object.
+:doc:`Properties </editors/properties/index>`
+	Has the settings of the selected object, such as its draw order, blend mode, and masks, and its exact position and size.
 
-:doc:`The UV Editor </editors/uv_editor/index>`
-	Where the texture coordinates of a mesh are edited, and where the art is placed on the atlas.  It shares its selection, its select modes, and its snapping with the viewport.
+:doc:`UV Editor </editors/uv_editor/index>`
+	Where the texture coordinates of a mesh are edited and art is placed on the atlas.  It shares the selection, select mode, and snapping with the viewport.
 
-A typical order of work is:
+A typical order of work:
 
-#. **Add the artwork**, and let Umamo make a drawable and a first mesh for each layer.  See :doc:`/artwork/importing`.
-#. **Arrange** the parts and the stacking in the Outliner, and set the blend modes and the masks.
-#. **Mesh** the drawables that need to bend: generate them again with settings that suit them, and then edit by hand where the mesh falls short.  See :doc:`/modelling/generate_mesh` and :doc:`/modelling/meshes`.
-#. **Rig**: wrap the meshes in deformers and key the parameters.  See :doc:`/rigging/index`.
+#. **Import the artwork** - Each layer becomes a drawable with an initial mesh.  See :doc:`/artwork/importing`.
+#. **Arrange** - Organize the parts and the stacking order in the Outliner and set the blend modes and masks.
+#. **Mesh** - Regenerate the meshes of the drawables that need to bend with settings that suit them, then edit them by hand where needed.  See :doc:`/modelling/generate_mesh` and :doc:`/modelling/meshes`.
+#. **Rig** - Wrap the meshes in deformers and key the parameters.  See :doc:`/rigging/index`.
 
-None of these is final.  You can come back to any of them, and regenerating a mesh keeps the rig that is on it.
+Any step can be revisited later.  Regenerating a mesh keeps the rig that is on it.
 
 .. seealso::
 

@@ -2,13 +2,12 @@
 Proportional Editing
 ********************
 
-Proportional editing moves, turns, or scales the vertices **near** the selection along with it, less the farther they are.  Move one vertex of a cheek and the skin around it follows in a smooth swell, where without it the vertex would be pulled out of the surface on its own.  It is a tool for shaping, and for any change that must blend into what is around it.
+Proportional editing moves, rotates, or scales the vertices near the selection along with it, with less effect the farther away they are.  For example, moving one vertex of a cheek also moves the vertices around it, so the change blends into the rest of the mesh.
 
-It works in Edit Mode and in Pose Mode, with Grab, Rotate, and Scale, on vertices and on lattice points.  It is not offered in Object Mode.  The UV Editor has it too; see :doc:`/editors/uv_editor/editing`.
+It works with Grab, Rotate, and Scale in Edit Mode and Pose Mode, on vertices and on lattice points.  It is not available in Object Mode.  The UV Editor has it too.  See :doc:`/editors/uv_editor/editing`.
 
 .. video:: /images/modelling/proportional.mp4
 	:caption: Proportional editing during a grab.
-	:width: 100%
 	:autoplay:
 	:loop:
 	:muted:
@@ -16,80 +15,81 @@ It works in Edit Mode and in Pose Mode, with Grab, Rotate, and Scale, on vertice
 Enabling It
 ===========
 
-* Press :kbd:`O` over the viewport to turn proportional editing on and off.
-* Or click the glyph in the proportional control of the header, which is in two halves.  The glyph toggles it, and the arrow opens a panel with the :guilabel:`Connected Only` check, the list of falloff curves, and :guilabel:`Proportional Size`.
-* Or run :guilabel:`Toggle Proportional Editing` from the command palette.
+Proportional editing is toggled with:
 
-A notice confirms the change: ``Proportional editing on.`` or ``Proportional editing off.``  While a transform is running, the badge at the top of the viewport adds the falloff and the size, such as ``Proportional Smooth · 200``.
+* :kbd:`O` with the pointer over the viewport.
+* The proportional editing control in the header.  Its button toggles proportional editing, and the dropdown beside it has :guilabel:`Connected Only`, the falloff curves, and :guilabel:`Proportional Size`.
+* :guilabel:`Toggle Proportional Editing` in the command palette.
 
-The panel is dimmed while the tool is off, but it works, so you can set the falloff and the size before you turn it on.  The last setup is remembered when you turn it off and on, it is not an undo step, and it is saved with the document.  Turning it on or off does not change anything in the model by itself: it changes what the next transform does.
+A notice confirms the change.  During a transform, the badge at the top of the viewport also shows the falloff and the size, such as ``Proportional Smooth · 200``.
+
+The settings in the dropdown can be changed while proportional editing is off.  They are kept when it is toggled and are saved into the puppet file.  Toggling it is not an undo step and only affects the next transform.
 
 Falloff Curves
 ==============
 
-The **falloff** is how the influence fades from full, at the selection, to nothing, at the edge of the reach.  Eight curves are offered.  Choose one in the panel of the header, with :guilabel:`Falloff` in the operation strip, or with a command of the palette, :guilabel:`Proportional Falloff: Smooth` and its seven companions.  :guilabel:`Smooth` is the first choice.
+The **falloff** is how the influence fades from full at the selection to nothing at the edge of the size.  There are eight curves and the default is :guilabel:`Smooth`.  Choose one in the dropdown in the header, with :guilabel:`Falloff` in the operation strip, or with :guilabel:`Proportional Falloff: Smooth` and the seven other commands like it in the command palette.
 
-The table gives the influence half way between the selection and the edge of the reach.  The closer it is to 1, the more the vertices keep moving as far out as the edge.
+The table gives the influence halfway between the selection and the edge.  The closer it is to 1, the more the vertices far from the selection move.
 
 .. list-table::
 	:header-rows: 1
 
 	* - Falloff
-	  - Influence half way out
+	  - Influence halfway
 	  - Shape
 	* - :guilabel:`Smooth`
 	  - 0.5
-	  - An S curve: soft at the selection and soft at the edge.
+	  - An S curve that is soft at the selection and at the edge.
 	* - :guilabel:`Sphere`
 	  - 0.87
-	  - Stays high, and falls away quickly at the edge, like a dome.
+	  - Stays high and falls away quickly at the edge, like a dome.
 	* - :guilabel:`Root`
 	  - 0.71
-	  - Falls gently at first and steeply at the edge, and stays fuller than a straight line.
+	  - Falls gently at first and steeply at the edge, and stays above a straight line.
 	* - :guilabel:`Inverse Square`
 	  - 0.75
-	  - Flat at the selection, and falling faster toward the edge.
+	  - Flat at the selection and falls faster toward the edge.
 	* - :guilabel:`Sharp`
 	  - 0.25
-	  - Falls steeply near the selection and flattens at the edge.  A narrow peak.
+	  - Falls steeply near the selection and flattens at the edge.
 	* - :guilabel:`Linear`
 	  - 0.5
 	  - A straight line down to the edge.
 	* - :guilabel:`Constant`
 	  - 1
-	  - No fade.  Everything inside the reach moves as much as the selection does.
+	  - No fade.  Everything inside the size moves as much as the selection.
 	* - :guilabel:`Random`
 	  - Between 0 and 0.5
-	  - The linear fade, scaled by a number between 0 and 1 that each vertex has of its own.  It is the same every time for the same vertex.
+	  - The linear falloff scaled by a random number between 0 and 1 for each vertex.  The number is always the same for the same vertex.
 
 Proportional Size
 =================
 
-The **size** is the reach: how far from the selection the influence goes before it is nothing.  It is a distance in pixels of the canvas, from 1 to 100000, and it starts at 200.
+The **size** is how far the influence reaches from the selection.  It is a distance in pixels of the canvas from 1 to 100000.  The default is 200.
 
-* Turn the **mouse wheel** while a transform is running to change it.  Each step makes it 1.1 times larger or smaller, so a step is a fair fraction of the size at any scale.  A circle shows the reach.
-* Type it in the :guilabel:`Proportional Size` field of the panel in the header.
-* Change it after the transform in the operation strip; see `Adjusting After the Fact`_.
+* **Wheel** - Changes the size during a transform.  Each step makes it 1.1 times larger or smaller.  A circle shows the size.
+* :guilabel:`Proportional Size` - The field in the dropdown in the header.
+* **Operation strip** - Changes the size after the transform.  See `Adjusting After the Fact`_.
 
-The UV Editor keeps its own size, in texels, because a texture is measured in texels.  See :doc:`/editors/uv_editor/editing`.
+The UV Editor has its own size, which is measured in texels.  See :doc:`/editors/uv_editor/editing`.
 
 Connected Only
 ==============
 
-By default the reach is a distance in a straight line, so a vertex of the other cheek, or of a neighboring piece of art, can be moved because it is near in space.  :guilabel:`Connected Only` measures the distance **along the edges of the mesh** instead, so the influence spreads through the geometry that is joined to the selection and never jumps a gap.  Use it for a finger that is close to the next one.
+By default the distance is measured in a straight line, so nearby vertices that are not joined to the selection are also moved, such as those of the other cheek or of a neighboring piece of art.  :guilabel:`Connected Only` measures the distance along the edges of the mesh instead, so the influence only spreads through geometry that is joined to the selection.  Use it for something like a finger that is close to the next one.
 
-Press :kbd:`Alt-O` to turn it on and off, tick it in the panel of the header, or run :guilabel:`Toggle Proportional Connected Only`.  The notices are ``Proportional editing: Connected only.`` and ``Proportional editing: All within radius.``
+Toggle it with :kbd:`Alt-O`, the checkbox in the dropdown in the header, or :guilabel:`Toggle Proportional Connected Only` in the command palette.  A notice confirms the change.
 
 Adjusting After the Fact
 ========================
 
-When a transform is confirmed, the operation strip lists its numbers and, below them, four rows for proportional editing: :guilabel:`Proportional Editing`, :guilabel:`Falloff`, :guilabel:`Proportional Size`, and :guilabel:`Connected Only`.  Change one and the transform is run again from where it started, so you can try the curves and sizes, and watch the mesh.  The change is part of the same undo step.  Open the strip with :kbd:`F9`, or click its title.  See :doc:`/interface/operation_strip`.
+After a transform is confirmed, the operation strip has four rows for proportional editing below the values of the transform: :guilabel:`Proportional Editing`, :guilabel:`Falloff`, :guilabel:`Proportional Size`, and :guilabel:`Connected Only`.  Changing one redoes the transform from where it started as part of the same undo step.  To view them click on the strip's title or press :kbd:`F9`.  See :doc:`/interface/operation_strip`.
 
 Current Limitations
 ===================
 
-* Proportional editing does not apply to :guilabel:`Duplicate`, :guilabel:`Rip`, and :guilabel:`Vertex Slide`.  Duplicate and Rip begin with a Grab that ignores it, and Vertex Slide moves one vertex along an edge.
-* The Cubism keymap preset does not bind :kbd:`O` or :kbd:`Alt-O`.  Use the header.  See :doc:`/interface/keymap`.
+Proportional editing does not apply to :guilabel:`Duplicate`, :guilabel:`Rip`, or :guilabel:`Vertex Slide`.  Duplicate and Rip start a Grab that ignores it, and Vertex Slide only moves one vertex.
 
 .. seealso::
 
