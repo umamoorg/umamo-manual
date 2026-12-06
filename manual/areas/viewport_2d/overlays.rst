@@ -14,7 +14,7 @@ The overlay controls are at the end of the header of a 2D Viewport or UV Editor:
 
 Hover over an entry in the list for a description.
 
-.. figure:: /images/editors/viewport_overlays.png
+.. figure:: /images/areas/viewport_overlays.png
 
 	The Viewport Overlays list.
 
@@ -42,7 +42,7 @@ The lines through the world origin.  X is horizontal and Z is vertical.  Only in
 2D Cursor
 ---------
 
-The marker of the 2D cursor, or of the UV cursor in the UV Editor.  Hiding the marker does not disable the cursor as a pivot or snapping target.  See :doc:`/editors/viewport_2d/index`.
+The marker of the 2D cursor, or of the UV cursor in the UV Editor.  Hiding the marker does not disable the cursor as a pivot or snapping target.  See :doc:`/areas/viewport_2d/index`.
 
 Text
 ====
@@ -106,11 +106,11 @@ The overlay colors are set in the :guilabel:`Colors` category.  See :doc:`/inter
 UV Editor Differences
 =====================
 
-The UV Editor does not have :guilabel:`X/Z Axis`, :guilabel:`Selection Tint`, :guilabel:`Deformers`, :guilabel:`Wireframe`, or :guilabel:`Cull Hidden`.  Its grid is in texels and the :guilabel:`Opacity` field under :guilabel:`Geometry` applies to the outlines of the islands.  See :doc:`/editors/uv_editor/index`.
+The UV Editor does not have :guilabel:`X/Z Axis`, :guilabel:`Selection Tint`, :guilabel:`Deformers`, :guilabel:`Wireframe`, or :guilabel:`Cull Hidden`.  Its grid is in texels and the :guilabel:`Opacity` field under :guilabel:`Geometry` applies to the outlines of the islands.  See :doc:`/areas/uv_editor/index`.
 
 .. seealso::
 
-	* :doc:`/editors/viewport_2d/navigation`
-	* :doc:`/editors/uv_editor/index`
+	* :doc:`/areas/viewport_2d/navigation`
+	* :doc:`/areas/uv_editor/index`
 	* :doc:`/interface/settings`
 	* :doc:`/modelling/snapping`

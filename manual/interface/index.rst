@@ -2,9 +2,9 @@
 Interface
 *********
 
-This chapter is about the Umamo Editor window.  The window is divided into areas that each show an editor, grouped into workspaces.  Every action is a command, and a command can be reached from a menu, a shortcut, the command palette, a pie menu, or the right-click menu of an editor area.
+This chapter is about the Umamo window.  The window is divided into areas, grouped into workspaces.  Every action is a command, and a command can be reached from a menu, a shortcut, the command palette, a pie menu, or the right-click menu of an area.
 
-The editors, such as the 2D Viewport and the Outliner, are described in :doc:`/editors/index`.
+The area types, such as the 2D Viewport and the Outliner, are described in :doc:`/areas/index`.
 
 .. toctree::
 	:maxdepth: 1

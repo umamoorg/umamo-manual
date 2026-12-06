@@ -7,9 +7,9 @@ The keymap is the list of keyboard shortcuts mapped to commands.  Umamo comes wi
 How Bindings Work
 =================
 
-A binding connects a **chord** to a **command**.  A chord is a key and the modifier keys held down simultaneously: :kbd:`G`, :kbd:`Ctrl-S`, :kbd:`Shift-Alt-Z`.
+A binding connects a **shortcut** to a **command**.  A shortcut is a key and the modifier keys held down simultaneously: :kbd:`G`, :kbd:`Ctrl-S`, :kbd:`Shift-Alt-Z`.
 
-* **One chord runs one command.**  A command can have more than one chord, such as the two that open the command palette.
+* **One shortcut runs one command.**  A command can have more than one shortcut, such as the two that open the command palette.
 * **A binding names a key by its position.**  The shortcut stays on the same physical key, whatever the layout of your keyboard.  The letters in this manual and in Umamo's menus name keys by their place on a US QWERTY keyboard.
 * **The primary modifier changes with the system.**  Where this manual writes :kbd:`Ctrl`, it means :kbd:`Ctrl` on Windows and Linux and :kbd:`Cmd` on MacOS.  MacOS does have one exception to that rule, which is :kbd:`Ctrl-Tab` for Toggle Pose Mode.  This is because :kbd:`Cmd-Tab` belongs to the operating system.
 * **Shortcuts act where the pointer is.**  See `Context`_.
@@ -92,7 +92,7 @@ To change a shortcut:
 #. Press the keys you want.
 #. If the keys already run another command, Umamo asks: ``Ctrl+S is already bound to “Save Puppet”.  Reassign it?``  :guilabel:`Reassign` gives the keys to this command, and the other command loses them.  :guilabel:`Cancel` backs out of changing the shortcut.
 
-Press :kbd:`Escape` on its own to give up without a change.  A modifier key on its own is not a chord, so Umamo waits for the key that goes with it.
+Press :kbd:`Escape` on its own to give up without a change.  A modifier key on its own is not a shortcut, so Umamo waits for the key that goes with it.
 
 The small button at the right of a row clears the shortcut, and it reads :guilabel:`Unbound` afterwards.  The row shows one shortcut for a command, the first it has.  Changing it replaces that one, and a command's other shortcuts stay.
 
@@ -101,7 +101,7 @@ The small button at the right of a row clears the shortcut, and it reads :guilab
 Where Overrides Are Stored
 ==========================
 
-The preset is saved in your settings file as ``input.keybinding.preset``, and your changes as ``input.keybinding.overrides``.  Overrides are a list of chords, each with the command it runs.  A chord with an empty command is unbound: it hides a chord of the preset.
+The preset is saved in your settings file as ``input.keybinding.preset``, and your changes as ``input.keybinding.overrides``.  Overrides are a list of shortcuts, each with the command it runs.  A shortcut with an empty command is unbound: it hides a shortcut of the preset.
 
 .. code-block:: json
 
@@ -129,12 +129,12 @@ There are some keymap conventions that are global operating system conventions a
 * :kbd:`1` to :kbd:`8` pick from an open pie menu.  See :doc:`/interface/pie_menus`.
 * Every key goes to a shortcut that is being captured, to a text field that is being typed in, and to an open menu.
 
-You can bind these keys to commands and they will work whenever none of the above is going on.  A bare :kbd:`Escape` cannot be captured in the Keybindings editor because it cancels the capture.  A modifier on its own and keys without a name in Umamo, such as media keys, cannot be bound.
+You can bind these keys to commands and they will work whenever none of the above is going on.  A bare :kbd:`Escape` cannot be captured in the :guilabel:`Keybindings` category because it cancels the capture.  A modifier on its own and keys without a name in Umamo, such as media keys, cannot be bound.
 
 Context
 =======
 
-A chord runs the same command everywhere, but the command may do different things in different places.
+A shortcut runs the same command everywhere, but the command may do different things in different places.
 
 * **The area under the pointer.**  :kbd:`G` grabs vertices in the 2D Viewport and UVs in the UV Editor.  :kbd:`Shift-S` opens the Snap pie in one and the UV Snap pie in the other.  The zoom and framing keys work on the area that has the pointer.  See :doc:`/interface/window_system`.
 * **The mode.**  A command only runs when it applies.  The keys for vertex tools do nothing in Object Mode.

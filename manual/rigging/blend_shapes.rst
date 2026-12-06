@@ -19,7 +19,7 @@ A blend shape can also have **weight limits**, which Cubism calls blend shape li
 Creating the Parameter
 ======================
 
-A blend shape is driven by a parameter of the blend shape kind.  Create one with :guilabel:`Add Blend Shape Parameter` in the :guilabel:`Add Parameter` menu or the context menu of the Parameters editor.  It is named ``New Parameter``, ranges from -1 to 1 and has a square thumb.  The entry is only available when the runtime target supports blend shape parameters, which is Cubism 4.2 compatible and later.  See :doc:`/rigging/parameters`.
+A blend shape is driven by a parameter of the blend shape kind.  Create one with :guilabel:`Add Blend Shape Parameter` in the :guilabel:`Add Parameter` menu or the context menu of the Parameters area.  It is named ``New Parameter``, ranges from -1 to 1 and has a square thumb.  The entry is only available when the runtime target supports blend shape parameters, which is Cubism 4.2 compatible and later.  See :doc:`/rigging/parameters`.
 
 Umamo cannot create the shapes that the parameter drives yet, so a new blend shape parameter does nothing until a model has shapes for it.  See `Current Limitations`_.
 
@@ -28,9 +28,9 @@ Viewing Blend Shapes
 
 Blend shapes play in every viewport as their parameter is moved.  The blend shapes of a model are shown in three places:
 
-* **Properties** - The Data tab has a :guilabel:`Blend Shapes` section for a drawable or a deformer that has any.  It has a read-only line for each blend shape with the name of its parameter and its number of keys, such as ``Smile: 3 key(s)``.  See :doc:`/editors/properties/data_tab`.
-* **Parameters** - The keys of blend shapes are drawn on the tracks of their parameters as squares, next to the circles of keyforms.  The marks come from every object in the model.  See :doc:`/editors/parameters`.
-* **Keyform Sheet** - A :guilabel:`Blend Shape` track is shown under each object that has one for the targeted parameter.  Its square marks are read-only and cannot be selected, moved, or removed.  The :guilabel:`Blend Shape Tracks` filter hides these tracks.  See :doc:`/editors/keyform_sheet`.
+* **Properties** - The Data tab has a :guilabel:`Blend Shapes` section for a drawable or a deformer that has any.  It has a read-only line for each blend shape with the name of its parameter and its number of keys, such as ``Smile: 3 key(s)``.  See :doc:`/areas/properties/data_tab`.
+* **Parameters** - The keys of blend shapes are drawn on the tracks of their parameters as squares, next to the circles of keyforms.  The marks come from every object in the model.  See :doc:`/areas/parameters`.
+* **Keyform Sheet** - A :guilabel:`Blend Shape` track is shown under each object that has one for the targeted parameter.  Its square marks are read-only and cannot be selected, moved, or removed.  The :guilabel:`Blend Shape Tracks` filter hides these tracks.  See :doc:`/areas/keyform_sheet`.
 
 .. figure:: /images/rigging/blend_shapes.webp
 
@@ -81,4 +81,4 @@ Current Limitations
 	* :doc:`/rigging/parameters`
 	* :doc:`/rigging/keyforms`
 	* :doc:`/files/runtime_targets`
-	* :doc:`/editors/properties/data_tab`
+	* :doc:`/areas/properties/data_tab`

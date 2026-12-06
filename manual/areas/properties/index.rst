@@ -2,18 +2,18 @@
 Properties
 **********
 
-The Properties editor shows the settings of the puppet, and the settings of the selected item.  It is where you type exact values, choose a blend mode, bind an object to a parent, and read what a runtime target restricts.  The options displayed in this tab are dependent on the selected item and it's editor mode, and the controls that the puppet's runtime target cannot play are left out.
+The Properties area shows the settings of the puppet, and the settings of the selected item.  It is where you type exact values, choose a blend mode, bind an object to a parent, and read what a runtime target restricts.  The options displayed in this tab are dependent on the selected item and its editor mode, and the controls that the puppet's runtime target cannot play are left out.
 
 .. toctree::
 	:maxdepth: 1
 
-	document_tab
+	puppet_tab
 	object_tab
 	data_tab
 
-.. figure:: /images/editors/properties.png
+.. figure:: /images/areas/properties.png
 
-	The Properties editor.
+	The Properties area.
 
 Layout
 ======
@@ -30,15 +30,15 @@ Tabs and When They Appear
 There are three tabs, always in this order.
 
 :guilabel:`Puppet (Document)`
-	The settings of the whole puppet.  It is always there, with nothing selected as well.  See :doc:`/editors/properties/document_tab`.
+	The settings of the whole puppet.  It is always there, with nothing selected as well.  See :doc:`/areas/properties/puppet_tab`.
 
 :guilabel:`Object`
-	Where the item is, and what it is bound to.  It needs an item.  See :doc:`/editors/properties/object_tab`.
+	Where the item is, and what it is bound to.  It needs an item.  See :doc:`/areas/properties/object_tab`.
 
 :guilabel:`Data`
-	What the item is made of.  It needs an item, and its icon depends on the item ie. whether it's a mesh, a warp deformer, a rotation deformer, or a part.  See :doc:`/editors/properties/data_tab`.
+	What the item is made of.  It needs an item, and its icon depends on the item ie. whether it's a drawable, a warp deformer, a rotation deformer, or a part.  See :doc:`/areas/properties/data_tab`.
 
-The item is the **active** one of the selection, even when several things are selected.  When nothing is active, it is the one that was active last, so the tabs do not vanish when you click an empty place.  An item that was deleted no longer counts.  The Item tab of the sidebar shows the active item.  See :doc:`/editors/viewport_2d/sidebar`.
+The item is the **active** one of the selection, even when several things are selected.  When nothing is active, it is the one that was active last, so the tabs do not vanish when you click an empty place.  An item that was deleted no longer counts.  The Item tab of the sidebar shows the active item.  See :doc:`/areas/viewport_2d/sidebar`.
 
 If you saved a puppet file with the Object tab open and open it with nothing selected, the area shows the Puppet tab, and goes back to the Object tab when an item is selected.
 
@@ -83,7 +83,7 @@ Type in the search field of the header to find a setting by its name.  The match
 
 When nothing matches, the area says ``No matching properties.``  Clear the field to get your tabs and folds back.
 
-.. figure:: /images/editors/properties_search.png
+.. figure:: /images/areas/properties_search.png
 
 	Searching the properties.
 
@@ -126,9 +126,9 @@ Orange
 
 The tint is a wash over the field with the same color on its text.  The colors are the ones Blender uses for keyframes, and they are the same in the light and the dark theme.
 
-Editing a field that has a track does not change the track.  The new value shows in the viewport as a pending edit, in orange, and it is lost the next time you move a parameter.  To keep it, **key** it: point at the field and press :kbd:`I`.  :kbd:`Alt-I` takes the key at the parameters off again.  The context menu of the field has :guilabel:`Insert Keyframe` and :guilabel:`Delete Keyframe` as well, with the shortcuts that are bound.  They work in Object Mode and in Pose Mode, and they are dimmed in Edit Mode.  See :doc:`/editors/keyform_sheet`, :doc:`/rigging/keyforms`, and :doc:`/interface/keymap`.
+Editing a field that has a track does not change the track.  The new value shows in the viewport as a pending edit, in orange, and it is lost the next time you move a parameter.  To keep it, **key** it: point at the field and press :kbd:`I`.  :kbd:`Alt-I` takes the key at the parameters off again.  The context menu of the field has :guilabel:`Insert Key` and :guilabel:`Delete Key` as well, with the shortcuts that are bound.  They work in Object Mode and in Pose Mode, and they are dimmed in Edit Mode.  See :doc:`/areas/keyform_sheet`, :doc:`/rigging/keyforms`, and :doc:`/interface/keymap`.
 
-Where the key lands is decided by the parameter that is targeted for keying, which you choose in the Parameters editor.  See :doc:`/editors/parameters`.
+Where the key lands is decided by the parameter that is targeted for keying, which you choose in the Parameters area.  See :doc:`/areas/parameters`.
 
 Editing Values
 ==============
@@ -158,12 +158,12 @@ A field that cannot be edited now, such as a position in Pose Mode, is dimmed an
 Relations and Lists of Relations
 --------------------------------
 
-A field that binds the item to another one, such as :guilabel:`Parent Deformer`, is a search box: click it, type part of a name, and press :kbd:`Enter` to take the match that is highlighted.  The arrow keys move the highlight.  It has a button that clears the relation, and a dropper that picks the item from the viewport or the Outliner.  See :doc:`/editors/properties/object_tab`.
+A field that binds the item to another one, such as :guilabel:`Parent Deformer`, is a search box: click it, type part of a name, and press :kbd:`Enter` to take the match that is highlighted.  The arrow keys move the highlight.  It has a button that clears the relation, and a dropper that picks the item from the viewport or the Outliner.  See :doc:`/areas/properties/object_tab`.
 
 Runtime Target Gating
 =====================
 
-The :guilabel:`Runtime` setting of the puppet says which Cubism runtime the model is for.  The Properties editor does not offer what that runtime cannot play.
+The :guilabel:`Runtime` setting of the puppet says which Cubism runtime the model is for.  The Properties area does not offer what that runtime cannot play.
 
 * A **row** for a feature that the target lacks is left out.  This covers :guilabel:`Multiply Color`, :guilabel:`Screen Color`, :guilabel:`Invert Mask`, :guilabel:`Bilinear (Quad)`, and the isolated-part controls.
 * A **list** offers the values that the target supports, and the value the item has now, even when the target does not support it.  This covers :guilabel:`Blend`, :guilabel:`Alpha`, and :guilabel:`Group Mode`.
@@ -172,8 +172,8 @@ The setting hides controls and takes nothing from the puppet.  An item that uses
 
 .. seealso::
 
-	* :doc:`/editors/properties/document_tab`
-	* :doc:`/editors/properties/object_tab`
-	* :doc:`/editors/properties/data_tab`
-	* :doc:`/editors/keyform_sheet`
+	* :doc:`/areas/properties/puppet_tab`
+	* :doc:`/areas/properties/object_tab`
+	* :doc:`/areas/properties/data_tab`
+	* :doc:`/areas/keyform_sheet`
 	* :doc:`/files/runtime_targets`

@@ -2,16 +2,16 @@
 Object Tab
 **********
 
-The Object tab is about the item as a whole: it's position, and relations.  It has two sections, :guilabel:`Transform` and :guilabel:`Relations`.  See :doc:`/editors/properties/index` for which item the tab shows.
+The Object tab is about the item as a whole: Its position, and relations.  It has two sections, :guilabel:`Transform` and :guilabel:`Relations`.  See :doc:`/areas/properties/index` for which item the tab shows.
 
-.. figure:: /images/editors/properties_object.png
+.. figure:: /images/areas/properties_object.png
 
 	The Object tab of a drawable.
 
 Transform
 =========
 
-The rows of :guilabel:`Transform` measure the item where it is in the viewport, at the pose that is shown, and not where it is in its own deformer.  Positions are measured from the world axes, in pixels, and a Z value measures up.  See :doc:`/editors/properties/document_tab` for the axes.  The names are the ones the sidebar uses, and the sidebar shows the same rows in Object Mode.  See :doc:`/editors/viewport_2d/sidebar`.
+The rows of :guilabel:`Transform` measure the item where it is in the viewport, at the pose that is shown, and not where it is in its own deformer.  Positions are measured from the world axes, in pixels, and a Z value measures up.  See :doc:`/areas/properties/puppet_tab` for the axes.  The names are the ones the sidebar uses, and the sidebar shows the same rows in Object Mode.  See :doc:`/areas/viewport_2d/sidebar`.
 
 Which rows an item has:
 
@@ -39,7 +39,7 @@ Drawable
 
 :guilabel:`Position X` and :guilabel:`Position Z` are the center of the box around the mesh, and :guilabel:`Size X` and :guilabel:`Size Z` are its width and its height, all as the mesh appears in the viewport, with its deformers applied.
 
-Typing a position moves the mesh there.  Typing a size scales the mesh about its center.  The padlock beside the two size fields keeps the proportions: while it is on, a change to one field scales the other by the same factor.  Each edit is one undo step, and a scrub shows in the viewport while you drag.
+Typing a position moves the drawable there.  Typing a size scales the drawable about its center.  The padlock beside the two size fields keeps the proportions: while it is on, a change to one field scales the other by the same factor.  Each edit is one undo step, and a scrub shows in the viewport while you drag.
 
 Right after you commit a value, an operation strip shows the edit as a Grab, with :guilabel:`Move X` and :guilabel:`Move Z`, or as a Scale, with :guilabel:`Scale X` and :guilabel:`Scale Z`, so that you can adjust it by number.  See :doc:`/interface/operation_strip`.
 
@@ -55,7 +55,7 @@ Rotation Deformer
 
 * :guilabel:`Position X` and :guilabel:`Position Z` are the pivot of the deformer.  They show the pivot and cannot be edited here yet.
 * :guilabel:`Angle` is the angle of the deformer at the shown pose, in degrees: its base angle plus what its keyforms and blend shapes add.  :guilabel:`Scale` is its scale at the pose.  Both are read-only.
-* :guilabel:`Base Angle` is the one row that can be edited.  It is the rotation of the deformer at rest, in degrees, and the angle that each keyform sets is added to it.  A scrub turns the deformer in the viewport.  The same field is in the Data tab.  See :doc:`/editors/properties/data_tab`.
+* :guilabel:`Base Angle` is the one row that can be edited.  It is the rotation of the deformer at rest, in degrees, and the angle that each keyform sets is added to it.  A scrub turns the deformer in the viewport.  The same field is in the Data tab.  See :doc:`/areas/properties/data_tab`.
 
 Part
 ----
@@ -67,7 +67,7 @@ Relations
 
 The :guilabel:`Relations` section binds the item to the part and the deformer that it belongs to.  Each is a search box with two buttons.  Type to find a name in the list, or use the dropper to pick the item on the screen.
 
-.. figure:: /images/editors/properties_relations.png
+.. figure:: /images/areas/properties_relations.png
 
 	Binding a drawable to a deformer.
 
@@ -80,7 +80,7 @@ The part that the item is in.  Every kind of item has it.
 * For a **part**, it is the part that holds it.  A top-level part shows no parent.  Clear the field to move a nested part out to the top level.  The part itself and the parts inside it are not in the list.
 * For a **deformer**, it is the part that the deformer belongs to in the organization of the rig.  That is separate from the deformers it hangs on, which :guilabel:`Parent Deformer` sets.
 
-Clearing the field of a drawable moves it out of every part.  The same moves can be made in the Outliner by dragging.  See :doc:`/editors/outliner`.
+Clearing the field of a drawable moves it out of every part.  The same moves can be made in the Outliner by dragging.  See :doc:`/areas/outliner`.
 
 Parent Deformer
 ---------------
@@ -100,7 +100,7 @@ The field is a search box.  Click it, type part of a name, and use :kbd:`Up` and
 * The **x** at the end of the field clears the relation.
 * The **dropper** beside it picks the item from the screen.  Click it, and then click the item you want.  A label near the pointer names what a click would take, such as ``Deformer: Body Warp``.
 
-A **part** can be taken from a drawable in the 2D Viewport, which gives the part that holds it, or from a row of the Outliner.  A **deformer** is taken from a row of the Outliner.  A pick can take an item that cannot be selected in the viewport.  :kbd:`Escape` or a right-click ends the pick without taking anything.  While a pick is on, a click on something that the field does not accept is ignored and the selection stays as it is, so the Properties editor does not change under you.
+A **part** can be taken from a drawable in the 2D Viewport, which gives the part that holds it, or from a row of the Outliner.  A **deformer** is taken from a row of the Outliner.  A pick can take an item that cannot be selected in the viewport.  :kbd:`Escape` or a right-click ends the pick without taking anything.  While a pick is on, a click on something that the field does not accept is ignored and the selection stays as it is, so the Properties area does not change under you.
 
 Edit-Mode Behavior
 ==================
@@ -108,13 +108,13 @@ Edit-Mode Behavior
 The rows of :guilabel:`Transform` change things as whole objects, so they work in Object Mode only.
 
 * In **Edit Mode** and **Pose Mode** they are dimmed and show the item.  In Edit Mode they show it at rest, because Edit Mode pins the pose.
-* In **Object Mode** they are dimmed too while any parameter is away from its default.  A written value has to be worked back through the chain of the item's deformers, and that is exact only at the default pose.  Set the parameters back, for example with :guilabel:`Reset All` in the Parameters editor, and the rows can be edited again.  See :doc:`/editors/parameters`.
+* In **Object Mode** they are dimmed too while any parameter is away from its default.  A written value has to be worked back through the chain of the item's deformers, and that is exact only at the default pose.  Set the parameters back, for example with :guilabel:`Reset All` in the Parameters area, and the rows can be edited again.  See :doc:`/areas/parameters`.
 
 :guilabel:`Relations` and :guilabel:`Base Angle` have no such rule.
 
 .. seealso::
 
-	* :doc:`/editors/viewport_2d/sidebar`
-	* :doc:`/editors/outliner`
+	* :doc:`/areas/viewport_2d/sidebar`
+	* :doc:`/areas/outliner`
 	* :doc:`/modelling/transforming`
-	* :doc:`/editors/properties/data_tab`
+	* :doc:`/areas/properties/data_tab`

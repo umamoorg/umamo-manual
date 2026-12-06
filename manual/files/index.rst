@@ -54,7 +54,7 @@ A typical session goes like this:
 
 .. warning::
 
-	Umamo does not save your documents automatically.  Keep your original files, and make copies of an UMA file before you try something drastic.  See :doc:`/troubleshooting/backups_and_data_safety`.
+	Umamo does not save your puppet files automatically.  Keep your original files, and make copies of an UMA file before you try something drastic.  See :doc:`/troubleshooting/backups_and_data_safety`.
 
 .. seealso::
 

@@ -35,7 +35,7 @@ Frame All
 	:Command palette: :guilabel:`Frame All`
 	:Shortcut: :kbd:`Home`
 
-The same as :guilabel:`Fit View` in a viewport or UV Editor.  In the Keyform Sheet it frames all of the keys.  See :doc:`/editors/keyform_sheet`.
+The same as :guilabel:`Fit View` in a viewport or UV Editor.  In the Keyform Sheet it frames all of the keys.  See :doc:`/areas/keyform_sheet`.
 
 Frame Selected
 --------------
@@ -97,10 +97,10 @@ Zoom Step Settings
 
 The zoom steps are set in :menuselection:`Edit --> Settings…` under the :guilabel:`Viewport` category.  See :doc:`/interface/settings`.
 
-:guilabel:`Zoom Step (%)`
+:guilabel:`Zoom Step`
 	The step of one wheel notch, from 0.1 to 100 percent.  The default is 1.
 
-:guilabel:`Coarse Zoom Step (%)`
+:guilabel:`Coarse Zoom Step`
 	The step used with :kbd:`Shift` held and by the Large Step commands.  The default is 5.
 
 Per-Area Views
@@ -110,7 +110,7 @@ Every area has its own view, so two 2D Viewports can show different parts of the
 
 An area that is switched between a 2D Viewport and a UV Editor keeps a separate view for each.  The views are saved into the puppet file.
 
-The percentage at the bottom left of the area is its current zoom.  It can be hidden by turning off :guilabel:`General Information` in the overlays.  See :doc:`/editors/viewport_2d/overlays`.
+The percentage at the bottom left of the area is its current zoom.  It can be hidden by turning off :guilabel:`General Information` in the overlays.  See :doc:`/areas/viewport_2d/overlays`.
 
 Navigation During a Transform
 =============================
@@ -129,7 +129,7 @@ Pinch and two-finger gestures are not supported yet.  Use the view commands inst
 
 .. seealso::
 
-	* :doc:`/editors/viewport_2d/overlays`
-	* :doc:`/editors/uv_editor/index`
+	* :doc:`/areas/viewport_2d/overlays`
+	* :doc:`/areas/uv_editor/index`
 	* :doc:`/interface/settings`
 	* :doc:`/interface/pen_and_touch`

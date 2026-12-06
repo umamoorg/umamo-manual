@@ -18,11 +18,11 @@ The palette opens near the top of the window, over everything, with the search f
 What It Lists
 =============
 
-The palette lists the commands that apply to the area where your cursor is targeting.  A command is listed when it:
+The palette lists the commands that apply to the area that your pointer is over.  A command is listed when it:
 
 * Has a name.  A command that has to be handed something to work on, such as a row of the Outliner, has no name and is not listed.
 * Applies at the moment.  A command to undo is not listed when there is nothing to undo, and one that works on mesh vertices is not listed in Object Mode.
-* Belongs to the editor that the pointer last touched.  Over the UV Editor you are offered Mirror UVs, and over the 2D Viewport you are not.  Commands that work anywhere, such as the file commands, are always listed.
+* Belongs to the area that the pointer last touched.  Over the UV Editor you are offered Mirror UVs, and over the 2D Viewport you are not.  Commands that work anywhere, such as the file commands, are always listed.
 
 Commands that do not apply are left out and not greyed out.  The palette shows the area that the pointer was over when you opened it, and runs the command there.  See :doc:`/interface/window_system`.
 

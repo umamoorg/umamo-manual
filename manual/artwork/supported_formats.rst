@@ -33,7 +33,7 @@ Layered Formats
 The following is read from a layered file:
 
 * **Raster layers** become drawables.
-* **Folders** become parts.  A folder with a blend mode other than Normal or an opacity below 100% becomes an *Isolated* part.  Other folders become *Pass Through* parts.  See :doc:`/editors/properties/data_tab`.
+* **Folders** become parts.  A folder with a blend mode other than Normal or an opacity below 100% becomes an *Isolated* part.  Other folders become *Pass Through* parts.  See :doc:`/areas/properties/data_tab`.
 * The **name**, **visibility**, **opacity**, **blend mode**, and **clipping** of each layer and folder.
 * The **position** and **size** of each layer.
 
@@ -79,7 +79,7 @@ Blend Modes
 	* - Normal
 	  - Subtract, Darker Color, Lighter Color, Vivid Light, Pin Light, Hard Mix, Difference, Exclusion, Saturation, Luminosity, Divide
 
-A note is written to the log for each layer whose mode was changed.  Some blend modes need a newer runtime target.  See :doc:`/editors/properties/data_tab`.
+A note is written to the log for each layer whose mode was changed.  Some blend modes need a newer runtime target.  See :doc:`/areas/properties/data_tab`.
 
 Flat Images
 ===========
@@ -113,9 +113,9 @@ Each layer is given a **key** when it is imported, which is used to find the sam
 	  - The name of the file
 	  - No
 
-Photoshop writes layer IDs.  Other programs that write PSD files, such as old versions of Clip Studio Paint, Krita, and GIMP, may not.  The Sources editor shows ``Bound`` for a layer with a stable key and ``Bound by name`` otherwise.  See :doc:`/editors/sources`.
+Photoshop writes layer IDs.  Other programs that write PSD files, such as old versions of Clip Studio Paint, Krita, and GIMP, may not.  The Sources area shows ``Bound`` for a layer with a stable key and ``Bound by name`` otherwise.  See :doc:`/areas/sources`.
 
-When a layer with a name-based key is renamed or reordered, its binding is marked for review.  Umamo can usually find the layer again by its name, folder, position, size, and pixels.  See :doc:`/artwork/relinking_and_reloading`.
+When a layer with a name-based key is renamed or reordered, its binding is marked for review.  Umamo can usually find the layer again by its name, folder, position, size, and pixels.  See :doc:`/artwork/reloading_and_rebinding`.
 
 Feature Support
 ===============
@@ -172,5 +172,5 @@ Feature Support
 .. seealso::
 
 	* :doc:`/artwork/importing`
-	* :doc:`/artwork/relinking_and_reloading`
+	* :doc:`/artwork/reloading_and_rebinding`
 	* :doc:`/files/format_support`

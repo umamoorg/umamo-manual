@@ -7,7 +7,7 @@ What Umamo Is
 
 Umamo is a free, open-source, cross-platform modelling editor for 2D puppet animation.  You bring in layered artwork, build meshes and deformers over it, and set up the parameters and keyforms that make the puppet move.  Umamo is designed to interoperate with the Live2D Cubism source format, so it works with your existing CMO3 and MOC3 puppets.
 
-The main window will look familiar to anyone who has used Blender.  It is divided into areas that can each be switched to any editor, and the areas are grouped into workspaces.  There is a command palette, pie menus, and an operation strip for adjusting the last operation.  The interface is resolution independent and works on high resolution displays.
+The main window will look familiar to anyone who has used Blender.  It is divided into areas that can each be changed to any type, and the areas are grouped into workspaces.  There is a command palette, pie menus, and an operation strip for adjusting the last operation.  The interface is resolution independent and works on high resolution displays.
 
 Umamo offers:
 
@@ -29,7 +29,7 @@ Umamo is in early development.  It is alpha level software that is available for
 
 Some things are not available yet:
 
-* Animation.  It is a long term goal.  Getting the modelling, UV editor, and physics interface right comes first.
+* Animation.  It is a long term goal.  Getting the modelling, UV Editor, and physics interface right comes first.
 * Physics.  See :doc:`/rigging/physics`.
 * Pen pressure and tilt.  See :doc:`/interface/pen_and_touch`.
 * Android and iPadOS builds.  See `Supported Platforms`_.

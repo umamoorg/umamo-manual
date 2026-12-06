@@ -2,11 +2,11 @@
 Sources
 *******
 
-The Sources editor lists the artwork files that the puppet was made from, their layers, and the drawables that use them.  Use it to see what is bound to what, to reload files changed in your art program, and to repair broken bindings.  See :doc:`/artwork/relinking_and_reloading` for what bindings are and how reloading works.
+The Sources area lists the artwork files that the puppet was made from, their layers, and the drawables that use them.  Use it to see what is bound to what, to reload files changed in your art program, and to repair broken bindings.  See :doc:`/artwork/reloading_and_rebinding` for what bindings are and how reloading works.
 
-.. figure:: /images/editors/sources.png
+.. figure:: /images/areas/sources.png
 
-	The Sources editor.
+	The Sources area.
 
 Reading the Table
 =================
@@ -47,7 +47,7 @@ Reload Artwork Files
 
 Reloads every artwork file that can still be found.  A notice reports what changed.
 
-The button shows an alert mark when files have changed on disk and are waiting to be reloaded.  This happens when :guilabel:`Watch Artwork Files` is set to :guilabel:`Notify Only` or when a file was edited while the puppet file was closed.  See :doc:`/artwork/source_watcher`.
+The button shows an alert mark when files have changed on disk and are waiting to be reloaded.  This happens when :guilabel:`Watched Artwork Files` is set to :guilabel:`Notify Only` or when a file was edited while the puppet file was closed.  See :doc:`/artwork/source_watcher`.
 
 Filters
 -------
@@ -87,7 +87,7 @@ Every row has an arrow, an icon, a name with a line of detail, and a button at i
 	  - :guilabel:`Layer Actions` for an unbound or ignored layer, or the review button for a layer that needs review
 	* - Tile
 	  - The page that the art is packed on, such as ``page 2``
-	  - The relink button
+	  - The rebind button
 	* - Drawable
 	  - None
 	  - None
@@ -161,8 +161,8 @@ Right-click an unbound or ignored layer or click the button at its end.
 :guilabel:`Stop Ignoring`
 	Removes the ignore mark.
 
-Relinking a Layer
------------------
+Rebinding a Tile
+----------------
 
 The button on a **tile** opens a searchable list of the layers of every file.  Choose a layer to bind the tile to it.  The art of the layer is loaded from its file if the file can be read.
 
@@ -174,10 +174,10 @@ The list also has:
 Reviewing a Binding
 -------------------
 
-A layer that needs review has an amber link button at its end that opens a menu:
+A layer that needs review has an amber review button at its end that opens a menu:
 
 * :guilabel:`Accept` - Rebinds the tiles to the suggested layer, shown with its confidence such as ``Accept Hair Front (91%)``.  If a reload already created a new drawable for the suggested layer, accepting also removes that drawable.  Not shown when there is no suggestion.
-* :guilabel:`Relink Manually…` - Shows the list of layers to choose from.
+* :guilabel:`Rebind Manually…` - Shows the list of layers to choose from.
 * :guilabel:`Leave for Now` - Closes the menu.
 
 The tile keeps its current art until the review is resolved.
@@ -192,7 +192,7 @@ Layers that are ignored or need review cannot be dragged or dropped on.
 Selecting Drawables and Hover Previews
 ======================================
 
-Click a row to select its drawables in every editor:
+Click a row to select its drawables in every area:
 
 * **Drawable** - Selects that drawable.
 * **Tile** - Selects every drawable that uses the tile.
@@ -207,7 +207,7 @@ Related Settings
 
 These are in the :guilabel:`Import` category of :menuselection:`Edit --> Settings…`.  See :doc:`/interface/settings`.
 
-:guilabel:`Watch Artwork Files`
+:guilabel:`Watched Artwork Files`
 	Whether a changed file is reloaded automatically, only reported, or left alone.  See :doc:`/artwork/source_watcher`.
 
 :guilabel:`When deleting art in the sources, also mark the layer as ignored`
@@ -219,6 +219,6 @@ These are in the :guilabel:`Import` category of :menuselection:`Edit --> Setting
 .. seealso::
 
 	* :doc:`/artwork/importing`
-	* :doc:`/artwork/relinking_and_reloading`
+	* :doc:`/artwork/reloading_and_rebinding`
 	* :doc:`/artwork/source_watcher`
 	* :doc:`/interface/settings`

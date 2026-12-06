@@ -27,9 +27,9 @@ Some parts of the interface were made so that they do not need a keyboard:
 * **Pie menus** pick by the direction of a flick and can be reached from the right-click menu of the 2D Viewport.  See :doc:`/interface/pie_menus`.
 * **Every command is in a menu or in the command palette**, so none of them needs a shortcut.  See :doc:`/interface/menus`.
 * **The Settings window has a close button**, for a device that has no :kbd:`Escape` key.
-* **Rows can be dragged after a long press** in the Outliner and the Sources editor, to reparent or relink them.
+* **Rows can be dragged after a long press** in the Outliner and the Sources area, to reparent or rebind them.
 
-The viewport is panned with the middle mouse button and zoomed with the wheel, which a pen does not have.  See :doc:`/editors/viewport_2d/navigation`.
+The viewport is panned with the middle mouse button and zoomed with the wheel, which a pen does not have.  See :doc:`/areas/viewport_2d/navigation`.
 
 Planned
 =======
@@ -46,5 +46,5 @@ The project's notes describe where pen and touch support is going.  It is not sc
 
 	* :doc:`/interface/pie_menus`
 	* :doc:`/interface/keymap`
-	* :doc:`/editors/viewport_2d/navigation`
+	* :doc:`/areas/viewport_2d/navigation`
 	* :doc:`/troubleshooting/platform_notes`

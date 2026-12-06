@@ -2,9 +2,9 @@
 Data Tab
 ********
 
-The Data tab is about what the item consists.  The tab, and its icon, change with each component: a drawable gets its mesh, its texture, and the way it is blended; a deformer gets its colors and its lattice or its angle; a part gets its grouping.  See :doc:`/editors/properties/index` for the item the tab shows and for the fields that can be keyed.
+The Data tab is about what the item consists.  The tab, and its icon, change with each component: a drawable gets its mesh, its texture, and the way it is blended; a deformer gets its colors and its lattice or its angle; a part gets its grouping.  See :doc:`/areas/properties/index` for the item the tab shows and for the fields that can be keyed.
 
-.. figure:: /images/editors/properties_data_drawable.png
+.. figure:: /images/areas/properties_data_drawable.png
 
 	The Data tab of a drawable.
 
@@ -30,7 +30,7 @@ Which art the drawable is drawn from.
 * ``Texture Source: ArtMesh12`` means that it shares the binding of another drawable, as a copy made by Duplicate does.  Deleting that drawable does not take the art from the copy.
 
 :guilabel:`Pinned`
-	A checkbox, which holds the art in place on it's atlas page: moving it manually in the UV Editor is refused, and a repack leaves it where it is unless :guilabel:`Keep Pinned Tiles` is turned off.  This is the same flag that :guilabel:`Pin Art Placement` sets.  See :doc:`/editors/uv_editor/placement` and :doc:`/artwork/atlas_packing`.
+	A checkbox, which holds the art in place on it's atlas page: moving it manually in the UV Editor is refused, and a repack leaves it where it is unless :guilabel:`Keep Pinned Tiles` is turned off.  This is the same flag that :guilabel:`Pin Art Placement` sets.  See :doc:`/areas/uv_editor/placement` and :doc:`/artwork/atlas_packing`.
 
 Blend
 -----
@@ -38,7 +38,7 @@ Blend
 How the drawable is stacked and composited.
 
 :guilabel:`Draw Order`
-	Where the mesh stacks, from 0 to 1000.  Higher draws in front, and a tie goes to the one higher in the Outliner.  Inside a part that is Grouped or Isolated, the drawable stacks only among that part's contents.  It is keyable, and unlike the draw order of a part it can have a fraction, because it is blended between keys.
+	Where the drawable stacks, from 0 to 1000.  Higher draws in front, and a tie goes to the one higher in the Outliner.  Inside a part that is Grouped or Isolated, the drawable stacks only among that part's contents.  It is keyable, and unlike the draw order of a part it can have a fraction, because it is blended between keys.
 
 :guilabel:`Opacity`
 	From 0, invisible, to 1, fully opaque.  Keyable.
@@ -89,7 +89,7 @@ The :guilabel:`Deformer` section of a warp.
 	Scale and tint everything the deformer moves, deformers nested in it included.  Opacity goes from 0 to 1, and 1 leaves it as it is.  The two colors follow the same rules as those of a drawable.  All three are keyable.
 
 :guilabel:`Lattice`
-	Not a value.  It names the parameters that the lattice is keyed on, such as ``Keyed on Angle X, Angle Y``, or says ``Not keyed``.  The tint shows whether the pose is on a key, between keys, or holds a shape that you made in Pose Mode and have not keyed.  Point at the row and press :kbd:`I` to key the lattice at the pose.  See :doc:`/editors/keyform_sheet` and :doc:`/rigging/posing_warps`.
+	Not a value.  It names the parameters that the lattice is keyed on, such as ``Keyed on Angle X, Angle Y``, or says ``Not keyed``.  The tint shows whether the pose is on a key, between keys, or holds a shape that you made in Pose Mode and have not keyed.  Point at the row and press :kbd:`I` to key the lattice at the pose.  See :doc:`/areas/keyform_sheet` and :doc:`/rigging/posing_warps`.
 
 :guilabel:`Rows` and :guilabel:`Columns`
 	How many cells the lattice has from top to bottom and from left to right, from 1 to 100, with the padlock for their proportions.  A change resamples the keyforms of the mesh, keeps the art in place, and shows an operation strip titled ``Lattice Resolution``.  The pair works in Edit Mode only, and is dimmed in Object Mode and Pose Mode.  See :doc:`/rigging/deformers`.
@@ -103,7 +103,7 @@ Rotation Deformer
 The :guilabel:`Deformer` section of a rotation.
 
 * :guilabel:`Opacity`, :guilabel:`Multiply Color`, and :guilabel:`Screen Color` are the same as for a warp.
-* :guilabel:`Base Angle` is the rotation of the deformer at rest, in degrees.  It is the same field as in the Object tab.  See :doc:`/editors/properties/object_tab`.
+* :guilabel:`Base Angle` is the rotation of the deformer at rest, in degrees.  It is the same field as in the Object tab.  See :doc:`/areas/properties/object_tab`.
 * :guilabel:`Flip X` and :guilabel:`Flip Y` mirror everything the deformer moves, left to right and top to bottom, about its pivot.  They are keyable, and a flag does not blend: it takes the value of the key below the pose.
 
 Part
@@ -111,8 +111,8 @@ Part
 
 The :guilabel:`Part` section.
 
-:guilabel:`Guide Image`
-	A checkbox.  Marks the part as a guide image, such as a reference sketch.  It shows in the editor, and a MOC3 export skips the guide images.  Its row in the Outliner is dimmed.  History names it ``Toggle Guide Image``.
+:guilabel:`Guide Part`
+	A checkbox.  Marks the part as a guide part, a reference such as a sketch.  It shows in the editor, and a MOC3 export skips the guide parts.  Its row in the Outliner is dimmed.  History names it ``Toggle Guide Part``.
 
 :guilabel:`Draw Order`
 	Where the whole part stacks, a whole number from 0 to 1000.  Higher draws in front.  It counts only when :guilabel:`Group Mode` is :guilabel:`Grouped` or :guilabel:`Isolated`.  It is keyable.
@@ -128,7 +128,7 @@ An isolated part has more rows, which are the settings of the layer: :guilabel:`
 
 The layer is only shown while the part is :guilabel:`Isolated`, and it is kept while you change the mode, so choosing :guilabel:`Grouped` and then :guilabel:`Isolated` again gives you the settings back.  Isolated parts need a runtime target of Cubism 5.3 or :guilabel:`No Target (All Features)`.  Under an older target the list does not offer :guilabel:`Isolated`, unless the part already is, and then the layer rows are left out and cannot be edited.
 
-.. figure:: /images/editors/properties_data_part.png
+.. figure:: /images/areas/properties_data_part.png
 
 	The Data tab of an isolated part.
 
@@ -170,5 +170,5 @@ A runtime target before Cubism 5.3 offers only :guilabel:`Over`, plus the mode t
 	* :doc:`/modelling/blending_and_masking`
 	* :doc:`/modelling/generate_mesh`
 	* :doc:`/rigging/deformers`
-	* :doc:`/editors/keyform_sheet`
+	* :doc:`/areas/keyform_sheet`
 	* :doc:`/files/runtime_targets`

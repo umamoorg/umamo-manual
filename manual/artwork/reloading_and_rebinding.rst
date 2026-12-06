@@ -1,12 +1,12 @@
 ***********************
-Reloading and Relinking
+Reloading and Rebinding
 ***********************
 
-Artwork often changes while it is being rigged.  **Reloading** reads the artwork files again and applies what changed.  **Relinking** tells Umamo which layer a piece of art belongs to when it cannot work that out itself.
+Artwork often changes while it is being rigged.  **Reloading** reads the artwork files again and applies what changed.  **Rebinding** tells Umamo which layer a piece of art belongs to when it cannot work that out itself.
 
 Changes to the artwork never destroy rig work.  Layers that match are updated in place, new layers are added, and anything that cannot be matched is left as it was and marked for review.
 
-These commands are in the Sources editor.  See :doc:`/editors/sources`.
+These commands are in the Sources area.  See :doc:`/areas/sources`.
 
 How Layers Are Matched
 ======================
@@ -49,7 +49,7 @@ Reloading
 
 Reloading needs the artwork files to be at the paths recorded in the puppet.
 
-* :guilabel:`Reload Artwork Files` - The button in the header of the Sources editor, or :guilabel:`Reload Artwork` in the command palette, reloads every file that can be found.
+* :guilabel:`Reload Artwork Files` - The button in the header of the Sources area, or :guilabel:`Reload Artwork` in the command palette, reloads every file that can be found.
 * :guilabel:`Reload This File` - In the :guilabel:`File Actions` menu of a file row.  Reloads only that file.
 
 A notice reports how many tiles were updated, added, and matched and how many need review.
@@ -64,7 +64,7 @@ What a Reload Does
 * The visibility of a layer is only applied if the visibility of the drawable has not been changed in Umamo.
 * New tiles are packed into the gaps on the atlas pages.  See :doc:`/artwork/atlas_packing`.
 
-After the reload, the :guilabel:`Reload Artwork` operation strip has :guilabel:`Match Threshold`, :guilabel:`Alpha Threshold`, and :guilabel:`Birth Mesh Margin`.  Changing one redoes the reload.  See :doc:`/interface/operation_strip`.
+After the reload, the :guilabel:`Reload Artwork` operation strip has :guilabel:`Match Threshold`, :guilabel:`Alpha Threshold`, and :guilabel:`Mesh Margin`.  Changing one redoes the reload.  See :doc:`/interface/operation_strip`.
 
 Meshes on Reload
 ----------------
@@ -83,22 +83,22 @@ A binding needs review when:
 * The file was replaced with one that has no layer with this key.  See `Replace Artwork`_.
 * The tile is bound to a file that the puppet does not list.
 
-The tile keeps its art and its drawables continue to show it.  To resolve the binding, click the review button on its row in the Sources editor:
+The tile keeps its art and its drawables continue to show it.  To resolve the binding, click the review button on its row in the Sources area:
 
 * :guilabel:`Accept` - Rebinds every tile that was bound to the lost layer to the suggested layer.
-* :guilabel:`Relink Manually…` - Shows the layers of all files to choose from.
+* :guilabel:`Rebind Manually…` - Shows the layers of all files to choose from.
 * :guilabel:`Leave for Now` - Does nothing.
 
 .. figure:: /images/artwork/review_menu.png
 
 	Reviewing a binding.
 
-The :guilabel:`Needs Review` filter of the Sources editor lists only these rows.
+The :guilabel:`Needs Review` filter of the Sources area lists only these rows.
 
-Relinking
+Rebinding
 =========
 
-Relinking binds a tile to a layer by hand.  In the Sources editor, choose a layer from the relink button of the tile, or drag a layer onto a tile or a tile onto a layer.  The art of the layer is loaded at the same time.
+Rebinding binds a tile to a layer by hand.  In the Sources area, choose a layer from the rebind button of the tile, or drag a layer onto a tile or a tile onto a layer.  The art of the layer is loaded at the same time.
 
 If the artwork file cannot be read, the layer is loaded from the layer images embedded in the CMO3 that the puppet came from or from the art stored in the puppet.  If neither has it, only the binding changes and the art stays the same.  A notice will display which one of these happened.
 
@@ -107,19 +107,19 @@ The mesh is handled as described in `Meshes on Reload`_.
 Unbind
 ------
 
-:guilabel:`Unbind` in the relink list removes the binding from a tile.  The tile and its art are kept and the tile moves to the :guilabel:`Unbound Art` group.  It is no longer updated by reloads.
+:guilabel:`Unbind` in the rebind list removes the binding from a tile.  The tile and its art are kept and the tile moves to the :guilabel:`Unbound Art` group.  It is no longer updated by reloads.
 
 Delete Art
 ----------
 
-:guilabel:`Delete Art` in the relink list removes a tile from the atlas.  It is only available while no drawable uses the tile.  The next reload will add the layer back as a new drawable unless the layer is ignored.  See `Ignoring Layers`_.
+:guilabel:`Delete Art` in the rebind list removes a tile from the atlas.  It is only available while no drawable uses the tile.  The next reload will add the layer back as a new drawable unless the layer is ignored.  See `Ignoring Layers`_.
 
 Match Automatically
 ===================
 
-:guilabel:`Match Artwork Automatically` scores every lost binding against the unbound layers of its file, the same as a reload does.  Bindings that score at or above the :guilabel:`Match Threshold` are moved and the rest are left with their best match as a suggestion.  It is the wand button in the Sources editor and is also in the command palette.
+:guilabel:`Match Artwork Automatically` scores every lost binding against the unbound layers of its file, the same as a reload does.  Bindings that score at or above the :guilabel:`Match Threshold` are moved and the rest are left with their best match as a suggestion.  It is the wand button in the Sources area and is also in the command palette.
 
-Use it after unbinding or relinking, or to try again with a different :guilabel:`Match Threshold` in the operation strip.  It also works when a file cannot be read by using the same fallbacks as relinking.
+Use it after unbinding or rebinding, or to try again with a different :guilabel:`Match Threshold` in the operation strip.  It also works when a file cannot be read by using the same fallbacks as rebinding.
 
 If a reload created a new drawable for a layer that turns out to be the lost one, matching moves the old binding to that layer and removes the new drawable.  A drawable is only removed if it has not been changed.
 
@@ -140,7 +140,7 @@ Ignoring Layers
 
 A layer that should not be in the rig, such as a sketch or a reference, can be **ignored** so that reloading does not add it as a new drawable.
 
-* Right-click an unbound layer in the Sources editor, or use the button at its end, and choose :guilabel:`Ignore Layer`.  :guilabel:`Stop Ignoring` removes the mark.
+* Right-click an unbound layer in the Sources area, or use the button at its end, and choose :guilabel:`Ignore Layer`.  :guilabel:`Stop Ignoring` removes the mark.
 * Only a layer with no tile bound to it can be ignored.
 * The mark is saved into the puppet file.
 * The setting :guilabel:`When deleting art in the sources, also mark the layer as ignored` makes :guilabel:`Delete Art` ignore the layer as well.  See :doc:`/interface/settings`.
@@ -150,9 +150,9 @@ Missing Files
 
 The puppet file stores the path of each artwork file, but not the file itself.  When a file can no longer be found:
 
-* The Sources editor marks it with a red broken file icon.
+* The Sources area marks it with a red broken file icon.
 * Reloading skips it.
-* Relinking and matching still work by using the art stored in the puppet.
+* Rebinding and matching still work by using the art stored in the puppet.
 * The drawables, meshes, and keys are not affected.
 
 Use :guilabel:`Replace Artwork…` to point the source at the new location of the file.  If the file no longer exists, the puppet can be left as it is.  Only reloading needs the file.
@@ -160,13 +160,13 @@ Use :guilabel:`Replace Artwork…` to point the source at the new location of th
 Undo and History
 ================
 
-Every artwork operation is a single undo step.  Undoing a reload brings back the old art.  See :doc:`/editors/history`.
+Every artwork operation is a single undo step.  Undoing a reload brings back the old art.  See :doc:`/areas/history`.
 
 If the puppet is changed while the an artwork operation is in progress then the entire operation will be aborted and changes from the artwork operation will be discarded.
 
 .. seealso::
 
-	* :doc:`/editors/sources`
+	* :doc:`/areas/sources`
 	* :doc:`/artwork/source_watcher`
 	* :doc:`/artwork/supported_formats`
 	* :doc:`/modelling/generate_mesh`

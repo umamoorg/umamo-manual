@@ -16,7 +16,7 @@ Deformers can be nested without regard to the deformer type, so a rotation defor
 
 The motion of a deformer comes from its **keys**.  A warp without keys has one shape and does not change with the parameters.  The rest shape of a keyed warp is its keyform at the default pose and the shapes at its other keys bend it.  See :doc:`/rigging/keyforms`.
 
-Both kinds also have an opacity, a multiply color and a screen color that apply to everything inside them.  A rotation can also mirror its contents with :guilabel:`Flip X` and :guilabel:`Flip Y`.  See :doc:`/editors/properties/data_tab`.
+Both kinds also have an opacity, a multiply color and a screen color that apply to everything inside them.  A rotation can also mirror its contents with :guilabel:`Flip X` and :guilabel:`Flip Y`.  See :doc:`/areas/properties/data_tab`.
 
 What can be done with each kind:
 
@@ -43,13 +43,13 @@ What can be done with each kind:
 	  - Yes
 	* - Edit the base angle
 	  - —
-	  - Yes, in the Properties editor
+	  - Yes, in the Properties area
 	* - Key the shape, which is the lattice or the pivot
 	  - Yes, in Pose Mode
 	  - No
 	* - Key the flips
 	  - —
-	  - Yes, in the Properties editor
+	  - Yes, in the Properties area
 
 A model that was imported from a CMO3 or a MOC3 keeps its rotation deformers and plays them, and they are written back on export.
 
@@ -102,7 +102,7 @@ The lattice of a selected warp is drawn over the art in Object Mode and Pose Mod
 * **Box Select** and **Circle Select** - Select a warp when the center of its lattice is inside.
 * **Outliner** and :guilabel:`Select All` - Also select warps.
 
-A lattice is only shown when the warp, its parents, and the parts that it is in are shown.  A warp that is not selectable cannot be clicked.  In Edit Mode only the lattices that are being edited are drawn.  The lattice colors are set under :guilabel:`Lattice` in the :guilabel:`Colors` category of Settings.  See :doc:`/editors/viewport_2d/overlays` and :doc:`/interface/settings`.
+A lattice is only shown when the warp, its parents, and the parts that it is in are shown.  A warp that is not selectable cannot be clicked.  In Edit Mode only the lattices that are being edited are drawn.  The lattice colors are set under :guilabel:`Lattice` in the :guilabel:`Colors` category of Settings.  See :doc:`/areas/viewport_2d/overlays` and :doc:`/interface/settings`.
 
 Editing a Lattice
 =================
@@ -125,7 +125,7 @@ To shape a lattice at another pose so that the shape becomes a key, use Pose Mod
 Moving a Whole Warp
 ===================
 
-In Object Mode, Grab, Rotate, and Scale work on the whole warp.  Every key of its lattice moves with it, so the motion of the warp is kept, and the art follows.  The position and size fields of the Properties editor and the sidebar do the same with exact values.  This only works at the default pose.  An item that is selected together with a warp above it is only moved once.  Duplicate also copies a warp along with its keyforms.  See :doc:`/modelling/transforming` and :doc:`/modelling/meshes`.
+In Object Mode, Grab, Rotate, and Scale work on the whole warp.  Every key of its lattice moves with it, so the motion of the warp is kept, and the art follows.  The position and size fields of the Properties area and the sidebar do the same with exact values.  This only works at the default pose.  An item that is selected together with a warp above it is only moved once.  Duplicate also copies a warp along with its keyforms.  See :doc:`/modelling/transforming` and :doc:`/modelling/meshes`.
 
 Changing Resolution
 ===================
@@ -142,7 +142,7 @@ The resolution of a lattice is its number of rows and columns.  More cells give 
 Rows and Columns
 ----------------
 
-The Data tab of a warp has :guilabel:`Rows` and :guilabel:`Columns`, each from 1 to 100, with a lock that keeps their proportion.  After a change the operation strip has the same two fields for trying other sizes.  See :doc:`/editors/properties/data_tab`.
+The Data tab of a warp has :guilabel:`Rows` and :guilabel:`Columns`, each from 1 to 100, with a lock that keeps their proportion.  After a change the operation strip has the same two fields for trying other sizes.  See :doc:`/areas/properties/data_tab`.
 
 Subdivide Lattice
 -----------------
@@ -158,7 +158,7 @@ Doubles the rows and columns of the lattices that are being edited.  When severa
 Parents and Keep in Place
 =========================
 
-The parent of a deformer or a drawable is set with the :guilabel:`Parent Deformer` field of the Object tab.  A deformer can also be dragged onto another deformer in the Outliner.  See :doc:`/editors/properties/object_tab` and :doc:`/editors/outliner`.
+The parent of a deformer or a drawable is set with the :guilabel:`Parent Deformer` field of the Object tab.  A deformer can also be dragged onto another deformer in the Outliner.  See :doc:`/areas/properties/object_tab` and :doc:`/areas/outliner`.
 
 A new parent changes the chain that moves the item, which would make it jump.  :guilabel:`Keep in Place` in the operation strip prevents this and is on by default.
 
@@ -174,12 +174,12 @@ Dragging a deformer among its siblings only changes their order and does not sho
 Deleting a Deformer
 ===================
 
-:guilabel:`Delete` in the Outliner removes a deformer without confirmation.  The deformers and drawables inside it move to its parent and keep their rest position.  The motion of the deleted deformer is lost, so the art that was inside it no longer follows the parameters that the deformer was keyed on.  A notice is shown if anything could not be kept in place.  See :doc:`/editors/outliner`.
+:guilabel:`Delete` in the Outliner removes a deformer without confirmation.  The deformers and drawables inside it move to its parent and keep their rest position.  The motion of the deleted deformer is lost, so the art that was inside it no longer follows the parameters that the deformer was keyed on.  A notice is shown if anything could not be kept in place.  See :doc:`/areas/outliner`.
 
 Current Limitations
 ===================
 
-* Rotation deformers cannot be created, shaped in Edit Mode, or posed, and they cannot be moved, rotated, or scaled as objects.  Their base angle, opacity, colors, and flips can be edited in the Properties editor.
+* Rotation deformers cannot be created, shaped in Edit Mode, or posed, and they cannot be moved, rotated, or scaled as objects.  Their base angle, opacity, colors, and flips can be edited in the Properties area.
 * A warp cannot be created empty.  :guilabel:`Create Warp Deformer` needs something to wrap.
 * Deformers cannot be hidden in Umamo.  A deformer that is hidden in an imported file hides everything inside it.
 * Reparenting a deformer keeps the rest position of its contents but not the motion of its old parent.
@@ -190,5 +190,5 @@ Current Limitations
 	* :doc:`/modelling/modes`
 	* :doc:`/modelling/transforming`
 	* :doc:`/rigging/posing_warps`
-	* :doc:`/editors/properties/data_tab`
-	* :doc:`/editors/outliner`
+	* :doc:`/areas/properties/data_tab`
+	* :doc:`/areas/outliner`

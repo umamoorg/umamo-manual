@@ -2,7 +2,7 @@
 Status Bar and Notices
 **********************
 
-The status bar is the strip along the bottom of the window.  It is always there, and it shows shortcut hints for the editor under the pointer, the item you have selected, and the size of the model.  It is also where Umamo tells you, briefly, what it just did, and how far along a long task is.
+The status bar is the strip along the bottom of the window.  It is always there, and it shows shortcut hints for the area under the pointer, the item you have selected, and the size of the model.  It is also where Umamo tells you, briefly, what it just did, and how far along a long task is.
 
 .. figure:: /images/interface/status_bar.png
 
@@ -21,7 +21,7 @@ From left to right the bar has four zones:
 Shortcut Hints
 ==============
 
-The leftmost zone suggests shortcuts for the editor under the pointer.  Each hint is a key and a word, such as ``Tab Edit Mode``, separated by bars.  Move the pointer to another editor and the hints change.  The hints are the first six commands that are worth suggesting there: the ones made for that editor come first, and the ones that work everywhere follow.
+The leftmost zone suggests shortcuts for the area under the pointer.  Each hint is a key and a word, such as ``Tab Edit Mode``, separated by bars.  Move the pointer to another area and the hints change.  The hints are the first six commands that are worth suggesting there: the ones made for that area come first, and the ones that work everywhere follow.
 
 The keys are those of your keymap.  A hint is left out when it has no shortcut mapped to it.  See :doc:`/interface/keymap`.
 
@@ -81,5 +81,5 @@ If several arrive at once, they show up sequentially, each after the one in fron
 .. seealso::
 
 	* :doc:`/interface/operation_strip`
-	* :doc:`/editors/logs`
+	* :doc:`/areas/logs`
 	* :doc:`/troubleshooting/common_messages`

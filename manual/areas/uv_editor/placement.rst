@@ -6,14 +6,14 @@ When artwork is packed into an atlas, each piece of art is given a position, rot
 
 Changing a placement does not change how the model looks in the 2D Viewport.  The meshes that use the art follow it.
 
-.. figure:: /images/editors/uv_placement.png
+.. figure:: /images/areas/uv_placement.png
 
 	Moving art on its page.
 
 Picking Islands
 ===============
 
-Every visible mesh with art on the shown page is drawn as an **island**.  Selecting an island selects its drawable in every editor.
+Every visible drawable with art on the shown page is drawn as an **island**.  Selecting an island selects its drawable in every area.
 
 * **Click** - Selects the drawable.  :kbd:`Shift`-click or :kbd:`Ctrl`-click adds it to the selection or removes it.  Clicking empty space clears the selection.
 * :kbd:`Alt`-click - Chooses among the islands that overlap under the pointer.
@@ -36,7 +36,7 @@ After confirming, the operation strip shows the values of the transform, which c
 
 A notice explains the reason when art cannot be transformed:
 
-* The editor is showing a source layer instead of a page.
+* The UV Editor is showing a source layer instead of a page.
 * The selected art is on a different page or is not on a page at all.
 * The selected art is pinned.  See `Pinning`_.
 * The puppet has no source artwork to rebuild the page from.
@@ -46,7 +46,7 @@ If the selection has both pinned and unpinned art, only the unpinned art is move
 Pinning
 =======
 
-Pinned art cannot be moved by hand and is left in place when the atlas is repacked, as long as :guilabel:`Keep Pinned Tiles` is on.  Pins are saved into the puppet file.  The pin can also be set with the :guilabel:`Pinned` checkbox in the Data tab of the Properties editor.  See :doc:`/editors/properties/data_tab`.
+Pinned art cannot be moved by hand and is left in place when the atlas is repacked, as long as :guilabel:`Keep Pinned Tiles` is on.  Pins are saved into the puppet file.  The pin can also be set with the :guilabel:`Pinned` checkbox in the Data tab of the Properties area.  See :doc:`/areas/properties/data_tab`.
 
 Pin Art Placement
 -----------------
@@ -85,7 +85,7 @@ The warnings do not prevent you from confirming.  Repacking the atlas clears ove
 Placement Fields in the Sidebar
 ===============================
 
-The :guilabel:`Item` tab of the sidebar has the placement as number fields: :guilabel:`X` and :guilabel:`Y` in pixels from the top left of the page, :guilabel:`Angle`, :guilabel:`Scale X`, and :guilabel:`Scale Y`.  The fields are disabled when the art cannot be moved.  See :doc:`/editors/viewport_2d/sidebar`.
+The :guilabel:`Item` tab of the sidebar has the placement as number fields: :guilabel:`X` and :guilabel:`Y` in pixels from the top left of the page, :guilabel:`Angle`, :guilabel:`Scale X`, and :guilabel:`Scale Y`.  The fields are disabled when the art cannot be moved.  See :doc:`/areas/viewport_2d/sidebar`.
 
 Relation to Atlas Packing
 =========================
@@ -96,7 +96,7 @@ Repacking moves all art that is not pinned, so pin the pieces that you have plac
 
 .. seealso::
 
-	* :doc:`/editors/uv_editor/index`
+	* :doc:`/areas/uv_editor/index`
 	* :doc:`/artwork/atlas_packing`
-	* :doc:`/editors/viewport_2d/sidebar`
+	* :doc:`/areas/viewport_2d/sidebar`
 	* :doc:`/modelling/transforming`

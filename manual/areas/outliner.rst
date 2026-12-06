@@ -4,7 +4,7 @@ Outliner
 
 The Outliner lists everything in the rig as a tree: the deformers, and the parts with the drawables and the parts inside them.  Use it to find an object by name, select it, hide it or make it unselectable, rename it, delete it, or move it to another parent.
 
-.. figure:: /images/editors/outliner.png
+.. figure:: /images/areas/outliner.png
 
 	The Outliner.
 
@@ -18,7 +18,7 @@ Everything is under a single root, :guilabel:`Puppet`.
 
 Each row has an arrow to open or close it, a small icon for what it is, and its name.  Only the root is open at first.  A closed part that has a selected object somewhere inside it is marked.
 
-Selecting an object in another editor opens the branches above its row and scrolls to it.
+Selecting an object in another area opens the branches above its row and scrolls to it.
 
 The open branches, row filters, and shown columns are saved into the puppet file.
 
@@ -50,7 +50,7 @@ The button's icon changes while any kind of row is hidden.
 Selecting Rows
 ==============
 
-The selection is shared with the other editors.  An object that is not selectable in the viewport can still be selected here.
+The selection is shared with the other areas.  An object that is not selectable in the viewport can still be selected here.
 
 * **Click** - Selects the row and clears the rest.
 * :kbd:`Ctrl`-click (:kbd:`Cmd` on MacOS) - Adds the row to the selection or removes it.
@@ -58,7 +58,7 @@ The selection is shared with the other editors.  An object that is not selectabl
 
 The last clicked row is the active one and its name is shown on the status bar.  The root and the Armature cannot be selected.
 
-When a field in the Properties editor is waiting for you to pick a parent, clicking a row gives it to the field instead of selecting it.  See :doc:`/editors/properties/object_tab`.
+When a field in the Properties area is waiting for you to pick a parent, clicking a row gives it to the field instead of selecting it.  See :doc:`/areas/properties/object_tab`.
 
 Visibility and Selectability Columns
 ====================================
@@ -82,7 +82,7 @@ Row Menu
 
 Right-click a row to open its menu.  Right-clicking does not select the row.
 
-.. figure:: /images/editors/outliner_row_menu.png
+.. figure:: /images/areas/outliner_row_menu.png
 
 	The row menu of a part.
 
@@ -140,7 +140,7 @@ Press and hold a row for a moment to pick it up, then drag it to another row.  A
 * Drop on the top or bottom edge of a row to place the dragged row before or after it.
 * Drop on the middle of a part or deformer to make the dragged row its last child.
 
-Parts and drawables can only be moved among parts, and deformers among deformers.  To change the parent deformer of a drawable, use the Properties editor.  See :doc:`/editors/properties/object_tab`.
+Parts and drawables can only be moved among parts, and deformers among deformers.  To change the parent deformer of a drawable, use the Properties area.  See :doc:`/areas/properties/object_tab`.
 
 Keep in Place
 =============
@@ -157,11 +157,11 @@ Hover Preview and Dimmed Rows
 
 Hover over a drawable or part row for a moment to see a preview of its art.
 
-A row is dimmed when its object is hidden or when it is a part marked as a guide image.  Dimmed rows can still be selected.  See :doc:`/editors/properties/data_tab` for the guide image setting.
+A row is dimmed when its object is hidden or when it is a guide part.  Dimmed rows can still be selected.  See :doc:`/areas/properties/data_tab` for the guide part setting.
 
 .. seealso::
 
 	* :doc:`/modelling/parts_and_drawables`
 	* :doc:`/rigging/deformers`
-	* :doc:`/editors/properties/object_tab`
-	* :doc:`/editors/history`
+	* :doc:`/areas/properties/object_tab`
+	* :doc:`/areas/history`

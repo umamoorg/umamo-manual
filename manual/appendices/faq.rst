@@ -32,7 +32,7 @@ Features and Roadmap
 ====================
 
 Does Umamo do animation yet?
-	Not yet.  It is a long-term goal.  The modelling tools, the UV editor, and the physics interface come first.
+	Not yet.  It is a long-term goal.  The modelling tools, the UV Editor, and the physics interface come first.
 
 Does Umamo have physics?
 	Not yet.  Umamo does not edit or play physics.  It keeps the physics of a model that has them, and writes them back when you export.  See :doc:`/rigging/physics`.
@@ -95,7 +95,7 @@ Where are my settings, and how do I reset them?
 	In the ``settings.json`` file of your user folder.  Quit Umamo and delete it to go back to the defaults.  See :doc:`/getting_started/configuration`.
 
 Where are the log files?
-	:menuselection:`Help --> Open Log Folder…` opens the folder.  The newest file is the one to attach to a bug report.  See :doc:`/editors/logs`.
+	:menuselection:`Help --> Open Log Folder…` opens the folder.  The newest file is the one to attach to a bug report.  See :doc:`/areas/logs`.
 
 How do I change the language?
 	Open :menuselection:`Edit --> Settings…`, choose the :guilabel:`Interface` category, and set :guilabel:`Language`.  See :doc:`/interface/settings`.

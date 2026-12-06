@@ -69,14 +69,14 @@ Over the UV Editor the same shortcut opens the UV Snap pie, which has seven snap
 	* - :guilabel:`Cursor to Pixels`, :guilabel:`Cursor to Selected`, :guilabel:`Cursor to Grid`
 	  - Move the UV cursor.
 
-In Edit Mode the snaps move texture coordinates.  In Object Mode they move placed art, which is the art on an atlas page.  In Pose Mode the UV Editor is view-only and has no UV Snap pie.  See :doc:`/editors/uv_editor/editing` and :doc:`/editors/uv_editor/placement`.
+In Edit Mode the snaps move texture coordinates.  In Object Mode they move placed art, which is the art on an atlas page.  In Pose Mode the UV Editor is view-only and has no UV Snap pie.  See :doc:`/areas/uv_editor/editing` and :doc:`/areas/uv_editor/placement`.
 
 The Grid
 ========
 
 The snaps use the grid of the area.  A grid has a **scale**, the distance between its major lines, and **subdivisions**, the number of cells that each major cell is split into.  The snaps use the **minor** lines, which are spaced at the scale divided by the subdivisions and start at the world origin.
 
-By default the 2D Viewport has a scale of 100 world units and 10 subdivisions, so its snap step is 10 units.  The UV Editor has a scale of 256 texels and 8 subdivisions, so its snap step is 32 texels.  The defaults are set in the :guilabel:`Viewport` category of the Settings window and can be changed for a single area in its viewport overlays.  See :doc:`/editors/viewport_2d/overlays` and :doc:`/interface/settings`.
+By default the 2D Viewport has a scale of 100 world units and 10 subdivisions, so its snap step is 10 units.  The UV Editor has a scale of 256 texels and 8 subdivisions, so its snap step is 32 texels.  The defaults are set in the :guilabel:`Viewport` category of the Settings window and can be changed for a single area in its viewport overlays.  See :doc:`/areas/viewport_2d/overlays` and :doc:`/interface/settings`.
 
 Turning the grid overlay off hides the lines, but does not change the snaps.
 
@@ -87,7 +87,7 @@ The 2D cursor is a marker on the canvas that is measured from the world axes.  T
 
 * :kbd:`Shift`-right-click - Places the cursor under the pointer.
 * **Cursor snaps** - The four snaps that start with Cursor move it to an exact position.
-* **Sidebar** - The :guilabel:`View` tab shows its X and Z position and takes a typed value.  See :doc:`/editors/viewport_2d/sidebar`.
+* **Sidebar** - The :guilabel:`View` tab shows its X and Z position and takes a typed value.  See :doc:`/areas/viewport_2d/sidebar`.
 
 Until the cursor is placed it is not drawn and is treated as being at the world origin.  The :guilabel:`2D Cursor` overlay hides the marker, but the pivot and the snaps still use it.  Moving the cursor is not recorded in the undo history.
 
@@ -104,5 +104,5 @@ Current Limitations
 
 	* :doc:`/interface/pie_menus`
 	* :doc:`/modelling/transforming`
-	* :doc:`/editors/viewport_2d/overlays`
-	* :doc:`/editors/uv_editor/editing`
+	* :doc:`/areas/viewport_2d/overlays`
+	* :doc:`/areas/uv_editor/editing`

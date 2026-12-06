@@ -2,18 +2,18 @@
 History
 *******
 
-The History editor lists the undo steps of the open puppet in order.  Click any step to go back or forward to it.
+The History area lists the undo steps of the open puppet in order.  Click any step to go back or forward to it.
 
 The history is not saved into the puppet file.  A puppet file that you open starts with a single step.
 
-.. figure:: /images/editors/history.png
+.. figure:: /images/areas/history.png
 
-	The History editor.
+	The History area.
 
 Reading the List
 ================
 
-The oldest step is at the top.  The first step, ``Open``, is the puppet as it was when opened.  Each step after it is named for the operation, such as ``Move Vertices`` or ``Insert Keyframe``.  See `Step Label Reference`_.
+The oldest step is at the top.  The first step, ``Open``, is the puppet as it was when opened.  Each step after it is named for the operation, such as ``Move Vertices`` or ``Insert Key``.  See `Step Label Reference`_.
 
 * **Current step** - The highlighted row.
 * **Undone steps** - The dimmed rows below the current step.  They can be redone.
@@ -71,17 +71,17 @@ The label of a step is the name of its operation, the same name that the operati
 	* - Group
 	  - Labels
 	* - Opening, selecting, and modes
-	  - Open, Select, Change Mode, Select Elements, Change Select Mode, Select Parameter, Select Keyframe
+	  - Open, Select, Change Mode, Select Elements, Change Select Mode, Select Parameter, Select Key
 	* - Parts
-	  - Toggle Part Visibility, Rename Part, Toggle Part Selectability, Move Part, Delete Part, Toggle Guide Image, Set Part Draw Order, Set Group Mode, Set Composite
+	  - Toggle Part Visibility, Rename Part, Toggle Part Selectability, Move Part, Delete Part, Toggle Guide Part, Set Part Draw Order, Set Group Mode, Set Composite
 	* - Drawables
-	  - Toggle Mesh Visibility, Rename Mesh, Toggle Mesh Selectability, Move Mesh, Delete Mesh, Duplicate Drawable, Set Blend Mode, Set Alpha Mode, Toggle Back-Face Culling, Toggle Invert Mask, Set Parent Deformer, Set Masks, Set Multiply Color, Set Screen Color, Set Opacity, Set Draw Order
+	  - Toggle Drawable Visibility, Rename Drawable, Toggle Drawable Selectability, Move Drawable, Delete Drawable, Duplicate Drawable, Set Blend Mode, Set Alpha Mode, Toggle Back-Face Culling, Toggle Invert Mask, Set Parent Deformer, Set Masks, Set Multiply Color, Set Screen Color, Set Opacity, Set Draw Order
 	* - Deformers
 	  - Rename Deformer, Toggle Deformer Selectability, Move Deformer, Delete Deformer, Create Warp Deformer, Set Deformer Opacity, Set Deformer Multiply Color, Set Deformer Screen Color, Set Flip X, Set Flip Y, Set Part, Set Base Angle, Toggle Bilinear Warp
 	* - Parameters
 	  - Adjust Parameter, Edit Parameter Range, Link Parameters, Unlink Parameters, Move Parameter, Add Parameter, Rename Parameter, Delete Parameter, Create Group, Rename Group, Delete Group
 	* - Keys
-	  - Insert Keyframe, Move Keyframe, Remove Keyframe
+	  - Insert Key, Move Key, Remove Key
 	* - Mesh editing
 	  - Move Vertices, Scale Vertices, Rotate Vertices, Slide Vertex, Duplicate, Merge Vertices, Rip, Connect Vertices, Generate Mesh from Art, Generate Quad Mesh
 	* - Lattices
@@ -97,7 +97,7 @@ The label of a step is the name of its operation, the same name that the operati
 	* - The atlas
 	  - Move Art On Atlas, Rotate Art On Atlas, Scale Art On Atlas, Pin Art On Atlas, Unpin Art On Atlas, Repack Atlas
 	* - Artwork
-	  - Import Artwork, Reload Artwork, Relink Art, Match Artwork, Replace Artwork, Unbind Art, Delete Art, ``Delete Art, Ignore Layer``, Ignore Layer, Stop Ignoring Layer
+	  - Import Artwork, Reload Artwork, Rebind Art, Match Artwork, Replace Artwork, Unbind Art, Delete Art, ``Delete Art, Ignore Layer``, Ignore Layer, Stop Ignoring Layer
 
 A step with a name that is not in this list is shown as ``Edit``.
 

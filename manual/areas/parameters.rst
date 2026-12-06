@@ -2,11 +2,11 @@
 Parameters
 **********
 
-The Parameters editor has a control for every parameter of the rig.  Use it to pose the model with the sliders, to add and arrange the parameters, and to choose the parameter that the next key is made on.  A parameter that is linked with the one below it is shown as one 2D pad.  What a parameter is, and what it does to the rig, is in :doc:`/rigging/parameters`.
+The Parameters area has a control for every parameter of the rig.  Use it to pose the model with the sliders, to add and arrange the parameters, and to choose the parameter that the next key is made on.  A parameter that is linked with the one below it is shown as one 2D pad.  What a parameter is, and what it does to the rig, is in :doc:`/rigging/parameters`.
 
-.. figure:: /images/editors/parameters.png
+.. figure:: /images/areas/parameters.png
 
-	The Parameters editor.
+	The Parameters area.
 
 Row Types
 =========
@@ -29,7 +29,7 @@ Add Parameter
 
 The :guilabel:`Add Parameter` menu creates a new parameter:
 
-* :guilabel:`Add Key Form Parameter` - A parameter for keyforms.  Its slider has a round thumb.
+* :guilabel:`Add Keyform Parameter` - A parameter for keyforms.  Its slider has a round thumb.
 * :guilabel:`Add Blend Shape Parameter` - A parameter that drives blend shapes.  Its slider has a square thumb.  Only available when the runtime target supports blend shape parameters, which is Cubism 4.2 and later.  See :doc:`/files/runtime_targets`.
 
 The new parameter is named ``New Parameter``, ranges from -1 to 1 with a default of 0, and is added at the top of the list with its name ready to edit.
@@ -70,7 +70,7 @@ Above the track are the parameter's name, the value field, and a link button if 
 
 To rename the parameter, double-click its name or use :guilabel:`Rename` in the context menu.
 
-.. figure:: /images/editors/parameters_sliders.png
+.. figure:: /images/areas/parameters_sliders.png
 
 	Sliders.
 
@@ -84,7 +84,7 @@ When changing the values they will be coerced into valid ranges.  For example, i
 Value Field
 -----------
 
-Click the field to type a value, drag across it to scrub, or use the arrows at its ends.  A value outside the range is moved to the nearest end.  See :doc:`/editors/properties/index` for how number fields work.
+Click the field to type a value, drag across it to scrub, or use the arrows at its ends.  A value outside the range is moved to the nearest end.  See :doc:`/areas/properties/index` for how number fields work.
 
 Key Marks
 ---------
@@ -94,7 +94,7 @@ The track has a mark at every value where an object has a key:
 * **Circle** - A keyform.
 * **Square** - A blend shape key.
 
-The marks come from every object in the model, not only the selection.  The thumb does not snap to them.  See :doc:`/editors/keyform_sheet` for the keys of a single object.
+The marks come from every object in the model, not only the selection.  The thumb does not snap to them.  See :doc:`/areas/keyform_sheet` for the keys of a single object.
 
 The 2D Pad and Linking
 ======================
@@ -114,11 +114,11 @@ To unlink a pad, click the link button at the end of its upper axis.  Linking an
 Choosing the Parameter to Key
 =============================
 
-New keys are made on the **targeted** parameter, which is drawn with a thick outline in the accent color.  The target is shared with the other editors, so the Keyform Sheet follows it.
+New keys are made on the **targeted** parameter, which is drawn with a thick outline in the accent color.  The target is shared with the other areas, so the Keyform Sheet follows it.
 
 To target a parameter, click its grip or an empty part of its island.  Clicking the grip of a pad targets both of its parameters.  Dragging a slider or editing its name or value does not change the target.
 
-Pressing :kbd:`I` in the Properties editor, the Keyform Sheet, or the viewport makes a key on the targeted parameter at its current value.  When linked parameters are selected, Umamo will ask which of the two parameters that the key should be inserted on.  See :doc:`/rigging/keyforms`.
+Pressing :kbd:`I` in the Properties area, the Keyform Sheet, or the viewport makes a key on the targeted parameter at its current value.  When linked parameters are selected, Umamo will ask which of the two parameters that the key should be inserted on.  See :doc:`/rigging/keyforms`.
 
 Groups
 ======
@@ -156,13 +156,13 @@ Right-click a row or an empty place in the list to use a context menu.
 	* - Where
 	  - Entries
 	* - A slider
-	  - :guilabel:`Rename`, :guilabel:`Delete Parameter`, :guilabel:`Add Key Form Parameter`, :guilabel:`Add Blend Shape Parameter`, :guilabel:`New Group`
+	  - :guilabel:`Rename`, :guilabel:`Delete Parameter`, :guilabel:`Add Keyform Parameter`, :guilabel:`Add Blend Shape Parameter`, :guilabel:`New Group`
 	* - A pad
 	  - The same as a slider.  :guilabel:`Rename` and :guilabel:`Delete Parameter` have a submenu to choose the axis.
 	* - A group header
 	  - :guilabel:`New Group`, :guilabel:`Rename`, :guilabel:`Delete Group`
 	* - An empty place
-	  - :guilabel:`Add Key Form Parameter`, :guilabel:`Add Blend Shape Parameter`, :guilabel:`New Group`
+	  - :guilabel:`Add Keyform Parameter`, :guilabel:`Add Blend Shape Parameter`, :guilabel:`New Group`
 
 Edit Mode Lock
 ==============
@@ -185,6 +185,6 @@ Objects that were keyed on the parameter keep the keyform at its default value a
 .. seealso::
 
 	* :doc:`/rigging/parameters`
-	* :doc:`/editors/keyform_sheet`
+	* :doc:`/areas/keyform_sheet`
 	* :doc:`/rigging/keyforms`
-	* :doc:`/editors/history`
+	* :doc:`/areas/history`

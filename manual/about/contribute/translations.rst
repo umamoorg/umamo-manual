@@ -65,7 +65,7 @@ To add a language that Umamo does not have yet:
 
 #. Copy ``values/strings.xml`` into a new folder named ``values-`` followed by the language code, such as ``values-es`` for Spanish.  Translate the strings as described above.
 #. Add the language to the list in ``UI_LANGUAGE_ENDONYMS``, in ``module/ui/src/commonMain/kotlin/org/umamo/ui/l10n/AppLocale.kt``.  The entry is the language code and the name of the language in that language, as in ``"fr" to "Français"``.  The name is shown as it is written there, whatever language Umamo is using, so that someone who cannot read the current language can still find their own.
-#. Start Umamo from the source, choose the language in :menuselection:`Edit --> Settings…`, and look through the interface.  Translated text is often longer or shorter than the English, so check that it still fits in the panels and buttons.  The README in the source code repository explains how to build and run Umamo.
+#. Start Umamo from the source, choose the language in :menuselection:`Edit --> Settings…`, and look through the interface.  Translated text is often longer or shorter than the English, so check that it still fits in the areas and buttons.  The README in the source code repository explains how to build and run Umamo.
 
 Translating This Manual
 =======================

@@ -103,7 +103,7 @@ Edit
 	  - :kbd:`Ctrl-Comma`
 	  - Opens the Settings window.
 
-The History editor lists the steps and can jump to any of them.  See :doc:`/editors/history`.  The settings are described in :doc:`/interface/settings`.
+The History area lists the steps and can jump to any of them.  See :doc:`/areas/history`.  The settings are described in :doc:`/interface/settings`.
 
 Workspace
 =========

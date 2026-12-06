@@ -16,11 +16,11 @@ Layout
 
 * **Header** - A strip across the top with the mode and the editing controls.  See `Header Controls`_.
 * **Toolbar** - A column of tools at the left edge.  See `Toolbar`_.
-* **Sidebar** - Panels at the right edge that are closed by default.  See :doc:`/editors/viewport_2d/sidebar`.
+* **Sidebar** - Sections at the right edge that are closed by default.  See :doc:`/areas/viewport_2d/sidebar`.
 * **HUD** - The active object at the top left, the zoom at the bottom left, and a badge at the top center during a transform.  See `HUD`_.
 * **Operation strip** - Appears at the bottom left after an operation has run.
 
-.. figure:: /images/editors/viewport_layout.png
+.. figure:: /images/areas/viewport_layout.png
 
 	The parts of the 2D Viewport with labels.
 
@@ -60,9 +60,9 @@ The rightmost control in the middle header button group controls proportional ed
 Viewport Overlays
 -----------------
 
-The rightmost control at the end of the header is combination button and dropdown menu.  Clicking on the button toggles all viewport overlays and clicking on the arrow opens a menu that shows all of the viewport overlay settings.  See :doc:`/editors/viewport_2d/overlays`.
+The rightmost control at the end of the header is combination button and dropdown menu.  Clicking on the button toggles all viewport overlays and clicking on the arrow opens a menu that shows all of the viewport overlay settings.  See :doc:`/areas/viewport_2d/overlays`.
 
-.. figure:: /images/editors/viewport_header.png
+.. figure:: /images/areas/viewport_header.png
 
 	The header of the 2D Viewport in Edit Mode.
 
@@ -116,7 +116,7 @@ Context Menu
 
 Right-click in the viewport to open a menu of common commands for the current mode.  Entries that open a pie show its choices as a submenu.
 
-.. figure:: /images/editors/viewport_context_menu.png
+.. figure:: /images/areas/viewport_context_menu.png
 
 	The context menu in Edit Mode.
 
@@ -133,7 +133,7 @@ Edit Mode
 Pose Mode
 ---------
 
-:guilabel:`Insert Keyframe`, :guilabel:`Delete Keyframe`, :guilabel:`Insert Key by Type`, :guilabel:`Clear Pose Edits`, :guilabel:`Select All`, :guilabel:`Invert Selection`, :guilabel:`Snap`, and :guilabel:`Frame Selected`.
+:guilabel:`Insert Key`, :guilabel:`Delete Key`, :guilabel:`Insert Key by Type`, :guilabel:`Clear Pose Edits`, :guilabel:`Select All`, :guilabel:`Invert Selection`, :guilabel:`Snap`, and :guilabel:`Frame Selected`.
 
 Rip and Vertex Slide are not in the menu because they depend on the position of the pointer.
 
@@ -156,15 +156,15 @@ The 2D Cursor
 
 The 2D cursor is a marker on the canvas that can be used as a pivot and as a snapping target.  Until it is placed it is not drawn and is treated as being at the world origin.
 
-To place it, use :kbd:`Shift`-right-click, the cursor entries of the Snap menu, or the :guilabel:`View` tab of the sidebar.  Moving the cursor is not recorded in the undo history.  See :doc:`/editors/viewport_2d/sidebar`.
+To place it, use :kbd:`Shift`-right-click, the cursor entries of the Snap menu, or the :guilabel:`View` tab of the sidebar.  Moving the cursor is not recorded in the undo history.  See :doc:`/areas/viewport_2d/sidebar`.
 
 Operation Strip
 ===============
 
 After an operation such as a grab, a merge, or a mesh generation, its settings appear at the bottom left of the viewport.  See :doc:`/interface/operation_strip`.
 
-Editor Shortcuts
-================
+Shortcuts
+=========
 
 These are the shortcuts of the default keymap for the 2D Viewport.  The full lists for all three keymaps are in :doc:`/appendices/default_shortcuts`.
 
@@ -200,7 +200,7 @@ These are the shortcuts of the default keymap for the 2D Viewport.  The full lis
 	* - :kbd:`Period`, :kbd:`Shift-S`
 	  - Pivot Point pie, Snap pie
 	* - :kbd:`I`, :kbd:`Alt-I`, :kbd:`K`
-	  - Insert Keyframe, Delete Keyframe, Insert Key by Type
+	  - Insert Key, Delete Key, Insert Key by Type
 	* - :kbd:`T`, :kbd:`N`
 	  - Toggle Toolbar, Toggle Sidebar
 	* - :kbd:`Shift-Alt-Z`
@@ -210,8 +210,8 @@ These are the shortcuts of the default keymap for the 2D Viewport.  The full lis
 
 .. seealso::
 
-	* :doc:`/editors/viewport_2d/navigation`
-	* :doc:`/editors/viewport_2d/overlays`
+	* :doc:`/areas/viewport_2d/navigation`
+	* :doc:`/areas/viewport_2d/overlays`
 	* :doc:`/modelling/modes`
 	* :doc:`/modelling/selecting`
 	* :doc:`/interface/pie_menus`

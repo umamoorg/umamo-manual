@@ -2,13 +2,13 @@
 Importing Artwork
 *****************
 
-Importing a layered file or a flat image creates a drawable with a mesh for each layer, a part for each folder, and a texture atlas that holds the art.  The artwork can still be changed in your art program afterwards.  See :doc:`/artwork/relinking_and_reloading`.
+Importing a layered file or a flat image creates a drawable with a mesh for each layer, a part for each folder, and a texture atlas that holds the art.  The artwork can still be changed in your art program afterwards.  See :doc:`/artwork/reloading_and_rebinding`.
 
 Artwork is always **added to the open puppet**.  It never replaces it.  To start a rig from artwork, import into a new puppet.
 
 .. figure:: /images/artwork/import_result.png
 
-	A layered file added to a new document.
+	A layered file added to a new puppet.
 
 Ways to Import
 ==============
@@ -24,7 +24,7 @@ Import Artwork…
 
 Opens a file picker for the supported artwork formats.  See :doc:`/artwork/supported_formats`.
 
-The same command is available from the first button in the header of the Sources editor and from the command palette.  See :doc:`/editors/sources`.
+The same command is available from the first button in the header of the Sources area and from the command palette.  See :doc:`/areas/sources`.
 
 Drag and Drop
 -------------
@@ -38,11 +38,11 @@ What Import Creates
 * **Parts** - One for each folder, nested and ordered as in the file.  A hidden folder becomes a hidden part.  The IDs are ``Part1``, ``Part2``, and so on.
 * **Meshes** - One for each drawable.  See `Initial Mesh and Parameter Template`_.
 * **Atlas tiles** - One for each layer, holding the pixels of the layer and bound to it so that the layer can be found again when reloading.  See `Packing on Import`_.
-* **Source** - A record of the file with its path and list of layers.  It is listed in the Sources editor and is used for reloading and relinking.
+* **Source** - A record of the file with its path and list of layers.  It is listed in the Sources area and is used for reloading and rebinding.
 
 A clipping layer becomes a drawable that is masked by the layer it clips to.  A clipping layer with nothing to clip to is imported unclipped.  See :doc:`/modelling/blending_and_masking`.
 
-A folder with a blend mode other than Normal or an opacity below 100% becomes a part that is composited as one layer with that blend mode and opacity.  See :doc:`/editors/properties/data_tab`.
+A folder with a blend mode other than Normal or an opacity below 100% becomes a part that is composited as one layer with that blend mode and opacity.  See :doc:`/areas/properties/data_tab`.
 
 Layers without pixels are skipped.  See `Import Notes`_.
 
@@ -53,7 +53,7 @@ The first artwork imported into a puppet also:
 
 * Sets the **canvas** to the size of the file and puts the **world origin** at its center.
 * Adds the **starter parameters** if the puppet has none.  See `Initial Mesh and Parameter Template`_.
-* Turns on :guilabel:`Show source artwork` so that the viewport draws each drawable from its source layer instead of the atlas.  See :doc:`/editors/properties/document_tab`.
+* Turns on :guilabel:`Show source artwork` so that the viewport draws each drawable from its source layer instead of the atlas.  See :doc:`/areas/properties/puppet_tab`.
 
 Artwork added later is placed on the existing canvas and does not change the canvas or the parameters.  Its position is set with:
 
@@ -83,7 +83,7 @@ After the import, its settings can be changed in the :guilabel:`Import Artwork` 
 	  - See above.  Only shown for added artwork.
 	* - :guilabel:`Alpha Threshold`
 	  - How opaque a pixel must be, from 1 to 255, to count as art when generating the mesh.  The default is 1.
-	* - :guilabel:`Birth Mesh Margin`
+	* - :guilabel:`Mesh Margin`
 	  - How far a quad mesh extends past its art, from 0 to 64 pixels.  The default is 2.
 
 Initial Mesh and Parameter Template
@@ -92,7 +92,7 @@ Initial Mesh and Parameter Template
 These are in the :guilabel:`Import` category of :menuselection:`Edit --> Settings…`.  See :doc:`/interface/settings`.
 
 :guilabel:`Initial Mesh`
-	* :guilabel:`Generated from Art` - Each drawable gets a mesh that follows its art, using the :guilabel:`Mesh Generation Preset`.  This is the default.  A layer that cannot be meshed gets a quad instead.  See :doc:`/modelling/generate_mesh`.
+	* :guilabel:`Generate Mesh from Art` - Each drawable gets a mesh that follows its art, using the :guilabel:`Mesh Generation Preset`.  This is the default.  A layer that cannot be meshed gets a quad instead.  See :doc:`/modelling/generate_mesh`.
 	* :guilabel:`Quad` - Each drawable gets a single rectangle around its art.
 
 :guilabel:`Parameter Template`
@@ -111,7 +111,7 @@ The puppet's page size is used, which is 4096 pixels for a new puppet.  If a lay
 Import Notes
 ============
 
-When something could not be imported as it was in the file, the status bar says ``Artwork imported with notes.  See the log.`` and the log has a line for each note beginning with ``add artwork:``.  See :doc:`/editors/logs`.
+When something could not be imported as it was in the file, the status bar says ``Artwork imported with notes.  See the log.`` and the log has a line for each note beginning with ``add artwork:``.  See :doc:`/areas/logs`.
 
 Notes are written when:
 
@@ -127,7 +127,7 @@ If the file has no layers with pixels or is not a recognized format, nothing is 
 .. seealso::
 
 	* :doc:`/artwork/supported_formats`
-	* :doc:`/editors/sources`
+	* :doc:`/areas/sources`
 	* :doc:`/modelling/generate_mesh`
 	* :doc:`/artwork/atlas_packing`
 	* :doc:`/interface/settings`

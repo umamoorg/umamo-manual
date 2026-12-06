@@ -10,28 +10,28 @@ Interface Terms
 .. glossary::
 
 	Area
-		A rectangle of the window that shows one editor.  Areas are split, joined, and resized with the splitters between them.  Blender uses the same word.  See :doc:`/interface/window_system`.
+		A rectangle of the window.  Every area has a type, and areas are split, joined, and resized with the splitters between them.  Blender uses the same word.  See :doc:`/interface/window_system`.
 
-	Editor
-		What an area shows: the 2D Viewport, the UV Editor, the Outliner, the Properties editor, the Parameters editor, the Keyform Sheet, the Sources editor, History, Logs, or the Tool Settings editor, which is reserved.  An area can be switched to any of them.  See :doc:`/editors/index`.
+	Area Type
+		What an area shows: the 2D Viewport, the UV Editor, the Outliner, Properties, Parameters, the Keyform Sheet, Sources, History, Logs, or Tool Settings, which is reserved.  An area can be changed to any of them.  See :doc:`/areas/index`.
 
 	Workspace
 		A named layout of areas, shown as a tab at the top of the window.  Umamo comes with Modelling, Texture, and Physics.  See :doc:`/interface/workspaces`.
 
 	Header
-		The strip across the top of an area, with the controls of its editor.  Controls that do not fit move into an overflow menu at its end.  See :doc:`/editors/index`.
+		The strip across the top of an area, with the controls of its type.  Controls that do not fit move into an overflow menu at its end.  See :doc:`/areas/index`.
 
 	Toolbar
-		The short column of tools that floats at the left edge of the 2D Viewport.  See :doc:`/editors/viewport_2d/index`.
+		The short column of tools that floats at the left edge of the 2D Viewport.  See :doc:`/areas/viewport_2d/index`.
 
 	Sidebar
-		The panels that float at the right edge of the 2D Viewport and the UV Editor, in the tabs :guilabel:`Item`, :guilabel:`Tool`, and :guilabel:`View`.  See :doc:`/editors/viewport_2d/sidebar`.
+		The sections that float at the right edge of the 2D Viewport and the UV Editor, in the tabs :guilabel:`Item`, :guilabel:`Tool`, and :guilabel:`View`.  See :doc:`/areas/viewport_2d/sidebar`.
 
 	HUD
-		The small readouts drawn over a viewport: the name of the active object, the zoom, and a badge while a transform is in progress.  See :doc:`/editors/viewport_2d/index`.
+		The small readouts drawn over a viewport: the name of the active object, the zoom, and a badge while a transform is in progress.  See :doc:`/areas/viewport_2d/index`.
 
 	Operation Strip
-		The small panel that opens at the corner of a viewport after an operation, with the values of that operation.  Changing one runs the operation again from where it started.  :kbd:`F9` brings it back.  Blender's Adjust Last Operation panel is the same idea.  See :doc:`/interface/operation_strip`.
+		The small strip that opens at the corner of a viewport after an operation, with the values of that operation.  Changing one runs the operation again from where it started.  :kbd:`F9` brings it back.  Blender's Adjust Last Operation panel is the same idea.  See :doc:`/interface/operation_strip`.
 
 	Command
 		A named action, such as :guilabel:`Grab Vertices` or :guilabel:`Save Puppet`.  Menus, the toolbar, shortcuts, and the command palette all run commands.  See :doc:`/interface/command_palette`.
@@ -39,17 +39,17 @@ Interface Terms
 	Command Palette
 		A searchable list of the commands that apply to the area under the pointer, opened with :kbd:`Ctrl-P` or :kbd:`Space`.  It is like Blender's :kbd:`F3` search.  See :doc:`/interface/command_palette`.
 
-	Chord
+	Shortcut
 		A key together with the modifier keys that are held with it, such as :kbd:`Ctrl-Shift-S`.  The primary modifier is :kbd:`Ctrl` on Windows and Linux and :kbd:`Cmd` on macOS.  See :doc:`/interface/keymap`.
 
 	Keymap
-		The list of which chord runs which command.  Umamo has three presets, Default, Cubism, and Blender, and your own changes are laid over whichever you choose.  See :doc:`/interface/keymap` and :doc:`/appendices/default_shortcuts`.
+		The list of which shortcut runs which command.  Umamo has three presets, Default, Cubism, and Blender, and your own changes are laid over whichever you choose.  See :doc:`/interface/keymap` and :doc:`/appendices/default_shortcuts`.
 
 	Pie Menu
 		A round menu that opens around the pointer when you press its shortcut, so that each choice is a short flick away.  The number keys :kbd:`1` to :kbd:`8` pick a slice.  See :doc:`/interface/pie_menus`.
 
 	Overlay
-		Something drawn over the model that is not the model, such as the grid, the axes, the 2D cursor, the wireframe, and the lattices of the deformers.  The :guilabel:`Viewport Overlays` menu switches them.  See :doc:`/editors/viewport_2d/overlays`.
+		Something drawn over the model that is not the model, such as the grid, the axes, the 2D cursor, the wireframe, and the lattices of the deformers.  The :guilabel:`Viewport Overlays` menu switches them.  See :doc:`/areas/viewport_2d/overlays`.
 
 	Notice
 		A short message that Umamo shows near the pointer or in the status bar, to say that something happened or that a command was refused.  See :doc:`/interface/status_bar` and :doc:`/troubleshooting/common_messages`.
@@ -92,10 +92,10 @@ Model Terms
 		The thing that you build: art cut into drawables, with the deformers, parameters, and keys that make it move.  This manual says model or puppet model, and the interface of Umamo says puppet.  See :doc:`/rigging/index`.
 
 	Canvas
-		The page that the model is drawn on, with a width and a height in pixels.  It is set in the Puppet tab of the Properties editor.  See :doc:`/editors/properties/document_tab`.
+		The page that the model is drawn on, with a width and a height in pixels.  It is set in the Puppet tab of the Properties area.  See :doc:`/areas/properties/puppet_tab`.
 
 	World Axes
-		The two axes that every position is measured from, and the origin where they cross.  The Puppet tab places the origin from the bottom-left corner of the canvas.  See :doc:`/editors/properties/document_tab`.
+		The two axes that every position is measured from, and the origin where they cross.  The Puppet tab places the origin from the bottom-left corner of the canvas.  See :doc:`/areas/properties/puppet_tab`.
 
 	Part
 		A folder in the model.  It holds drawables and other parts, to stack them and to show or hide them together.  Cubism uses the same word.  See :doc:`/modelling/parts_and_drawables`.
@@ -116,7 +116,7 @@ Model Terms
 		A point of a mesh.  It has a position and a :term:`UV`, and a motion at every key if the mesh is keyed.  See :doc:`/modelling/meshes`.
 
 	UV
-		The place on the texture that a vertex takes its color from.  The UV Editor shows and edits them.  See :doc:`/editors/uv_editor/index`.
+		The place on the texture that a vertex takes its color from.  The UV Editor shows and edits them.  See :doc:`/areas/uv_editor/index`.
 
 	Draw Order
 		A number from 0 to 1000 that says where a drawable, or a part, stacks.  Higher is in front.  It can be keyed.  See :doc:`/modelling/parts_and_drawables`.
@@ -137,7 +137,7 @@ Model Terms
 	Composite
 		The layer that an :guilabel:`Isolated` part is drawn as: everything inside is drawn together, and then put on the model with the part's own opacity, blend mode, colors, and masks.  Cubism 5.3 calls it offscreen drawing.  See :doc:`/modelling/blending_and_masking`.
 
-	Guide Image
+	Guide Part
 		A part that is marked as a reference, such as a sketch.  It shows in the editor, and a MOC3 export leaves it out unless you ask for it.  See :doc:`/modelling/parts_and_drawables`.
 
 	Runtime Target
@@ -149,10 +149,10 @@ Rigging Terms
 .. glossary::
 
 	Parameter
-		A control with a name and a range, whose value moves the model through its keys.  Cubism uses the same word.  See :doc:`/rigging/parameters` and :doc:`/editors/parameters`.
+		A control with a name and a range, whose value moves the model through its keys.  Cubism uses the same word.  See :doc:`/rigging/parameters` and :doc:`/areas/parameters`.
 
 	Parameter Group
-		A folder in the Parameters editor that holds parameters.  It only organizes them.  See :doc:`/rigging/parameters`.
+		A folder in the Parameters area that holds parameters.  It only organizes them.  See :doc:`/rigging/parameters`.
 
 	Linked Parameters
 		Two parameters shown as one 2D pad.  Cubism calls them combined parameters.  Linking changes how they are shown and nothing else.  See :doc:`/rigging/parameters`.
@@ -164,8 +164,7 @@ Rigging Terms
 		The pose in which every parameter is at its default.  Edit Mode edits the rest.  See :doc:`/modelling/modes`.
 
 	Key
-	Keyframe
-		The look that an object has at one value of a parameter, stored for blending.  :guilabel:`Insert Keyframe` adds one at the pose.  See :doc:`/rigging/keyforms`.
+		The look that an object has at one value of a parameter, stored for blending.  :guilabel:`Insert Key` adds one at the pose.  See :doc:`/rigging/keyforms`.
 
 	Keyform
 		Cubism's word for the look that is stored at a key.  In this manual a key is the point on the parameter, and the keyform is what is stored there.  See :doc:`/rigging/keyforms`.
@@ -177,13 +176,13 @@ Rigging Terms
 		A parameter that an object is keyed on, with the values of its keys along it.  See :doc:`/rigging/keyforms`.
 
 	Track
-		One property of an object that is keyed on its own: its geometry, its opacity, its colors, its draw order, its flips, or a glue's intensity.  See :doc:`/editors/keyform_sheet`.
+		One property of an object that is keyed on its own: its geometry, its opacity, its colors, its draw order, its flips, or a glue's intensity.  See :doc:`/areas/keyform_sheet`.
 
 	Keyform Sheet
-		The editor that shows the keys of the targeted parameter as marks on tracks, much as Blender's dope sheet does.  See :doc:`/editors/keyform_sheet`.
+		The area type that shows the keys of the targeted parameter as marks on tracks, much as Blender's dope sheet does.  See :doc:`/areas/keyform_sheet`.
 
 	Target
-		To choose the parameter that keys go on, by clicking it in the Parameters editor.  The Keyform Sheet shows the targeted parameters.  See :doc:`/editors/parameters`.
+		To choose the parameter that keys go on, by clicking it in the Parameters area.  The Keyform Sheet shows the targeted parameters.  See :doc:`/areas/parameters`.
 
 	Pending Edit
 		A shape made in Pose Mode that is not keyed yet.  It is shown in orange, it is lost if the pose changes, and it is not saved.  See :doc:`/rigging/posing_warps`.
@@ -216,7 +215,7 @@ Rigging Terms
 		A Cubism 5.3 flag that makes a parameter wrap around at its ends.  Umamo keeps it and cannot set or play it.  See :doc:`/rigging/parameters`.
 
 	Glue
-		A weld between two meshes along a seam, with an intensity that can be keyed.  Umamo plays imported glue and cannot create it.  See :doc:`/rigging/glue`.
+		A weld between the vertices of two drawables along a seam, with an intensity that can be keyed.  Umamo plays imported glue and cannot create it.  See :doc:`/rigging/glue`.
 
 	Physics
 		The simulation that moves parameters by itself, so that hair sways.  Umamo keeps it without playing it.  See :doc:`/rigging/physics`.
@@ -233,25 +232,25 @@ Artwork Terms
 		One image in an artwork file.  Each layer becomes a drawable, and each folder becomes a part.  See :doc:`/artwork/importing`.
 
 	Source
-		An artwork file that the puppet keeps a record of.  The Sources editor lists them with their layers.  See :doc:`/editors/sources`.
+		An artwork file that the puppet keeps a record of.  The Sources area lists them with their layers.  See :doc:`/areas/sources`.
 
 	Binding
-		The link between a piece of art in the puppet and the layer of a file that it came from.  A layer without art is unbound, and so is art without a layer.  See :doc:`/artwork/relinking_and_reloading`.
+		What ties a piece of art in the puppet to the layer of a file that it came from.  A layer without art is unbound, and so is art without a layer.  See :doc:`/artwork/reloading_and_rebinding`.
 
 	Reload
-		Reading the artwork files again and applying what changed.  See :doc:`/artwork/relinking_and_reloading`.
+		Reading the artwork files again and applying what changed.  See :doc:`/artwork/reloading_and_rebinding`.
 
-	Relink
-		Binding a piece of art to another layer by hand.  See :doc:`/artwork/relinking_and_reloading`.
+	Rebind
+		Binding a piece of art to another layer by hand.  See :doc:`/artwork/reloading_and_rebinding`.
 
 	Needs Review
-		The state of a binding that nothing in the file settles.  The puppet keeps it as it is until you decide.  See :doc:`/artwork/relinking_and_reloading`.
+		The state of a binding that nothing in the file settles.  The puppet keeps it as it is until you decide.  See :doc:`/artwork/reloading_and_rebinding`.
 
 	Match Automatically
-		The command that scores the layers a reload lost against the rest of the file and proposes a match for each.  See :doc:`/artwork/relinking_and_reloading`.
+		The command that scores the layers a reload lost against the rest of the file and proposes a match for each.  See :doc:`/artwork/reloading_and_rebinding`.
 
 	Watcher
-		What notices that an artwork file changed on disk, and reloads it or tells you, as the :guilabel:`Watch Artwork Files` setting says.  See :doc:`/artwork/source_watcher`.
+		What notices that an artwork file changed on disk, and reloads it or tells you, as the :guilabel:`Watched Artwork Files` setting says.  See :doc:`/artwork/source_watcher`.
 
 	Texture Atlas
 		The pages of packed art that the model is drawn from.  See :doc:`/artwork/atlas_packing`.
@@ -263,13 +262,13 @@ Artwork Terms
 		To place the tiles on the pages of the atlas.  :guilabel:`Repack Atlas` does it again with the options that you give.  See :doc:`/artwork/atlas_packing`.
 
 	Pin
-		To mark a tile so that a hand move and a repack leave it where it is.  See :doc:`/editors/uv_editor/placement`.
+		To mark a tile so that a hand move and a repack leave it where it is.  See :doc:`/areas/uv_editor/placement`.
 
 	Initial Mesh
 		The mesh that a drawable starts with when its artwork is added.  Generated from the art by default, or a quad.  See :doc:`/artwork/importing`.
 
 	Show Source Artwork
-		The :guilabel:`Show source artwork` setting of the puppet, which draws the model from each drawable's own layer instead of from the atlas pages.  See :doc:`/editors/properties/document_tab`.
+		The :guilabel:`Show source artwork` setting of the puppet, which draws the model from each drawable's own layer instead of from the atlas pages.  See :doc:`/areas/properties/puppet_tab`.
 
 .. seealso::
 

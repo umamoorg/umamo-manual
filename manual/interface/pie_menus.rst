@@ -146,7 +146,7 @@ The same shortcut, over the UV Editor.  It works on UV coordinates in Edit Mode,
 	  - :kbd:`7`
 	  - :guilabel:`Cursor to Grid`
 
-See :doc:`/editors/uv_editor/editing`.
+See :doc:`/areas/uv_editor/editing`.
 
 Merge
 -----

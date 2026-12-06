@@ -16,9 +16,9 @@ The strip is a small card with the name of the operation as its title, such as `
 Where It Appears
 ================
 
-The strip is in the bottom left corner of the area in which the operation ran, over the editor.  Only the work surfaces have one: the 2D Viewport and the UV Editor.  The strip keeps the pointer from reaching the editor under it, so its gaps do not click through.
+The strip is in the bottom left corner of the area in which the operation ran.  Only the work surfaces have one: the 2D Viewport and the UV Editor.  The strip keeps the pointer from reaching the area under it, so its gaps do not click through.
 
-An operation that you start from a panel, such as :guilabel:`Create Warp Deformer` in the Outliner's menu, or :guilabel:`Import Artwork` in the Sources editor, shows its strip in the work surface that the pointer touched last.  If the workspace has none, the strip has nowhere to show.
+An operation that you start from another area, such as :guilabel:`Create Warp Deformer` in the Outliner's menu, or :guilabel:`Import Artwork` in the Sources area, shows its strip in the work surface that the pointer touched last.  If the workspace has none, the strip has nowhere to show.
 
 The strip is closed when it first appears, and shows only its title.  Click the title to open it, or press :kbd:`F9`.  Once you have opened it, it stays open for the next operations, until you close it.  Close it the same way.
 
@@ -27,11 +27,11 @@ If you switch to a workspace in which the area is not on screen, the strip is hi
 Using It
 ========
 
-Each row is a field like those of the Properties editor.  Drag across a number to change it, or type a value.  A checkbox toggles, and a list picks one choice.  Hold the pointer over a label for a description of what it does.
+Each row is a field like those of the Properties area.  Drag across a number to change it, or type a value.  A checkbox toggles, and a list picks one choice.  Hold the pointer over a label for a description of what it does.
 
 Two numbers that go together, such as the two factors of a scale or the rows and columns of a lattice, are drawn as a pair with a lock between them.  With the lock on, changing one changes the other in the same proportion.
 
-A number is applied when you let go of it or confirmed with :kbd:`Enter` when typing.  Each applied value runs the operation again from the state it started from.  Only one step is added to the History for the operation, whatever the number of changes.  See :doc:`/editors/history`.
+A number is applied when you let go of it or confirmed with :kbd:`Enter` when typing.  Each applied value runs the operation again from the state it started from.  Only one step is added to the History for the operation, whatever the number of changes.  See :doc:`/areas/history`.
 
 The strip belongs to the newest step in the History and goes away as soon as there is another.  Starting another operation replaces it and so does changing the selection because selecting is a step too.  An undo, a redo, or a jump in the History ends it as well.  Adjust an operation before you select something else.
 
@@ -155,12 +155,12 @@ See :doc:`/rigging/deformers` and :doc:`/files/runtime_targets`.
 Subdivide Lattice
 -----------------
 
-:guilabel:`Row Splits` and :guilabel:`Column Splits`: How many cells each row of cells and each column of cells is split into.  Changing the :guilabel:`Rows` and :guilabel:`Columns` of a lattice in the Properties editor shows a strip titled ``Lattice Resolution`` with those two rows instead.
+:guilabel:`Row Splits` and :guilabel:`Column Splits`: How many cells each row of cells and each column of cells is split into.  Changing the :guilabel:`Rows` and :guilabel:`Columns` of a lattice in the Properties area shows a strip titled ``Lattice Resolution`` with those two rows instead.
 
 Keep in Place
 -------------
 
-One checkbox, :guilabel:`Keep in Place`, which is on at first.  It appears after you move an object to a new parent in the Outliner, or in the Relations of the Properties editor.  On, the object keeps the place where it rests under its new parent, its keyed motion included.  Off, it keeps its numbers and follows the new parent.
+One checkbox, :guilabel:`Keep in Place`, which is on at first.  It appears after you move an object to a new parent in the Outliner, or in the Relations of the Properties area.  On, the object keeps the place where it rests under its new parent, its keyed motion included.  Off, it keeps its numbers and follows the new parent.
 
 Import Artwork
 --------------
@@ -176,7 +176,7 @@ Import Artwork
 	  - Moves the art right and up from where Align puts it, in pixels.
 	* - :guilabel:`Alpha Threshold`
 	  - How opaque a pixel must be to count as art when the first mesh of a layer is made.
-	* - :guilabel:`Birth Mesh Margin`
+	* - :guilabel:`Mesh Margin`
 	  - How far a layer's first quad reaches past its art, in pixels.
 
 :guilabel:`Align` and the two offsets are only there when the puppet file already had artwork.  The first artwork sets the canvas.  See :doc:`/artwork/importing`.
@@ -184,9 +184,9 @@ Import Artwork
 Match Artwork
 -------------
 
-:guilabel:`Match Threshold`: how sure a match must be, as a percentage, before a lost layer is relinked to it by itself.  Weaker matches are left for review in the Sources editor.  The strip also has :guilabel:`Alpha Threshold` and :guilabel:`Birth Mesh Margin`, as the import has, for layers that are added.
+:guilabel:`Match Threshold`: how sure a match must be, as a percentage, before a lost layer is rebound to it by itself.  Weaker matches are left for review in the Sources area.  The strip also has :guilabel:`Alpha Threshold` and :guilabel:`Mesh Margin`, as the import has, for layers that are added.
 
-The strip of :guilabel:`Reload Artwork`, :guilabel:`Match Artwork Automatically`, and :guilabel:`Replace Artwork…` has these rows.  The strip of :guilabel:`Relink Art` has only the last two.  See :doc:`/artwork/relinking_and_reloading`.
+The strip of :guilabel:`Reload Artwork`, :guilabel:`Match Artwork Automatically`, and :guilabel:`Replace Artwork…` has these rows.  The strip of :guilabel:`Rebind Art` has only the last two.  See :doc:`/artwork/reloading_and_rebinding`.
 
 Repack Atlas
 ------------
@@ -220,7 +220,7 @@ The same options are in the ``atlas`` command of the command line tool.  See :do
 UV Art Placement
 ----------------
 
-The strip after you move, turn, or scale art on its atlas page in the UV Editor: :guilabel:`Move X` and :guilabel:`Move Y` in page pixels, with Y running down the page, :guilabel:`Angle`, and :guilabel:`Scale X` and :guilabel:`Scale Y`.  See :doc:`/editors/uv_editor/placement`.
+The strip after you move, turn, or scale art on its atlas page in the UV Editor: :guilabel:`Move X` and :guilabel:`Move Y` in page pixels, with Y running down the page, :guilabel:`Angle`, and :guilabel:`Scale X` and :guilabel:`Scale Y`.  See :doc:`/areas/uv_editor/placement`.
 
 .. seealso::
 
@@ -229,4 +229,4 @@ The strip after you move, turn, or scale art on its atlas page in the UV Editor:
 	* :doc:`/rigging/deformers`
 	* :doc:`/artwork/importing`
 	* :doc:`/artwork/atlas_packing`
-	* :doc:`/editors/history`
+	* :doc:`/areas/history`

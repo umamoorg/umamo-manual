@@ -26,7 +26,7 @@ Interface
 	* - :guilabel:`Language`
 	  - The language of the interface: English, 日本語, 한국어, or Français.  Umamo picks one at the first start from your system's languages.  See :doc:`/about/contribute/translations`.
 	* - :guilabel:`History Steps`
-	  - How many undo steps are kept, from 1 to 1000.  The default is 200.  Lowering it trims the history of the open puppet file, but never the current step or the steps you can redo.  See :doc:`/editors/history`.
+	  - How many undo steps are kept, from 1 to 1000.  The default is 200.  Lowering it trims the history of the open puppet file, but never the current step or the steps you can redo.  See :doc:`/areas/history`.
 	* - :guilabel:`Check for updates when Umamo starts`
 	  - Whether Umamo asks once a day if a newer version is out.  See :doc:`/getting_started/updating`.
 
@@ -88,10 +88,10 @@ Viewport
 	* - Setting
 	  - Default
 	  - What it does
-	* - :guilabel:`Zoom Step (%)`
+	* - :guilabel:`Zoom Step`
 	  - 1
 	  - How much each notch of the mouse wheel zooms, from 0.1 to 100 percent.
-	* - :guilabel:`Coarse Zoom Step (%)`
+	* - :guilabel:`Coarse Zoom Step`
 	  - 5
 	  - The same, while :kbd:`Shift` is held, and for the larger zoom commands.
 	* - :guilabel:`Grid Scale`
@@ -119,7 +119,7 @@ Viewport
 	  - Off
 	  - The same, for the sidebar.
 
-An area that you have toggled keeps its own choice, so changing the default does not flip it.  The grid can also be set for one area in its overlays.  See :doc:`/editors/viewport_2d/overlays`.  For the performance settings, see :doc:`/troubleshooting/performance_and_memory`.
+An area that you have toggled keeps its own choice, so changing the default does not flip it.  The grid can also be set for one area in its overlays.  See :doc:`/areas/viewport_2d/overlays`.  For the performance settings, see :doc:`/troubleshooting/performance_and_memory`.
 
 Import
 ======
@@ -136,15 +136,15 @@ How artwork is brought into a puppet file.  See :doc:`/artwork/importing`.
 	  - Humanoid
 	  - The parameters that the first artwork of a puppet file starts with: :guilabel:`Humanoid` for the usual set, or :guilabel:`None`.
 	* - :guilabel:`Initial Mesh`
-	  - Generated from Art
-	  - The mesh that each new layer starts with: one :guilabel:`Generated from Art`, or a plain :guilabel:`Quad`.
+	  - Generate Mesh from Art
+	  - The mesh that each new layer starts with: :guilabel:`Generate Mesh from Art`, or a plain :guilabel:`Quad`.
 	* - :guilabel:`Mesh Generation Preset`
 	  - Standard
 	  - The preset for generated meshes: :guilabel:`Standard`, :guilabel:`Fine`, or :guilabel:`Coarse`.  See :doc:`/modelling/generate_mesh`.
 	* - :guilabel:`Align Added Artwork`
 	  - Center
 	  - Where a file that is added later sits on the canvas, among the nine places from :guilabel:`Top Left` to :guilabel:`Bottom Right`.  It sets the :guilabel:`Align` row of the import's operation strip.
-	* - :guilabel:`Watch Artwork Files`
+	* - :guilabel:`Watched Artwork Files`
 	  - Reload Automatically
 	  - What Umamo does when an artwork file changes on disk: :guilabel:`Reload Automatically`, :guilabel:`Notify Only`, or :guilabel:`Off`.  It applies at once.  See :doc:`/artwork/source_watcher`.
 	* - When deleting art in the sources, also mark the layer as ignored
@@ -170,4 +170,4 @@ The category is empty for now.  It only says ``Pen configuration is coming soon.
 	* :doc:`/getting_started/configuration`
 	* :doc:`/artwork/importing`
 	* :doc:`/artwork/source_watcher`
-	* :doc:`/editors/viewport_2d/overlays`
+	* :doc:`/areas/viewport_2d/overlays`

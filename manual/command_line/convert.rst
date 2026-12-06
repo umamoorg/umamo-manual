@@ -102,7 +102,7 @@ Differences from the App Export
 ``convert`` uses the same conversion as :menuselection:`File --> Export`, but it makes its own choices where the export dialog asks you:
 
 * ``convert`` keeps hidden parts and hidden drawables.  The export dialog drops them unless you tick the options for them.
-* Guide image parts are dropped, as they are by default in the dialog.
+* Guide parts are dropped, as they are by default in the dialog.
 * There is no way to leave out the display information or choose the scale.  The scale is taken from the model.
 * A MOC3 rebake writes only the ``.moc3`` file.  The app writes the whole family, and it carries the model's physics, pose, user data, expression, and motion files along.
 * The folder of texture pages is named after each page's own width.  The app names it after the largest dimension of any page, so the two names differ only for pages that are not square or not all the same size.

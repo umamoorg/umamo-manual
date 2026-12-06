@@ -4,7 +4,7 @@ Texture Selector
 
 Two controls at the left of the UV Editor's header choose which picture is shown.  The **texture selector** chooses a page or the source layer and **Find by Artwork** finds a drawable by its artwork layer.  The choice is per area, so two UV Editors can show different pages side by side.
 
-.. figure:: /images/editors/uv_texture_selector.png
+.. figure:: /images/areas/uv_texture_selector.png
 
 	The texture selector.
 
@@ -19,8 +19,8 @@ The selector button is labeled with what the area currently shows.  Click it to 
 :guilabel:`Source Layer`
 	Shows the artwork layer of the drawable you are working on as it was before it was packed.  Only listed when the puppet has source artwork, which a model opened from a MOC3 does not.
 
-``Page 1 · 2048 × 2048 · 14 meshes``
-	One entry for every page of the atlas with its size and the number of meshes that use it.  Choosing a page keeps the area on that page regardless of the selection.
+``Page 1 · 2048 × 2048 · 14 drawables``
+	One entry for every page of the atlas with its size and the number of drawables that use it.  Choosing a page keeps the area on that page regardless of the selection.
 
 The choice is saved into the puppet file.
 
@@ -42,7 +42,7 @@ Find by Artwork
 
 The magnifier button opens a searchable list of the layers of the source artwork.  Choosing a layer selects the first drawable that uses it, replacing the selection.  This is useful when you know the layer, but not the name of the drawable.
 
-Each entry shows the layer name, its size, and how many meshes use it, such as ``Eye L · 256 × 256 · 2 meshes``.  Layers that no drawable uses are dimmed.
+Each entry shows the layer name, its size, and how many drawables use it, such as ``Eye L · 256 × 256 · 2 drawables``.  Layers that no drawable uses are dimmed.
 
 The button is only shown when the puppet has source artwork.
 
@@ -60,14 +60,14 @@ These commands are in the command palette and act on the UV Editor under the poi
 Atlas Display versus Source Artwork
 ===================================
 
-* **Page** - The atlas texture that the model is rendered from.  Art can be moved, rotated, scaled, and pinned on a page.  See :doc:`/editors/uv_editor/placement`.
+* **Page** - The atlas texture that the model is rendered from.  Art can be moved, rotated, scaled, and pinned on a page.  See :doc:`/areas/uv_editor/placement`.
 * **Source layer** - The artwork as it came from the file before it was packed, shown as the whole layer.
 
 Texture coordinates can be edited on either.  Art can only be placed on a page.
 
-You can edit the texture coordinates over either.  An edit on the source layer is converted back through the place of the art on its page.  You cannot move the art over a source layer and the editor will show the notice ``Show an atlas page in the UV editor to move placements.``  Show a page to move art.
+You can edit the texture coordinates over either.  An edit on the source layer is converted back through the place of the art on its page.  You cannot move the art over a source layer and the UV Editor will show the notice ``Show an atlas page in the UV Editor area to move placements.``  Show a page to move art.
 
-The :guilabel:`Show source artwork` setting of the puppet is separate.  It decides what the viewports draw the model from, and has no effect on the UV Editor.  See :doc:`/editors/properties/document_tab`.
+The :guilabel:`Show source artwork` setting of the puppet is separate.  It decides what the viewports draw the model from, and has no effect on the UV Editor.  See :doc:`/areas/properties/puppet_tab`.
 
 Pinned Selections That No Longer Exist
 ======================================
@@ -78,6 +78,6 @@ If the chosen page no longer exists, such as after a repack that needed fewer pa
 
 .. seealso::
 
-	* :doc:`/editors/uv_editor/index`
+	* :doc:`/areas/uv_editor/index`
 	* :doc:`/artwork/atlas_packing`
-	* :doc:`/editors/properties/document_tab`
+	* :doc:`/areas/properties/puppet_tab`

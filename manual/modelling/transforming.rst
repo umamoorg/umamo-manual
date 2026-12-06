@@ -31,7 +31,7 @@ What is transformed depends on the mode and on the area under the pointer:
 	* - The 2D Viewport, Pose Mode
 	  - The selected lattice points of a warp deformer at the current pose
 	* - The UV Editor
-	  - The texture coordinates in Edit Mode or the placed art in Object Mode.  See :doc:`/editors/uv_editor/editing` and :doc:`/editors/uv_editor/placement`.
+	  - The texture coordinates in Edit Mode or the placed art in Object Mode.  See :doc:`/areas/uv_editor/editing` and :doc:`/areas/uv_editor/placement`.
 
 The commands are named for vertices, such as :guilabel:`Grab Vertices`, and have the same names in all of these places.
 
@@ -142,17 +142,17 @@ Operation Strip
 
 After a transform is confirmed, the operation strip shows its values: :guilabel:`Move X` and :guilabel:`Move Z` for a Grab, :guilabel:`Angle` for a Rotate, and :guilabel:`Scale X` and :guilabel:`Scale Z` for a Scale.  Changing a value redoes the transform from where it started.  To view the values click on the strip's title or press :kbd:`F9`.  The strip also has the proportional editing settings.  See :doc:`/interface/operation_strip`.
 
-Values typed into the Properties editor or the sidebar also show in the strip as a Grab or a Scale.
+Values typed into the Properties area or the sidebar also show in the strip as a Grab or a Scale.
 
 Properties Transform Rows
 -------------------------
 
-In Object Mode, the Object tab of the Properties editor has :guilabel:`Position X`, :guilabel:`Position Z`, :guilabel:`Size X`, and :guilabel:`Size Z` for a drawable or a warp deformer.  The position is the center of the box around the object and the size is the width and height of that box, in pixels as shown in the viewport.  They can only be edited in Object Mode while every parameter is at its default.  See :doc:`/editors/properties/object_tab`.
+In Object Mode, the Object tab of the Properties area has :guilabel:`Position X`, :guilabel:`Position Z`, :guilabel:`Size X`, and :guilabel:`Size Z` for a drawable or a warp deformer.  The position is the center of the box around the object and the size is the width and height of that box, in pixels as shown in the viewport.  They can only be edited in Object Mode while every parameter is at its default.  See :doc:`/areas/properties/object_tab`.
 
 Sidebar Fields
 --------------
 
-The :guilabel:`Item` tab of the sidebar has the same fields in Object Mode.  In Edit Mode and Pose Mode it has the X and Z position of the selected vertex or lattice point, or the median of several.  Typing a value moves the selection there.  See :doc:`/editors/viewport_2d/sidebar`.
+The :guilabel:`Item` tab of the sidebar has the same fields in Object Mode.  In Edit Mode and Pose Mode it has the X and Z position of the selected vertex or lattice point, or the median of several.  Typing a value moves the selection there.  See :doc:`/areas/viewport_2d/sidebar`.
 
 Transforming Warps
 ==================
@@ -167,7 +167,7 @@ Current Limitations
 ===================
 
 * Only drawables with a mesh and warp deformers can be transformed as objects.  Parts, rotation deformers, and drawables without a mesh are skipped.  A notice is shown if nothing in the selection can be transformed.
-* In Object Mode a transform is only allowed while every parameter is at its default.  Otherwise a notice is shown.  Reset the parameters in the Parameters editor first.
+* In Object Mode a transform is only allowed while every parameter is at its default.  Otherwise a notice is shown.  Reset the parameters in the Parameters area first.
 * A transform does not snap while it runs and has no modifier for fine control.  To place the selection exactly, use a snap command afterwards or type the value.  See :doc:`/modelling/snapping`.
 
 .. seealso::

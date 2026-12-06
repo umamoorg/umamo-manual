@@ -7,7 +7,7 @@ Tool Settings
 
 	This feature is not available in Umamo yet.  This page records its current status.
 
-The Tool Settings editor is reserved for the settings of the active tool.  It can be chosen from the editor type list and added to a workspace, but it is empty for now.
+The Tool Settings area is reserved for the settings of the active tool.  It can be chosen from the area type list and added to a workspace, but it is empty for now.
 
 Where Tool Settings Live Today
 ==============================
@@ -20,9 +20,9 @@ After an operation has run, its settings appear in the operation strip at the bo
 Sidebar Tool Tab
 ----------------
 
-The :guilabel:`Tool` tab of the sidebar in a 2D Viewport or UV Editor has an :guilabel:`Active Tool` panel that names the tool or transform currently active in that area.  See :doc:`/editors/viewport_2d/sidebar`.
+The :guilabel:`Tool` tab of the sidebar in a 2D Viewport or UV Editor has an :guilabel:`Active Tool` section that names the tool or transform currently active in that area.  See :doc:`/areas/viewport_2d/sidebar`.
 
 .. seealso::
 
 	* :doc:`/interface/operation_strip`
-	* :doc:`/editors/viewport_2d/sidebar`
+	* :doc:`/areas/viewport_2d/sidebar`

@@ -182,9 +182,9 @@ An option on a kind of file that it does not apply to is a usage error.
 	* - ``P``
 	  - A parameter: Its index, ``id``, ``min``, ``max``, and ``def``.
 	* - ``N``
-	  - A node of the parameter panel, in the order the panel shows it.  The number after ``N`` is how many groups it is inside.  A ``param`` node has an ``id``.  A ``group`` node has an ``id``, a ``name``, and ``open``, which is 1 when the group starts open.
+	  - A node of the Parameters area's tree, in the order the area shows it.  The number after ``N`` is how many groups it is inside.  A ``param`` node has an ``id``.  A ``group`` node has an ``id``, a ``name``, and ``open``, which is 1 when the group starts open.
 	* - ``K``
-	  - A pair of parameters that the panel links into one two-dimensional control, with the ``x`` and the ``y`` parameter.
+	  - A pair of parameters that the Parameters area links into one two-dimensional control, with the ``x`` and the ``y`` parameter.
 
 Warnings
 ========

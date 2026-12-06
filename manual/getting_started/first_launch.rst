@@ -57,13 +57,13 @@ Umamo always starts to a new puppet.  If you start it without a file, it will be
 
 	Umamo after the first start with an empty puppet in the Modelling workspace.
 
-The window is divided into areas and each area shows one editor.  Umamo starts in the Modelling workspace:
+The window is divided into areas, and each area has a type.  Umamo starts in the Modelling workspace:
 
-* The **Parameters** editor is on the left.
+* The **Parameters** area is on the left.
 * The **2D Viewport**, where the model is drawn, is in the middle, above the **Keyform Sheet**.
-* The **Outliner** is on the right, above the **Properties** editor.
+* The **Outliner** is on the right, above the **Properties** area.
 
-The tabs along the top switch between workspaces.  There are three default workspaces: Modelling, Texture, and Physics.  The viewport is empty and the editors have nothing to show because the puppet does not have any content yet.  Adding artwork or importing a model will fill them with puppet contents.  See :doc:`/interface/window_system` and :doc:`/interface/workspaces`.
+The tabs along the top switch between workspaces.  There are three default workspaces: Modelling, Texture, and Physics.  The viewport is empty and the areas have nothing to show because the puppet does not have any content yet.  Adding artwork or importing a model will fill them with puppet contents.  See :doc:`/interface/window_system` and :doc:`/interface/workspaces`.
 
 Opening Your First File
 =======================

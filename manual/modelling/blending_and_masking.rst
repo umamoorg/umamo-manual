@@ -2,7 +2,7 @@
 Blending and Masking
 ********************
 
-How a drawable is drawn onto the model is set by its opacity, how its colors blend with what is behind it, how it is tinted, and where it is masked by other drawables.  The fields for these settings are in the Data tab of the Properties editor.  See :doc:`/editors/properties/data_tab`.
+How a drawable is drawn onto the model is set by its opacity, how its colors blend with what is behind it, how it is tinted, and where it is masked by other drawables.  The fields for these settings are in the Data tab of the Properties area.  See :doc:`/areas/properties/data_tab`.
 
 Some of these settings need a newer version of Cubism.  See `Runtime Target Limits`_.
 
@@ -47,7 +47,7 @@ The other modes work as they do in a paint program:
 
 Imported artwork keeps its blend modes.  The blend mode of a layer becomes the blend mode of its drawable, and a mode that Umamo does not have is imported as :guilabel:`Normal` or as the nearest mode.  See :doc:`/artwork/supported_formats`.
 
-The full list and the modes that each runtime target allows are in :doc:`/editors/properties/data_tab`.
+The full list and the modes that each runtime target allows are in :doc:`/areas/properties/data_tab`.
 
 Alpha Mode
 ==========
@@ -89,7 +89,7 @@ A **mask** clips a drawable to the shape of other drawables.  The masked drawabl
 Masked By
 ---------
 
-The :guilabel:`Masked By` list holds the drawables that clip this one.  Add a drawable by typing its name in the field, or with the dropper and a click in the viewport or the Outliner.  Any drawable except the drawable itself can be a mask.  The list is not keyable.  See :doc:`/editors/properties/data_tab`.
+The :guilabel:`Masked By` list holds the drawables that clip this one.  Add a drawable by typing its name in the field, or with the dropper and a click in the viewport or the Outliner.  Any drawable except the drawable itself can be a mask.  The list is not keyable.  See :doc:`/areas/properties/data_tab`.
 
 A mask is still drawn like any other drawable.  To use only its shape, hide it.  A hidden drawable is still deformed and still masks.
 
@@ -146,6 +146,6 @@ The runtime target only limits what can be *authored*.  Nothing is removed from 
 
 .. seealso::
 
-	* :doc:`/editors/properties/data_tab`
+	* :doc:`/areas/properties/data_tab`
 	* :doc:`/modelling/parts_and_drawables`
 	* :doc:`/files/runtime_targets`

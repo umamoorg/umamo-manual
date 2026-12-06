@@ -4,9 +4,9 @@ Puppet Tab
 
 The Puppet tab has the settings of the puppet as a whole: the size of the canvas and the place of the world axes, whether the model is drawn from the packed atlas or from its source artwork, and the runtime that the model is made for.  It is the one tab that is there with nothing selected.
 
-Each change is one undo step, and is saved with the puppet file.  See :doc:`/editors/history`.
+Each change is one undo step, and is saved with the puppet file.  See :doc:`/areas/history`.
 
-.. figure:: /images/editors/properties_puppet.png
+.. figure:: /images/areas/properties_puppet.png
 
 	The Puppet tab.
 
@@ -21,7 +21,7 @@ The canvas is the page that the model is drawn on.  The :guilabel:`Canvas` secti
 :guilabel:`Origin X` and :guilabel:`Origin Z`
 	Where the world axes cross.  :guilabel:`Origin X` is measured from the left edge of the canvas, and :guilabel:`Origin Z` is measured up from its bottom edge.  The :guilabel:`Position` fields of an item are measured from these axes.  History labels the step ``Set World Origin``.
 
-The origin is the only value here that is measured from a corner of the canvas.  The positions of items, in the Properties editor and in the sidebar, are measured from the origin.  See :doc:`/editors/viewport_2d/overlays` for the X/Z axis lines that show it in the viewport.
+The origin is the only value here that is measured from a corner of the canvas.  The positions of items, in the Properties area and in the sidebar, are measured from the origin.  See :doc:`/areas/viewport_2d/overlays` for the X/Z axis lines that show it in the viewport.
 
 Display
 =======
@@ -31,7 +31,7 @@ Display
 
 The setting belongs to the puppet, so it is saved with the file and it round-trips through a CMO3.  The checkbox is there for every open puppet, even one that has no source artwork to draw from.  The setting then records what you want, and it takes effect when the artwork is there.  A model opened from a MOC3 keeps no source artwork.
 
-The setting does not change what the UV Editor shows, which has a choice of its own for each area.  See :doc:`/editors/uv_editor/texture_selector`.
+The setting does not change what the UV Editor shows, which has a choice of its own for each area.  See :doc:`/areas/uv_editor/texture_selector`.
 
 Runtime
 =======
@@ -41,10 +41,10 @@ Runtime
 
 Under the list, Umamo says which features the target restricts, or ``All features are available.``  A feature that your puppet already uses is followed by ``CURRENTLY IN USE``, so that you can see what a MOC3 export would exclude.
 
-The target hides and limits the controls of the other tabs.   See :doc:`/editors/properties/index` for how the controls follow the target, and :doc:`/files/runtime_targets` for the targets, the features, and what each one changes.
+The target hides and limits the controls of the other tabs.   See :doc:`/areas/properties/index` for how the controls follow the target, and :doc:`/files/runtime_targets` for the targets, the features, and what each one changes.
 
 .. seealso::
 
 	* :doc:`/files/runtime_targets`
-	* :doc:`/editors/uv_editor/texture_selector`
+	* :doc:`/areas/uv_editor/texture_selector`
 	* :doc:`/files/exporting`

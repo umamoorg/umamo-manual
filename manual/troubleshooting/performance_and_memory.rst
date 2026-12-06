@@ -81,9 +81,9 @@ See :doc:`/interface/settings`.
 
 Other things that help:
 
-* Turn off the overlays that you do not need.  The wireframe, the lattices of deformers, and the grid are all drawn on top of the model.  See :doc:`/editors/viewport_2d/overlays`.
+* Turn off the overlays that you do not need.  The wireframe, the lattices of deformers, and the grid are all drawn on top of the model.  See :doc:`/areas/viewport_2d/overlays`.
 * Close areas that you do not use.  Each 2D Viewport or UV Editor area draws its own view.
-* Lower :guilabel:`History Steps` in the :guilabel:`Interface` category of Settings.  Umamo keeps that many undo steps in memory, 200 by default and between 1 and 1000.  A lower number keeps fewer.  It never removes the current step or the steps that you can redo.  See :doc:`/editors/history`.
+* Lower :guilabel:`History Steps` in the :guilabel:`Interface` category of Settings.  Umamo keeps that many undo steps in memory, 200 by default and between 1 and 1000.  A lower number keeps fewer.  It never removes the current step or the steps that you can redo.  See :doc:`/areas/history`.
 
 Large Puppets
 =============

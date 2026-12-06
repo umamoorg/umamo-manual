@@ -2,18 +2,18 @@
 Watching Artwork Files
 **********************
 
-Umamo can watch the artwork files of the open puppet and either reload them automatically when they are saved or notify you that they changed.  See :doc:`/artwork/relinking_and_reloading` for what a reload does.
+Umamo can watch the artwork files of the open puppet and either reload them automatically when they are saved or notify you that they changed.  See :doc:`/artwork/reloading_and_rebinding` for what a reload does.
 
 Files are watched at the paths recorded in the puppet.  A file without a path, which can happen on Android and iOS, is not watched.
 
 Watch Modes
 ===========
 
-The mode is set with :guilabel:`Watch Artwork Files` in the :guilabel:`Import` category of :menuselection:`Edit --> Settings…`.  See :doc:`/interface/settings`.
+The mode is set with :guilabel:`Watched Artwork Files` in the :guilabel:`Import` category of :menuselection:`Edit --> Settings…`.  See :doc:`/interface/settings`.
 
 .. figure:: /images/artwork/watch_mode_setting.webp
 
-	The Watch Artwork Files setting.
+	The Watched Artwork Files setting.
 
 Reload Automatically
 --------------------
@@ -25,7 +25,7 @@ The reload waits until you are not in the middle of something, such as a transfo
 Notify Only
 -----------
 
-A notice is shown in the status bar and the reload button of the Sources editor gets an alert mark.  Nothing is reloaded until you press the button.  Use this mode to decide for yourself when new art is updated.
+A notice is shown in the status bar and the reload button of the Sources area gets an alert mark.  Nothing is reloaded until you press the button.  Use this mode to decide for yourself when new art is updated.
 
 Off
 ---
@@ -43,7 +43,7 @@ Every watched file is checked once a second for a change in size or modification
 
 Saving a file without changing its contents does not cause a reload.
 
-If a watched file can no longer be found, a notice is shown in the status bar and the file is shown as missing in the Sources editor.  It is checked again when it comes back.  See :doc:`/artwork/relinking_and_reloading`.
+If a watched file can no longer be found, a notice is shown in the status bar and the file is shown as missing in the Sources area.  It is checked again when it comes back.  See :doc:`/artwork/reloading_and_rebinding`.
 
 Files Changed While Closed
 ==========================
@@ -55,12 +55,12 @@ Files that changed are marked as pending, but they are never reloaded automatica
 The Header Indicator
 ====================
 
-The reload button in the header of the Sources editor shows an alert mark while any watched file is pending.  Pressing it reloads all of the files.
+The reload button in the header of the Sources area shows an alert mark while any watched file is pending.  Pressing it reloads all of the files.
 
-The Sources editor is shown by default in the Texture workspace from the default workspace layout and can be added to other workspaces.  See :doc:`/editors/sources` and :doc:`/interface/workspaces`.
+The Sources area is shown by default in the Texture workspace from the default workspace layout and can be added to other workspaces.  See :doc:`/areas/sources` and :doc:`/interface/workspaces`.
 
 .. seealso::
 
-	* :doc:`/artwork/relinking_and_reloading`
+	* :doc:`/artwork/reloading_and_rebinding`
 	* :doc:`/interface/settings`
-	* :doc:`/editors/sources`
+	* :doc:`/areas/sources`

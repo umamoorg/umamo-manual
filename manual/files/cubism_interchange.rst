@@ -52,14 +52,14 @@ Import CMO3
 
 What comes in:
 
-* The parameters, with their groups, their order in the panel, and their linked pairs.
+* The parameters, with their groups, their order in the Parameters area, and their linked pairs.
 * The parts, the warp and rotation deformers, and the drawables with their meshes, keyforms, masks, and draw order.
 * Blend shapes and glue.
 * The canvas and the texture atlas, as the file stored them.
-* The layered artwork inside the file, as the source artwork of the document.  Reload and Relink can use it even when the original artwork file is not where Cubism recorded it.  See :doc:`/artwork/relinking_and_reloading`.
+* The layered artwork inside the file, as the source artwork of the puppet.  Reload and Rebind can use it even when the original artwork file is not where Cubism recorded it.  See :doc:`/artwork/reloading_and_rebinding`.
 * The Runtime Target, taken from the Cubism version that the file was saved for.  See :doc:`/files/runtime_targets`.
 
-Umamo keeps the data that it cannot edit, such as physics, guide images, keyform notes, the random pose, model state sets, user data, and the other settings of the Cubism Editor.  Export CMO3 writes them back as long as the document stays open.  An UMA file does not store them at this time.  See :doc:`/files/uma`.
+Umamo keeps the data that it cannot edit, such as physics, guides, keyform notes, the random pose, model state sets, user data, and the other settings of the Cubism Editor.  Export CMO3 writes them back as long as the puppet stays open.  An UMA file does not store them at this time.  See :doc:`/files/uma`.
 
 A parameter, parameter group, part, deformer, or drawable that was saved with an empty name shows its ID as its name.
 
@@ -135,7 +135,7 @@ Export MOC3 bakes the open puppet into a MOC3 and its sidecar files.  Whatever t
 
 The MOC3 format version follows the Runtime Target.  Any feature that the version does not support is stripped from the exported file, and the export report will list it.  See :doc:`/files/runtime_targets`.
 
-An options dialog lets you choose whether hidden objects and guide images are written, which sidecar files are included, and the scale.  See :doc:`/files/exporting`.
+An options dialog lets you choose whether hidden objects and guide parts are written, which sidecar files are included, and the scale.  See :doc:`/files/exporting`.
 
 What Round-Trips and What Does Not
 ==================================
@@ -147,9 +147,9 @@ Staying within the same format loses the least:
 
 Changing format or session loses anything that the new format or session does not carry:
 
-* **UMA.**  An UMA file does not carry the data that only Cubism knows, so a CMO3 exported after reopening the document lacks it.  See :doc:`/files/uma`.
+* **UMA.**  An UMA file does not carry the data that only Cubism knows, so a CMO3 exported after reopening the puppet file lacks it.  See :doc:`/files/uma`.
 * **MOC3 to CMO3.**  The CMO3 has no original layers, only slices of the atlas pages, and names come from the ``.cdi3.json`` file.
-* **CMO3 to MOC3.**  A MOC3 has no layers and no editor settings.  Hidden objects and guide images are left out unless you turn them on.  A feature newer than the Runtime Target is stripped.  A MOC3 stores one keyform grid for each object, so a channel keyed over a narrower span is written as a constant.  An ID longer than 64 bytes is shortened, and a mesh with more than 65,536 vertices is left out.
+* **CMO3 to MOC3.**  A MOC3 has no layers and no editor settings.  Hidden objects and guide parts are left out unless you turn them on.  A feature newer than the Runtime Target is stripped.  A MOC3 stores one keyform grid for each object, so a channel keyed over a narrower span is written as a constant.  An ID longer than 64 bytes is shortened, and a mesh with more than 65,536 vertices is left out.
 * **Anything to CMO3.**  Some edits cannot be stored in a CMO3, such as a fractional draw order or a fractional canvas size.
 
 Each of these is listed in the export report when it happens.  Read it before you rely on the file.
