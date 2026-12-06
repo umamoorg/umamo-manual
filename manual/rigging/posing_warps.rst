@@ -2,71 +2,70 @@
 Pose Mode and Keying Lattices
 *****************************
 
-Pose Mode is how a warp deformer is made to move.  You set the parameters to a pose, you shape the lattice of the warp so that the art looks right at that pose, and you key it.  After the key, the warp has that shape there, and Umamo blends between that key and the others as the parameter moves.  This page is the whole path, from entering the mode to the key.  The mode itself is in :doc:`/modeling/modes`, and the keys are in :doc:`/rigging/keyforms`.
+Pose Mode is where a warp deformer is given its motion.  Set the parameters to a pose, shape the lattice of the warp so that the art looks right at that pose, and key it.  Umamo then blends between that key and the others as the parameter moves.  See :doc:`/modelling/modes` for the mode itself and :doc:`/rigging/keyforms` for the keys.
 
 Entering Pose Mode
 ==================
 
-Press :kbd:`Ctrl-Tab` over the 2D Viewport, or choose :guilabel:`Pose Mode` in the mode list of its header.  On macOS the chord is the real :kbd:`Control` key and not :kbd:`Cmd`.  Pose Mode opens on the selected warp deformers that the pose draws.  With none selected it opens on the warp you posed last, or the first warp that is drawn, and selects it.  If the document has no deformer at all, it refuses: ``Pose mode needs a deformer to pose.``
+Press :kbd:`Ctrl-Tab` over the 2D Viewport or choose :guilabel:`Pose Mode` in the mode list of its header.  On MacOS this shortcut uses the Control key and not :kbd:`Cmd`.
 
-Unlike Edit Mode, Pose Mode does not hold the pose still.  The sliders in the Parameters editor work, the viewport shows the model at the pose they give, and the lattice that you open is the lattice **as posed**: skewed, not at rest.  Only the warps that were opened can be shaped.  The others are drawn idle if the :guilabel:`Deformers` overlay is on, and they are only for looking at.
+Pose Mode edits the selected warp deformers that are drawn at the current pose.  With none selected, the warp that was posed last is selected and edited or else the first warp that is drawn.  Pose Mode cannot be entered if the puppet has no deformers.
 
-To pose another warp without leaving the mode, put the pointer over it and press :kbd:`Alt-Q`.  When two or more lattices are under the pointer, a list opens to pick one.  :kbd:`Tab` goes to Edit Mode on the same warp, at rest, and :kbd:`Tab` again comes back to Pose Mode at the pose.  :kbd:`Ctrl-Tab` leaves for Object Mode.
+Unlike Edit Mode, Pose Mode does not lock the pose.  The sliders in the Parameters editor work, the viewport shows the model at the current pose, and the lattice is shown as posed and not at rest.  Only the warps that Pose Mode was entered with can be shaped.  The others are only drawn if the :guilabel:`Deformers` overlay is on.
+
+To pose another warp without leaving the mode, press :kbd:`Alt-Q` with the pointer over it.  If several lattices are under the pointer, a list will open to choose from.  :kbd:`Tab` switches to Edit Mode on the same warp at rest, and :kbd:`Tab` again returns to Pose Mode.  :kbd:`Ctrl-Tab` leaves Pose Mode.
 
 Posing a Lattice
 ================
 
-The lattice is edited like a mesh in Edit Mode.  The select modes :kbd:`1`, :kbd:`2`, and :kbd:`3` choose points, grid lines, or cells.  Click, box, and circle select, :guilabel:`Select All`, :guilabel:`Invert Selection`, and :guilabel:`Select Linked` all work.  A click on empty canvas clears the points, and not the object selection.
+The lattice is selected and edited as it is in Edit Mode.  The select modes :kbd:`1`, :kbd:`2`, and :kbd:`3` select points, grid lines, or cells.  Clicking, box select, circle select, :guilabel:`Select All`, :guilabel:`Invert Selection`, and :guilabel:`Select Linked` all work.  A click on empty canvas clears the selected points, but not the selected objects.
 
-Then move them.  :kbd:`G`, :kbd:`R`, and :kbd:`S` grab, rotate, and scale; :kbd:`Shift-V` slides a point along its grid line; the pivots, proportional editing, the snaps, and the :guilabel:`Vertex` and :guilabel:`Median` fields of the sidebar all work.  Select every point and press :kbd:`G` to move the whole lattice at the pose.  See :doc:`/modeling/transforming`, :doc:`/modeling/proportional_editing`, and :doc:`/modeling/snapping`.
+:kbd:`G`, :kbd:`R`, and :kbd:`S` move, rotate, and scale the selected points, and :kbd:`Shift-V` slides a point along its grid line.  The pivots, proportional editing, snapping, and the position fields of the sidebar also work.  To move the whole lattice at the pose, select every point and press :kbd:`G`.  See :doc:`/modelling/transforming`, :doc:`/modelling/proportional_editing`, and :doc:`/modelling/snapping`.
 
-Two things are different from Edit Mode:
+Pose Mode differs from Edit Mode in two ways:
 
-* **The art follows live.**  In Edit Mode the art does not move while you shape the lattice.  Here that is the point: you see what the warp does to the art at this pose.  The art of a warp inside the one you shape, and of the warps nested in that, follows as well.
-* **The shape is for this pose.**  What you do is stored for the value that the parameters have now, and not for the rest.
+* **The art follows** - The art moves with the lattice as it is shaped, which shows what the warp does to the art at this pose.  The art of the warps nested inside the warp follows as well.
+* **The shape is for this pose** - The shape is stored for the current values of the parameters and not for the rest pose.
 
-Each confirmed edit is one undo step, called ``Pose: Move Lattice Points``, ``Pose: Scale Lattice Points``, ``Pose: Rotate Lattice Points``, or ``Pose: Slide Lattice Point``.  The operation strip shows its numbers and runs the edit again from where it started.  See :doc:`/interface/operation_strip`.
+Each confirmed edit is one undo step, and its values can then be changed in the operation strip.  See :doc:`/interface/operation_strip`.
 
 Pending (Unkeyed) Edits
 =======================
 
-A shape that you made is **pending** until it is keyed.  It is shown, it is not stored in the warp, and Umamo makes sure you can see that.
+A shape is **pending** until it is keyed.  It is shown, but is not stored in the warp.  A pending shape is marked in orange in three places:
 
-* The lines of the cage turn **orange**.
-* The Keyform Sheet shows an orange ring on the warp's :guilabel:`Geometry` track at the playhead.  If the warp was not keyed on the targeted parameter, its row appears for the ring.
-* The :guilabel:`Lattice` row in the Data tab of the Properties editor turns orange.
-* A pending shape does not mark the document as changed.
+* The lines of the lattice in the viewport.
+* A ring at the playhead on the :guilabel:`Geometry` track of the warp in the Keyform Sheet.  The row of the warp is added if the warp was not keyed on the targeted parameter.
+* The :guilabel:`Lattice` row in the Data tab of the Properties editor.
 
-A pending shape also shows in Object Mode, in orange, with the art posed.  In Edit Mode it is not shown: Edit Mode is the rest.  It comes back when you return to Pose Mode.
+A pending shape is also shown in Object Mode.  It is not shown in Edit Mode, which always shows the rest pose, and it comes back on returning to Pose Mode.  A pending shape does not mark the puppet file as having unsaved changes.
 
-It is **lost** when the pose changes, which means a slider moved, a value typed, or a click on a key mark in the Keyform Sheet.  Umamo then says so near the pointer, ``Moving the pose discarded 1 unkeyed lattice edit(s).  Undo to bring them back.``, and Undo brings back both the pose and the shape.  It is also lost, without a notice, when something else rewrites that warp: moving it in Object Mode, reshaping it in Edit Mode, resizing it, keying it, re-parenting it, or deleting it.
+A pending shape is discarded when:
 
-A pending shape is **not saved**.  A UMA file that is saved with one held reopens in Pose Mode on the same warps with nothing held.  Key it first.
+* **The pose changes** - A slider is moved, a value is typed, or a key mark is clicked in the Keyform Sheet.  Undo brings back both the pose and the shape.
+* **The warp is changed in another way** - It is moved in Object Mode, reshaped in Edit Mode, resized, keyed, reparented, or deleted.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+A pending shape is not saved.  An UMA file that is saved with one reopens in Pose Mode on the same warps without it, so key the shape first.
 
-	:Show: Pose Mode on a warp with a shape that is not keyed: the cage in orange over the art, the Keyform Sheet with the orange ring on the warp's Geometry track at the playhead, and the Lattice row of the Properties editor in orange.
-	:Setup: Open a model with a keyed head or body warp, target a parameter such as Angle X, set it between two keys, press Ctrl-Tab, select the top row of points, and press G and confirm.
-	:Crop: The 2D Viewport, the Keyform Sheet, and the Properties editor.
-	:Save as: ``images/rigging/pose_pending.png``
-	:Caption: A shape that has been made and not keyed.
+.. figure:: /images/rigging/pose_pending.webp
+
+	A shape that has been made and not keyed.
 
 Keying the Pose
 ===============
 
-Target the parameter that the key should be on, and key the shape.
+Target the parameter that the key should be on and then key the shape:
 
-* Press :kbd:`I` over the 2D Viewport.  It keys the lattice of every posed warp, and also any opacity or color of those warps that you edited and have not keyed.  A key appears on the Geometry track at the playhead, the orange goes, and the art keeps its shape.  It is one step, ``Insert Keyframe``.
-* Press :kbd:`K` for the Insert Key pie, to key the lattice, the opacity, the colors, or all of them.  See :doc:`/rigging/keyforms`.
-* Press :kbd:`I` over the :guilabel:`Lattice` row of the Properties editor, or over the warp's Geometry track in the Keyform Sheet.  The shape is keyed at the playhead wherever the pointer is on the track.
-* Press :kbd:`Alt-I` over the viewport to take the key at the pose away again, together with the keys of any values still held on the posed warps.  A warp's last axis is never dropped, so a key that would do it is refused.
+* :kbd:`I` over the 2D Viewport - Keys the lattice of every posed warp, along with any pending opacity or color edits of those warps.  A key is added to the :guilabel:`Geometry` track at the playhead and the orange marking is cleared.
+* :kbd:`K` over the 2D Viewport - Opens the Insert Key pie to key the lattice, the opacity, the colors, or all of them.  See :doc:`/rigging/keyforms`.
+* :kbd:`I` over the :guilabel:`Lattice` row of the Properties editor or the :guilabel:`Geometry` track of the warp in the Keyform Sheet - Keys the shape at the playhead, wherever the pointer is on the track.
+* :kbd:`Alt-I` over the 2D Viewport - Removes the key at the pose, along with the keys of any values that are still pending on the posed warps.  The last axis of a warp is never removed, so removing a key that would remove it is refused.
 
-A warp that was not keyed on the targeted parameter **gains it**: three keys appear at the minimum, the default, and the maximum, each holding the shape the warp had, so that nothing changes elsewhere, and the key at the pose holds your shape.  A warp that is keyed on several parameters stores the shape in the one cell where the pose sits.
+A warp that was not keyed on the targeted parameter gets three keys at the minimum, default, and maximum of the parameter that store its previous shape, so nothing changes at the other values and the key at the pose stores the new shape.  A warp that is keyed on several parameters stores the shape in the one cell at the pose.
 
-With no parameter targeted, the notice is ``Select a parameter to key on.``  With a linked pad targeted, Umamo asks which axis at the pointer before it writes.  Keying with several warps posed keys them all in one step.
+A notice is shown if no parameter is targeted.  If a linked pad is targeted, Umamo asks which parameter to key.  When several warps are posed, all of them are keyed in one step.
 
-A key stores the shape that you see **minus the blend shapes** the warp has at the pose, so that a blend shape is not keyed into the lattice by accident.  See :doc:`/rigging/blend_shapes`.
+A key stores the shape as shown minus the blend shapes that the warp has at the pose, so a blend shape is not keyed into the lattice.  See :doc:`/rigging/blend_shapes`.
 
 Clearing Pose Edits
 ===================
@@ -77,23 +76,23 @@ Clearing Pose Edits
 	:Mode: Pose Mode
 	:Menu: Context menu
 
-:guilabel:`Clear Pose Edits` drops every edit that is not keyed, the shapes of the lattices and any opacity or color you typed, as one undo step.  It is in the command palette too and has no shortcut.  It is greyed when nothing is held.  Undo brings the edits back.
+:guilabel:`Clear Pose Edits` discards every pending edit, including the shapes of lattices and any typed opacity or color values, as one undo step.  It is also in the command palette and has no default shortcut.  It is greyed out when there are no pending edits.
 
 Moving Parameters While Posing
 ==============================
 
-Pose Mode lets the sliders move, because choosing the pose is part of the work.  The order that works is: **pose first, then shape, then key**, and then go on to the next pose.  If you move the parameter after you have shaped and before you have keyed, you lose the shape.
+The parameters can be moved in Pose Mode because choosing the pose is part of the work.  Set the pose, shape the lattice, and key it before moving on to the next pose.  Moving a parameter after shaping and before keying discards the shape.
 
-To check a key, move the slider away and back to it, or click its mark in the Keyform Sheet, which also puts the parameter exactly on the key.  At the keys the shape is the one that you keyed, and between two keys it is a blend.
+To check a key, move the slider away and back, or click its mark in the Keyform Sheet, which puts the parameter exactly on the key.  On a key the shape is the keyed shape and between two keys it is a blend of them.
 
 Rotation Deformers Are Not Poseable
 ===================================
 
-Pose Mode shapes the lattices of warp deformers, and nothing else.  A rotation deformer is not opened, even when it is selected.  Its opacity, colors, and flips can still be keyed from the Properties editor, from Object Mode or Pose Mode.  See :doc:`/rigging/deformers`.
+Pose Mode only shapes the lattices of warp deformers.  A rotation deformer is not edited even when it is selected.  Its opacity, colors, and flips can still be keyed from the Properties editor in Object Mode or Pose Mode.  See :doc:`/rigging/deformers`.
 
 .. seealso::
 
-	* :doc:`/modeling/modes`
+	* :doc:`/modelling/modes`
 	* :doc:`/rigging/keyforms`
 	* :doc:`/rigging/deformers`
 	* :doc:`/editors/keyform_sheet`

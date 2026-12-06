@@ -2,7 +2,7 @@
 Pie Menus
 *********
 
-A pie menu is a ring of choices that opens under the pointer.  You pick one by the direction in which you move, not by aiming at a button, so a flick of the hand is enough, with the mouse as much as with a pen.  The menu choices can also be selected by the number shown next to the choice label.  Umamo has several pie mnues for choices that you make often: The pivot point, snapping, the target of a merge, and which values to key.
+A pie menu is a ring of choices that opens under the pointer.  You pick one by the direction in which you move, not by aiming at a button, so a flick of the hand is enough, with the mouse as much as with a pen.  The menu choices can also be selected by the number shown next to the choice label.  Umamo has several pie menus for choices that you make often: The pivot point, snapping, the target of a merge, and which values to key.
 
 Using a Pie
 ===========
@@ -63,7 +63,7 @@ The point that rotations and scales turn about.  The 2D Viewport's header has th
 	  - :guilabel:`2D Cursor`
 	  - The 2D cursor.
 
-See :doc:`/modeling/transforming`.
+See :doc:`/modelling/transforming`.
 
 Snap
 ----
@@ -106,7 +106,7 @@ Moves the selection or the 2D cursor in one step.  It opens over the 2D Viewport
 	  - :kbd:`8`
 	  - :guilabel:`Selection to Active`
 
-The four :guilabel:`Cursor` choices put the 2D cursor in the named place.  The four :guilabel:`Selection` choices move the selection.  :guilabel:`Selection to Cursor` moves the selected elements onto the cursor, and the :guilabel:`Keep Offset` form moves them together so that the selection keeps its shape.  See :doc:`/modeling/snapping`.
+The four :guilabel:`Cursor` choices put the 2D cursor in the named place.  The four :guilabel:`Selection` choices move the selection.  :guilabel:`Selection to Cursor` moves the selected elements onto the cursor, and the :guilabel:`Keep Offset` form moves them together so that the selection keeps its shape.  See :doc:`/modelling/snapping`.
 
 UV Snap
 -------
@@ -233,7 +233,7 @@ The shortcuts above are those of the default keymap.  The other presets bind som
 .. seealso::
 
 	* :doc:`/interface/keymap`
-	* :doc:`/modeling/transforming`
-	* :doc:`/modeling/snapping`
+	* :doc:`/modelling/transforming`
+	* :doc:`/modelling/snapping`
 	* :doc:`/rigging/keyforms`
 	* :doc:`/interface/pen_and_touch`

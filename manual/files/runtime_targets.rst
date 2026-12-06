@@ -150,5 +150,5 @@ A MOC3 export is the only place where a target removes anything.  It writes a fi
 	* :doc:`/editors/properties/document_tab`
 	* :doc:`/files/cubism_interchange`
 	* :doc:`/files/exporting`
-	* :doc:`/modeling/blending_and_masking`
+	* :doc:`/modelling/blending_and_masking`
 	* :doc:`/rigging/blend_shapes`

@@ -3,7 +3,7 @@ mesh
 ****
 
 ``mesh`` runs the art mesher over the layers of an artwork file and previews the meshes: For each layer, the number of vertices and triangles for each mesh, the quality of the triangles, and the duration.
-It is the mesher on its own, so it is the place to experiment with different settings on your artwork before you commit to them in the editor.  The editor's :doc:`/modeling/generate_mesh` command uses the same mesher.
+It is the mesher on its own, so it is the place to experiment with different settings on your artwork before you commit to them in the editor.  The editor's :doc:`/modelling/generate_mesh` command uses the same mesher.
 
 
 Synopsis
@@ -258,5 +258,5 @@ Exit Codes
 
 .. seealso::
 
-	* :doc:`/modeling/generate_mesh`
+	* :doc:`/modelling/generate_mesh`
 	* :doc:`/command_line/atlas`

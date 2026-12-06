@@ -72,7 +72,7 @@ Each file picker operation is filtered to only show the files that it supports:
 Platform Notes
 ==============
 
-* Windows, macOS, and Linux read and write every format in the table.
+* Windows, MacOS, and Linux read and write every format in the table.
 * The ``.uma`` file type is registered by the installers.  See :doc:`/getting_started/installing`.
 * A MOC3 is a group of files, so reading or writing one needs access to the whole folder.  Android and iPadOS only gives the application the single file that was picked so MOC3 import and export is not supported on mobile platforms.
 * Large models and large artwork files use a lot of memory to read and export.  See :doc:`/troubleshooting/performance_and_memory`.

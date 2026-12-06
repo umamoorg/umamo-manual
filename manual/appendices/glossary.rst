@@ -274,4 +274,4 @@ Artwork Terms
 
 	* :doc:`/getting_started/coming_from_cubism`
 	* :doc:`/interface/window_system`
-	* :doc:`/modeling/parts_and_drawables`
+	* :doc:`/modelling/parts_and_drawables`

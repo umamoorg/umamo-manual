@@ -80,7 +80,7 @@ What Is Signed
 	* - The ``.rpm``
 	  - The release key.
 	  - ``dnf`` and ``rpm``, once you import the key.  See :doc:`/getting_started/installing`.
-	* - The macOS ``.dmg`` and ``Umamo.app``
+	* - The MacOS ``.dmg`` and ``Umamo.app``
 	  - Apple's Developer ID and notarized by Apple.
 	  - MacOS, when you open it.
 	* - The Windows ``.msi`` and ``Umamo.exe``

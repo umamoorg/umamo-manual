@@ -35,19 +35,14 @@ Every time Umamo starts, it opens a new log file, and writes each warning and er
 	  - Folder
 	* - Windows
 	  - ``%LOCALAPPDATA%\umamo\logs``
-	* - macOS
+	* - MacOS
 	  - ``~/Library/Application Support/umamo/logs``
 	* - Linux
 	  - ``~/.local/share/umamo/logs``, or ``$XDG_DATA_HOME/umamo/logs`` when that variable is set
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/troubleshooting/help_menu.png
 
-	:Show: The Help menu open, with Open Log Folder… and About Umamo… readable.
-	:Setup: Launch Umamo and open the Help menu.
-	:Crop: The menu bar and the open menu only.
-	:Save as: ``images/troubleshooting/help_menu.png``
-	:Caption: The Help menu.
+	The Help menu.
 
 Each session has a file of its own, named for the time it started, such as ``session-2026-09-24T03-12-45Z-7f3a.log``.  Attach the newest one.  Umamo keeps the last ten sessions and removes the older files.  When you run two copies of Umamo at the same time, each one writes its own file.
 

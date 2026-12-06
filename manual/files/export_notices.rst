@@ -150,7 +150,7 @@ The subject is the ID of a drawable.
 	  - What it means
 	* - Both
 	  - A drawable with no mesh cannot be written.
-	  - Give the drawable a mesh.  See :doc:`/modeling/generate_mesh`.
+	  - Give the drawable a mesh.  See :doc:`/modelling/generate_mesh`.
 	* - MOC3
 	  - A guide-image (sketch) part is not runtime content, so it was left out.
 	  - The drawable is inside a guide image part.  Turn on :guilabel:`Export sketch parts` to write it.

@@ -15,7 +15,7 @@ The files that Umamo keeps are the same kind everywhere: the settings file, ``se
 	* - Windows
 	  - ``%APPDATA%\umamo``
 	  - ``%LOCALAPPDATA%\umamo\logs``
-	* - macOS
+	* - MacOS
 	  - ``~/Library/Application Support/umamo``
 	  - ``~/Library/Application Support/umamo/logs``
 	* - Linux
@@ -31,20 +31,11 @@ Windows 10 and 11 are tested.
 
 **SmartScreen.**  When you run the installer, or ``Umamo.exe`` from the ``.zip``, Windows may show ``Windows protected your PC``.  This is because Umamo's Windows builds are not signed with a code signing certificate yet, which costs too much.  Choose :guilabel:`More info`, then :guilabel:`Run anyway`.  To check that the download is the one that was published, see :doc:`/getting_started/verifying_downloads`.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
-
-	:Show: The SmartScreen window with ``Windows protected your PC`` and the More info link, and then the same window with the Run anyway button showing.
-	:Setup: Download the ``.msi`` and run it.  Two pictures may be needed.
-	:Crop: The SmartScreen window only.
-	:Save as: ``images/troubleshooting/smartscreen.png``
-	:Caption: SmartScreen on the first run of an unsigned installer.
-
 **The installer.**  The ``.msi`` installs for your own user, in ``%LOCALAPPDATA%\Programs\umamo``, so it needs no administrator rights.  It adds a Start menu entry and registers the ``.uma`` file type.  It has no final screen: when it is finished it just closes.  To remove Umamo, use :menuselection:`Windows Settings --> Apps`.
 
 **The portable archive.**  Extract the ``.zip`` anywhere and run ``Umamo\Umamo.exe``.  It registers nothing, so double clicking a ``.uma`` file does not open it in Umamo.
 
-macOS
+MacOS
 =====
 
 **Apple silicon.**  Open the ``.dmg`` and drag Umamo to Applications.  The disk image and the application are signed and notarized by Apple.
@@ -57,9 +48,9 @@ macOS
 
 The option gives Umamo half of your memory.  See :doc:`/troubleshooting/performance_and_memory`.
 
-macOS 11 and newer on Intel, and macOS 15 and newer on Apple silicon, are tested.  Umamo works there, but it has had less testing than the other two systems.
+MacOS 11 and newer on Intel, and MacOS 15 and newer on Apple silicon, are tested.  Umamo works there, but it has had less testing than the other two systems.
 
-**Keys.**  The primary modifier of a shortcut is :kbd:`Cmd` on macOS, where this manual writes :kbd:`Ctrl`.  A shortcut that uses the Control key itself, such as Toggle Pose Mode, stays on :kbd:`Ctrl`.  See :doc:`/interface/keymap`.
+**Keys.**  The primary modifier of a shortcut is :kbd:`Cmd` on MacOS, where this manual writes :kbd:`Ctrl`.  A shortcut that uses the Control key itself, such as Toggle Pose Mode, stays on :kbd:`Ctrl`.  See :doc:`/interface/keymap`.
 
 Linux
 =====

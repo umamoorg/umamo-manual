@@ -66,7 +66,7 @@ You can keep working while a task runs.  The window does not freeze.  Some comma
 Modal Dialogs and Alerts
 ========================
 
-Some messages cannot be a notice, because they need an answer or are too important to miss.  They open in the middle of the window, over everything, and dim what is behind them.  Nothing else in the window can be used until you answer, and no shortcut fires behind them.
+Some messages cannot be a notice, because they need an answer or are too important to miss.  They open in the middle of the window, over everything, and dim what is behind them.  Nothing else in the window can be used until you answer and no shortcut fires behind them.
 
 Questions
 	A message and two or three buttons, such as ``The puppet has unsaved changes.  Save them first?``  :kbd:`Enter` presses the main button, which is the default, and :kbd:`Escape` presses :guilabel:`Cancel`.
