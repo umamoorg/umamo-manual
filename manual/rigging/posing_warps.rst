@@ -2,7 +2,7 @@
 Pose Mode and Keying Lattices
 *****************************
 
-Pose Mode is how a warp deformer is made to move.  You set the parameters to a pose, you shape the lattice of the warp so that the art looks right at that pose, and you key it.  After the key, the warp has that shape there, and Umamo blends between that key and the others as the parameter moves.  This page is the whole path, from entering the mode to the key.  The mode itself is in :doc:`/modeling/modes`, and the keys are in :doc:`/rigging/keyforms`.
+Pose Mode is how a warp deformer is made to move.  You set the parameters to a pose, you shape the lattice of the warp so that the art looks right at that pose, and you key it.  After the key, the warp has that shape there, and Umamo blends between that key and the others as the parameter moves.  This page is the whole path, from entering the mode to the key.  The mode itself is in :doc:`/modelling/modes`, and the keys are in :doc:`/rigging/keyforms`.
 
 Entering Pose Mode
 ==================
@@ -18,7 +18,7 @@ Posing a Lattice
 
 The lattice is edited like a mesh in Edit Mode.  The select modes :kbd:`1`, :kbd:`2`, and :kbd:`3` choose points, grid lines, or cells.  Click, box, and circle select, :guilabel:`Select All`, :guilabel:`Invert Selection`, and :guilabel:`Select Linked` all work.  A click on empty canvas clears the points, and not the object selection.
 
-Then move them.  :kbd:`G`, :kbd:`R`, and :kbd:`S` grab, rotate, and scale; :kbd:`Shift-V` slides a point along its grid line; the pivots, proportional editing, the snaps, and the :guilabel:`Vertex` and :guilabel:`Median` fields of the sidebar all work.  Select every point and press :kbd:`G` to move the whole lattice at the pose.  See :doc:`/modeling/transforming`, :doc:`/modeling/proportional_editing`, and :doc:`/modeling/snapping`.
+Then move them.  :kbd:`G`, :kbd:`R`, and :kbd:`S` grab, rotate, and scale; :kbd:`Shift-V` slides a point along its grid line; the pivots, proportional editing, the snaps, and the :guilabel:`Vertex` and :guilabel:`Median` fields of the sidebar all work.  Select every point and press :kbd:`G` to move the whole lattice at the pose.  See :doc:`/modelling/transforming`, :doc:`/modelling/proportional_editing`, and :doc:`/modelling/snapping`.
 
 Two things are different from Edit Mode:
 

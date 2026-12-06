@@ -2,7 +2,7 @@
 Rigging
 *******
 
-Rigging is making a model move.  The art is there, cut into drawables with meshes, and it holds still.  Rigging gives it dials, the parameters; the things the dials move, the deformers; and the stored looks that say what moves where, the keyforms.  This chapter is about that work, and about the parts of a rig that Umamo can carry but not yet make.  The art itself is in :doc:`/modeling/index`.
+Rigging is making a model move.  The art is there, cut into drawables with meshes, and it holds still.  Rigging gives it dials, the parameters; the things the dials move, the deformers; and the stored looks that say what moves where, the keyforms.  This chapter is about that work, and about the parts of a rig that Umamo can carry but not yet make.  The art itself is in :doc:`/modelling/index`.
 
 .. toctree::
 	:maxdepth: 1
@@ -27,7 +27,7 @@ The work goes in rounds, and you can return to any step.
 #. **Look at it.**  Scrub the parameters, and read the keys in the Keyform Sheet.  Move or remove a key that is in the wrong place.  See :doc:`/editors/keyform_sheet`.
 #. **Export.**  Write the model as a CMO3 or a MOC3.  See :doc:`/files/exporting`.
 
-The mesh of a drawable can be regenerated at any time and the rig stays, so a change to the art or to the mesh does not undo this work.  See :doc:`/modeling/generate_mesh`.
+The mesh of a drawable can be regenerated at any time and the rig stays, so a change to the art or to the mesh does not undo this work.  See :doc:`/modelling/generate_mesh`.
 
 .. admonition:: Screenshot needed
 	:class: screenshot-needed

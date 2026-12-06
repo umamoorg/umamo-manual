@@ -47,7 +47,7 @@ Interaction with Other Edits
 A blend shape is stored in the same space as the object it is on, so the edits that change that space take it along.
 
 * **Reshaping a lattice** in Edit Mode, **moving a whole warp** in Object Mode, and **changing its resolution** move or resample the blend shapes of the warp together with its keyforms, so that the blend shapes do not pull the lattice back.  See :doc:`/rigging/deformers`.
-* **Merge, Connect, Rip, and Duplicate** on a mesh carry the blend shape of each vertex along with its keyforms, and so does **Generate Mesh from Art**, which blends the blend shapes of the old mesh into the new one.  See :doc:`/modeling/meshes` and :doc:`/modeling/generate_mesh`.
+* **Merge, Connect, Rip, and Duplicate** on a mesh carry the blend shape of each vertex along with its keyforms, and so does **Generate Mesh from Art**, which blends the blend shapes of the old mesh into the new one.  See :doc:`/modelling/meshes` and :doc:`/modelling/generate_mesh`.
 * **Posing a lattice** keys the shape that you see **minus** the blend shapes of the warp at that pose, so the key holds the lattice and the blend shape stays separate.  See :doc:`/rigging/posing_warps`.
 * **Deleting a parameter** drops the blend shapes and the weight limits that named it, so that the file has no missing ID.  See :doc:`/rigging/parameters`.
 

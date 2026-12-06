@@ -2,7 +2,7 @@
 Deformers
 *********
 
-A deformer is what makes art move.  Drawables do not move on their own: each one follows a chain of deformers, and the parameters move the deformers.  This page is about the warp deformer, which Umamo can make and shape, and about the rotation deformer, which it can only carry.  The art they move is in :doc:`/modeling/index`.
+A deformer is what makes art move.  Drawables do not move on their own: each one follows a chain of deformers, and the parameters move the deformers.  This page is about the warp deformer, which Umamo can make and shape, and about the rotation deformer, which it can only carry.  The art they move is in :doc:`/modelling/index`.
 
 Warp and Rotation Deformers
 ===========================
@@ -13,7 +13,7 @@ A **warp deformer** is a lattice: a grid of **control points** laid over the art
 
 A **rotation deformer** is a pivot.  It turns, scales, and can mirror everything it holds about a point.  A rotation is how a forearm swings on the elbow.
 
-Deformers **nest**.  A deformer has a parent deformer, and a drawable has a parent deformer too.  Art follows its parent, which follows its own parent, so a hand can be in a warp that is in a rotation that is in a warp for the body.  This is the deformer chain, and it is separate from the parts that stack the art.  See :doc:`/modeling/parts_and_drawables`.
+Deformers **nest**.  A deformer has a parent deformer, and a drawable has a parent deformer too.  Art follows its parent, which follows its own parent, so a hand can be in a warp that is in a rotation that is in a warp for the body.  This is the deformer chain, and it is separate from the parts that stack the art.  See :doc:`/modelling/parts_and_drawables`.
 
 A deformer's own motion comes from its **keys**.  A warp with no keys holds one shape and does not change with the parameters.  A warp has no lattice of its own besides its keys: the shape it has at rest is the shape of its keyform at the default pose, and the shapes at the other keys are what bend it.  See :doc:`/rigging/keyforms`.
 
@@ -117,7 +117,7 @@ A lattice is shown only when the warp and its parents, and the parts it is in, a
 Editing a Lattice
 =================
 
-Edit Mode shapes the lattice at **rest**.  Select the warp, press :kbd:`Tab`, and the control points become something that you select and move like the vertices of a mesh.  The select modes :kbd:`1`, :kbd:`2`, and :kbd:`3` choose points, grid lines, or cells, and the status bar counts the ones you have.  Box select, circle select, :guilabel:`Select Linked`, grab, rotate, scale, :guilabel:`Vertex Slide` along a grid line, pivots, proportional editing, and snaps all work as they do on a mesh.  See :doc:`/modeling/modes`, :doc:`/modeling/selecting`, and :doc:`/modeling/transforming`.
+Edit Mode shapes the lattice at **rest**.  Select the warp, press :kbd:`Tab`, and the control points become something that you select and move like the vertices of a mesh.  The select modes :kbd:`1`, :kbd:`2`, and :kbd:`3` choose points, grid lines, or cells, and the status bar counts the ones you have.  Box select, circle select, :guilabel:`Select Linked`, grab, rotate, scale, :guilabel:`Vertex Slide` along a grid line, pivots, proportional editing, and snaps all work as they do on a mesh.  See :doc:`/modelling/modes`, :doc:`/modelling/selecting`, and :doc:`/modelling/transforming`.
 
 The lattice is a grid of quads and is never drawn as triangles.  Even a warp that uses the older method of two triangles for a cell shows quads.
 
@@ -126,16 +126,16 @@ Two rules make Edit Mode different from posing:
 * **The art stays where it is.**  The children of the warp are put again in the reshaped lattice, so that they rest where they did.  Only the shape of the cage changes.  If the new shape folds over or collapses on a child, that child cannot be kept, and a notice says how many moved.  The reshape stands, and Undo puts it back.
 * **The keyed motion is kept.**  The keyforms of the warp are reshaped with it, and the motion of the children is mapped to the new shape.  On a lattice that is curved this is close and not exact.
 
-Merge, connect, rip, and duplicate do not work on a lattice, because its grid is fixed.  See :doc:`/modeling/meshes`.
+Merge, connect, rip, and duplicate do not work on a lattice, because its grid is fixed.  See :doc:`/modelling/meshes`.
 
-A warp that has no lattice, or that the default pose does not draw, cannot be edited, and the notice says why.  See :doc:`/modeling/modes`.
+A warp that has no lattice, or that the default pose does not draw, cannot be edited, and the notice says why.  See :doc:`/modelling/modes`.
 
 To shape a lattice at some other pose, so that the shape is a key, use Pose Mode.  See :doc:`/rigging/posing_warps`.
 
 Moving a Whole Warp
 ===================
 
-In Object Mode, grab, rotate, and scale work on a warp as a whole.  Every key of its lattice is moved with it, so the motion of the warp is the same as before, only elsewhere, and the art follows.  The Position and Size rows of the Properties editor and the sidebar do the same by number.  It works only at the default pose, and a descendant that is selected with its ancestor moves once.  Duplicate copies a warp too, and the copy keeps the keyforms of the original.  See :doc:`/modeling/transforming` and :doc:`/modeling/meshes`.
+In Object Mode, grab, rotate, and scale work on a warp as a whole.  Every key of its lattice is moved with it, so the motion of the warp is the same as before, only elsewhere, and the art follows.  The Position and Size rows of the Properties editor and the sidebar do the same by number.  It works only at the default pose, and a descendant that is selected with its ancestor moves once.  Duplicate copies a warp too, and the copy keeps the keyforms of the original.  See :doc:`/modelling/transforming` and :doc:`/modelling/meshes`.
 
 Changing Resolution
 ===================

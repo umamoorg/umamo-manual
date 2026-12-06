@@ -26,7 +26,7 @@ An imported model keeps its glue, and Umamo uses it.
 * **Import and export.**  A CMO3 and a MOC3 bring their glue in, and Export CMO3 and Export MOC3 write it back.  A glue that names a drawable left out of the export is dropped, and the export report says so.  See :doc:`/files/cubism_interchange` and :doc:`/files/export_notices`.
 * **See it work.**  The viewport welds the seams as the model moves, and the weld stays after the meshes it joins are regenerated, keyed, or re-parented.
 * **Key its intensity.**  The Keyform Sheet has an owner row for each glue that is keyed, and its keys can be inserted, moved, and removed there like any other.  See :doc:`/editors/keyform_sheet`.
-* **Regenerate the meshes.**  :guilabel:`Generate Mesh from Art` keeps the vertices that a glue names, so that the weld stays.  A mesh that glue holds most of is skipped, with a notice, because regenerating it would change how it follows the mesh it is glued to.  :guilabel:`Generate Quad Mesh` reaches past any glued vertex.  See :doc:`/modeling/generate_mesh`.
+* **Regenerate the meshes.**  :guilabel:`Generate Mesh from Art` keeps the vertices that a glue names, so that the weld stays.  A mesh that glue holds most of is skipped, with a notice, because regenerating it would change how it follows the mesh it is glued to.  :guilabel:`Generate Quad Mesh` reaches past any glued vertex.  See :doc:`/modelling/generate_mesh`.
 * **Delete a drawable.**  Deleting a glued drawable removes its glue.
 
 What cannot be done: a glue cannot be made, selected, deleted by itself, or edited, and its intensity has no field in the Properties editor.  A copy made with Duplicate joins no glue, so the copy is not welded to anything.

@@ -33,7 +33,7 @@ What gets a grid:
 
 A property with no track has one **static** value, which is what an edit of that field changes.  It gets a track the first time that you key it.
 
-The look at the **default** of every parameter is the object's rest.  It is the shape that Edit Mode shows and edits.  See :doc:`/modeling/modes`.
+The look at the **default** of every parameter is the object's rest.  It is the shape that Edit Mode shows and edits.  See :doc:`/modelling/modes`.
 
 .. admonition:: Screenshot needed
 	:class: screenshot-needed
