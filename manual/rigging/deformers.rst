@@ -102,7 +102,7 @@ The lattice of a selected warp is drawn over the art in Object Mode and Pose Mod
 * **Box Select** and **Circle Select** - Select a warp when the center of its lattice is inside.
 * **Outliner** and :guilabel:`Select All` - Also select warps.
 
-A lattice is only shown when the warp, its parents, and the parts that it is in are shown.  A warp that is not selectable cannot be clicked.  In Edit Mode only the lattices that are being edited are drawn.  The lattice colors are set under :guilabel:`Lattice` in the :guilabel:`Colors` category of Settings.  See :doc:`/areas/viewport_2d/overlays` and :doc:`/interface/settings`.
+A lattice is only shown when the warp is shown and the parts that it is in are shown.  Hiding a warp in the Outliner hides its lattice only: The art that it moves is still drawn and the warps nested inside it stay shown.  A warp that is not selectable cannot be clicked.  In Edit Mode only the lattices that are being edited are drawn.  The lattice colors are set under :guilabel:`Deformers` in the :guilabel:`Colors` category of Settings.  See :doc:`/areas/viewport_2d/overlays` and :doc:`/interface/settings`.
 
 Editing a Lattice
 =================
@@ -181,7 +181,6 @@ Current Limitations
 
 * Rotation deformers cannot be created, shaped in Edit Mode, or posed, and they cannot be moved, rotated, or scaled as objects.  Their base angle, opacity, colors, and flips can be edited in the Properties area.
 * A warp cannot be created empty.  :guilabel:`Create Warp Deformer` needs something to wrap.
-* Deformers cannot be hidden in Umamo.  A deformer that is hidden in an imported file hides everything inside it.
 * Reparenting a deformer keeps the rest position of its contents but not the motion of its old parent.
 * The pivot of a rotation deformer and the vertices of a drawable cannot be keyed by hand.  Their keys come from an imported model.
 

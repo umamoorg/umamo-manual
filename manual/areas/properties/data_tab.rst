@@ -71,6 +71,7 @@ The :guilabel:`Masked By` row is a list of the masking drawables, over a search 
 * Click the field, type part of a name, and press :kbd:`Enter` to add the match that is highlighted.
 * Click the **dropper** and then a drawable in the 2D Viewport or a row of the Outliner to add that drawable.
 * Click the remove button at the end of an entry to take it off.
+* Right-click an entry for :guilabel:`Select`, :guilabel:`Remove`, and :guilabel:`Copy to Selected`.  See :doc:`/areas/properties/object_tab`.
 * Drag the handle under the list to change its height.  The height is saved in the puppet file.
 
 Any drawable can be a mask except the drawable itself.  A drawable is listed once.
@@ -112,7 +113,7 @@ Part
 The :guilabel:`Part` section.
 
 :guilabel:`Guide Part`
-	A checkbox.  Marks the part as a guide part, a reference such as a sketch.  It shows in the editor, and a MOC3 export skips the guide parts.  Its row in the Outliner is dimmed.  History names it ``Toggle Guide Part``.
+	A checkbox.  Marks the part as a guide part, a reference such as a sketch.  It shows in the editor, but a MOC3 export leaves it and everything in it out unless you choose to export guide parts.  See :doc:`/files/exporting`.  Its row in the Outliner is dimmed.  History names it ``Toggle Guide Part``.
 
 :guilabel:`Draw Order`
 	Where the whole part stacks, a whole number from 0 to 1000.  Higher draws in front.  It counts only when :guilabel:`Group Mode` is :guilabel:`Grouped` or :guilabel:`Isolated`.  It is keyable.
