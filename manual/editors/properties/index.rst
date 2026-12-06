@@ -11,14 +11,9 @@ The Properties editor shows the settings of the puppet, and the settings of the 
 	object_tab
 	data_tab
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/editors/properties.png
 
-	:Show: The Properties editor beside a 2D Viewport, on the Data tab of a drawable.  The tab strip on the left with all three tabs, and the Mesh, Texture, and Blend sections open.  The search field in the header.
-	:Setup: Open a model, select a drawable, and open the Data tab.
-	:Crop: The Properties area, with its header.
-	:Save as: ``images/editors/properties.png``
-	:Caption: The Properties editor.
+	The Properties editor.
 
 Layout
 ======
@@ -74,7 +69,7 @@ Which sections each kind of item has:
 	  - :guilabel:`Transform`, :guilabel:`Relations`
 	  - :guilabel:`Part`
 
-A section that has nothing to show for an item is left out, and not shown empty.  :guilabel:`Blend Shapes` is only there when the item has a blend shape.  A drawable without a mesh has no place, and so has no :guilabel:`Transform`.
+A section that has nothing to show for an item is left out.  :guilabel:`Blend Shapes` is only there when the item has a blend shape.  A drawable without a mesh has no place, and so has no :guilabel:`Transform`.
 
 Searching Properties
 ====================
@@ -88,14 +83,9 @@ Type in the search field of the header to find a setting by its name.  The match
 
 When nothing matches, the area says ``No matching properties.``  Clear the field to get your tabs and folds back.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/editors/properties_search.png
 
-	:Show: The Properties editor with ``color`` typed in the search field, on the Data tab of a drawable: the Blend section with only the Multiply Color and Screen Color rows, and the tab strip reduced to the tabs that match.
-	:Setup: Select a drawable on a puppet whose runtime target is No Target, open the Data tab, and type ``color``.
-	:Crop: The Properties area, with its header.
-	:Save as: ``images/editors/properties_search.png``
-	:Caption: Searching the properties.
+	Searching the properties.
 
 Keyable Fields
 ==============
@@ -176,7 +166,7 @@ Runtime Target Gating
 The :guilabel:`Runtime` setting of the puppet says which Cubism runtime the model is for.  The Properties editor does not offer what that runtime cannot play.
 
 * A **row** for a feature that the target lacks is left out.  This covers :guilabel:`Multiply Color`, :guilabel:`Screen Color`, :guilabel:`Invert Mask`, :guilabel:`Bilinear (Quad)`, and the isolated-part controls.
-* A **list** offers the values that the target supports, and the value the item has now, so that a value you already use is never missing from its own list.  This covers :guilabel:`Blend`, :guilabel:`Alpha`, and :guilabel:`Group Mode`.
+* A **list** offers the values that the target supports, and the value the item has now, even when the target does not support it.  This covers :guilabel:`Blend`, :guilabel:`Alpha`, and :guilabel:`Group Mode`.
 
 The setting hides controls and takes nothing from the puppet.  An item that uses a feature the target lacks keeps it, and keeps rendering with it.  Only a MOC3 export leaves it out.  See :doc:`/files/runtime_targets` for the targets and the features, and :doc:`/files/exporting` for the export.
 

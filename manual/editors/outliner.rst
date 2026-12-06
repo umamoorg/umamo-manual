@@ -2,16 +2,11 @@
 Outliner
 ********
 
-The Outliner lists everything in the rig as a tree.  Use it to find, select, hide, rename, delete, and reparent objects.
+The Outliner lists everything in the rig as a tree: the deformers, and the parts with the drawables and the parts inside them.  Use it to find an object by name, select it, hide it or make it unselectable, rename it, delete it, or move it to another parent.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/editors/outliner.png
 
-	:Show: The Outliner with the Puppet root open: the Armature with a couple of deformers, and a few parts, one of them open to show drawables and a sub-part.  One drawable selected.  The pointer and the eye columns visible, and one drawable hidden so that its row is dimmed and its eye struck through.
-	:Setup: Open a model that has a warp deformer and a few parts, select a drawable, and hide another one.
-	:Crop: The Outliner area, with its header.
-	:Save as: ``images/editors/outliner.png``
-	:Caption: The Outliner.
+	The Outliner.
 
 The Tree
 ========
@@ -21,7 +16,7 @@ Everything is under a single root, :guilabel:`Puppet`.
 * The :guilabel:`Armature` comes first and holds the deformers, each nested inside its parent deformer.
 * The **parts** and top level drawables follow in rig order.  Each part lists the drawables and parts inside it.
 
-Only the root is open at first.  A closed row that has a selected object somewhere inside it is marked.
+Each row has an arrow to open or close it, a small icon for what it is, and its name.  Only the root is open at first.  A closed part that has a selected object somewhere inside it is marked.
 
 Selecting an object in another editor opens the branches above its row and scrolls to it.
 
@@ -37,7 +32,7 @@ Search
 
 Shows only the rows whose name contains the search text, ignoring case, along with the branches above them.  Every branch is held open while searching.
 
-If a row was clicked in the results, clearing the search scrolls the tree to that row.  The search text is not saved into the puppet file.
+If you clicked a row among the results, clearing the search brings the tree back with that row in view.  The search text is not saved into the puppet file.
 
 Filters
 -------
@@ -87,14 +82,9 @@ Row Menu
 
 Right-click a row to open its menu.  Right-clicking does not select the row.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/editors/outliner_row_menu.png
 
-	:Show: The row menu of a part: Select Hierarchy, Toggle Visibility, Toggle Selectability, Rename, Create Warp Deformer, Delete, and Delete Hierarchy.
-	:Setup: In Object Mode, right-click a part in the Outliner.
-	:Crop: The row and the menu.
-	:Save as: ``images/editors/outliner_row_menu.png``
-	:Caption: The row menu of a part.
+	The row menu of a part.
 
 Select Hierarchy
 ----------------

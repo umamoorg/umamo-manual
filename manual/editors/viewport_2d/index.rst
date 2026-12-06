@@ -2,7 +2,7 @@
 2D Viewport
 ***********
 
-The 2D Viewport shows the puppet model and is where all the primary editing interaction occurs.  You can select objects and move them, edit the vertices of a mesh, shape the lattice of a warp deformer, and pose the rig.
+The 2D Viewport shows the puppet model and is where all the primary editing interaction occurs.  You can select objects and move them, edit the vertices of a mesh, modify deformers, and pose the rig.
 
 .. toctree::
 	:maxdepth: 1
@@ -32,48 +32,44 @@ The controls below are listed from left to right.  If the header is too narrow, 
 Editor Mode
 -----------
 
-Switches between :guilabel:`Object Mode`, :guilabel:`Edit Mode`, and :guilabel:`Pose Mode`.  :kbd:`Tab` toggles Edit Mode and :kbd:`Ctrl-Tab` toggles Pose Mode.  See :doc:`/modeling/modes`.
+The first control from the left, after the area type selector, changes the mode of the editor.  Its list has :guilabel:`Object Mode`, :guilabel:`Edit Mode`, and :guilabel:`Pose Mode`.  The editor mode determines what kind of actions you can take and sets the editing flow.  :kbd:`Tab` toggles Edit Mode, and :kbd:`Ctrl-Tab` toggles Pose Mode.  See :doc:`/modeling/modes`.
 
-The mode applies to the whole puppet, so every 2D Viewport and UV Editor changes mode together.
+Changing the editor mode is global across the application and changes the editing mode of the 2D Viewport and UV Editor matching.
 
 Select Mode
 -----------
 
-Three buttons that choose whether vertices, edges, or faces are selected in Edit Mode and Pose Mode.  The shortcuts are :kbd:`1`, :kbd:`2`, and :kbd:`3`.  Not shown in Object Mode.  See :doc:`/modeling/selecting`.
+When in Edit Mode there is a three member selection toggle on the left side of the header for Vertices, Edges, and Faces.  Press :kbd:`1`, :kbd:`2`, and :kbd:`3` respectively to toggle through the selection modes.  See :doc:`/modeling/selecting`.
 
 Transform Pivot Point
 ---------------------
 
-Chooses the pivot for rotating and scaling: :guilabel:`Median Point`, :guilabel:`Individual Origins`, :guilabel:`Active Element`, or :guilabel:`2D Cursor`.  Also available as the Pivot Point pie on :kbd:`Period`.  See :doc:`/interface/pie_menus`.
+Centered in the header the leftmost button controls the current pivot point selection and its icon changes to shown the current setting.   Clicking on it will open a toggle group of pivots including :guilabel:`Median Point`, :guilabel:`Individual Origins`, :guilabel:`Active Element`, and :guilabel:`2D Cursor`.  These are the same choices that are accessible from :guilabel:`Pivot Point` pie when pressing :kbd:`Period`.  See :doc:`/interface/pie_menus`.
 
 Snap
 ----
 
-Opens the snap menu with entries that move the 2D cursor and entries that move the selection.  Also available as the Snap pie on :kbd:`Shift-S`.  See :doc:`/modeling/snapping`.
+The second control in the middle header button group opens the snap menu that will move the 2D cursor or the current selection to another location.
+A magnet button that opens the snap menu: four entries that move the 2D cursor, and, after a rule, four that move the selection.  These are the same choices that are accessible from :guilabel:`Snap` pie when pressing :kbd:`Shift-S`.  See :doc:`/modeling/snapping`.
 
 Proportional Editing
 --------------------
 
-Shown in Edit Mode and Pose Mode.  The button toggles proportional editing, the same as :kbd:`O`.  The arrow next to it opens a panel with :guilabel:`Connected Only`, the falloff curves, and :guilabel:`Proportional Size`.  See :doc:`/modeling/proportional_editing`.
+The rightmost control in the middle header button group controls proportional editing and is split into two parts.  The left button toggles proportional editing which can also be toggled by pressing :kbd:`O`.  The right dropdown button opens a menu to change the the proportional falloff mode, whether proportional affects connected vertices only(:guilabel:`Connected Only`), and the size of the brush(:guilabel:`Proportional Size`).  The dropdown button will show the glyph of the current proportional falloff mode.  See :doc:`/modeling/proportional_editing`.
 
 Viewport Overlays
 -----------------
 
-A button that shows or hides all overlays of the area and an arrow that opens the list of overlays.  See :doc:`/editors/viewport_2d/overlays`.
+The rightmost control at the end of the header is combination button and dropdown menu.  Clicking on the button toggles all viewport overlays and clicking on the arrow opens a menu that shows all of the viewport overlay settings.  See :doc:`/editors/viewport_2d/overlays`.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/editors/viewport_header.png
 
-	:Show: The 2D Viewport's header in Edit Mode, with the mode list, the three select mode buttons, the pivot, snap, and proportional buttons, and the overlays buttons.
-	:Setup: Open a model and enter Edit Mode.
-	:Crop: The header only, at about 700 pixels wide.
-	:Save as: ``images/editors/viewport_header.png``
-	:Caption: The header of the 2D Viewport in Edit Mode.
+	The header of the 2D Viewport in Edit Mode.
 
 Toolbar
 =======
 
-The toolbar has five buttons that start a tool or a transform:
+The toolbar is the short collapsible column at the left edge.  Its five buttons start a tool or a transform with the same mechanisms as their shortcuts:
 
 .. list-table::
 	:header-rows: 1
@@ -83,10 +79,10 @@ The toolbar has five buttons that start a tool or a transform:
 	  - Does
 	* - :guilabel:`Box Select`
 	  - :kbd:`B`
-	  - Drag a box to select what it encloses.
+	  - Arms the box tool to drag and select.
 	* - :guilabel:`Circle Select`
 	  - :kbd:`C`
-	  - Paint over elements to select them.  :kbd:`NumpadAdd` and :kbd:`NumpadSubtract` change the brush size.
+	  - Arms the circle brush which selects by painting.  Mouse scroll up and down along with :kbd:`NumpadAdd` and :kbd:`NumpadSubtract` change the brush size.
 	* - :guilabel:`Grab Vertices`
 	  - :kbd:`G`
 	  - Moves the selection.

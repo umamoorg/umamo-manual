@@ -2,16 +2,11 @@
 Parameters
 **********
 
-The Parameters editor lists every parameter of the rig.  Use it to pose the model, to add and organize parameters, and to choose which parameter new keys are made on.  See :doc:`/rigging/parameters` for what parameters are and how they drive the rig.
+The Parameters editor has a control for every parameter of the rig.  Use it to pose the model with the sliders, to add and arrange the parameters, and to choose the parameter that the next key is made on.  A parameter that is linked with the one below it is shown as one 2D pad.  What a parameter is, and what it does to the rig, is in :doc:`/rigging/parameters`.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/editors/parameters.png
 
-	:Show: The Parameters editor with its header, and the list under it: a group that is open with two sliders and one 2D pad, a second group that is closed, and one slider outside any group.  One slider has key marks on its track, one has its range editor open, and one island has the accent outline.
-	:Setup: Open a model that has parameter groups and one linked pair of parameters.  Click the grip of one parameter, and click the name of another to open its range.
-	:Crop: The Parameters area, with its header.
-	:Save as: ``images/editors/parameters.png``
-	:Caption: The Parameters editor.
+	The Parameters editor.
 
 Row Types
 =========
@@ -47,14 +42,14 @@ Adds an empty group named ``New Group`` at the top of the list with its name rea
 Search
 ------
 
-Shows only the parameters whose name or ID contains the search text, ignoring case.  Because the ID is matched, ``ParamAngleX`` is found even after the parameter has been renamed.
+Type part of a name to list only the parameters that match.  The text is also matched against the ID of the parameter, so ``ParamAngleX`` finds the axis however it was renamed.  Search matching is case insensitive.
 
 All groups are opened while searching, and groups without a match are hidden.  The search text is not saved with the puppet file.
 
 Reset All
 ---------
 
-Returns every parameter to its default value as a single undo step.  It does nothing in Edit Mode.  See `Edit Mode Lock`_.
+The :guilabel:`Reset All` button returns every parameter to its default value as a single undo step.  It does nothing in Edit Mode.  See `Edit Mode Lock`_.
 
 Filters
 -------
@@ -62,7 +57,7 @@ Filters
 The :guilabel:`Filters` button opens a list with one checkbox:
 
 :guilabel:`Only parameters the selection uses`
-	Lists only the parameters that affect the selected objects.  This includes parameters used by parent deformers and, for a part, by the drawables inside it.  With nothing selected every parameter is listed.  Off by default and saved with the puppet file.
+	Lists only the parameters that move the selected objects.  For a drawable, these are the parameters of its own keyforms and of every deformer above it.  For a deformer, they are its own and those of its parents.  For a part, they are its draw order and those of the drawables inside it.  With nothing selected the filter lists everything.  It is off by default and it is saved into the puppet file.
 
 The button's icon changes while the filter is on.
 
@@ -75,14 +70,9 @@ Above the track are the parameter's name, the value field, and a link button if 
 
 To rename the parameter, double-click its name or use :guilabel:`Rename` in the context menu.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/editors/parameters_sliders.png
 
-	:Show: Three sliders one over another: one at its default, with round key marks on its track; one away from its default, with its reset button showing; and one with its range editor open, with the Min, Default, and Max fields.
-	:Setup: Open a model with keyed parameters.  Move one slider off its default, and click the name of another to open its range.
-	:Crop: The three islands.
-	:Save as: ``images/editors/parameters_sliders.png``
-	:Caption: Sliders.
+	Sliders.
 
 Range
 -----

@@ -8,7 +8,7 @@ Edit Mode is shared by all editors.  Enter it with :kbd:`Tab` in the 2D Viewport
 
 .. figure:: /images/editors/uv_editing.png
 
-	Editing an UV mesh, rotating with proportional editing turned on.
+	Editing a UV mesh, rotating with proportional editing turned on.
 
 Selecting and Editing Elements
 ==============================

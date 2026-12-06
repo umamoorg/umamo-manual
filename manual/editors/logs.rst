@@ -4,14 +4,9 @@ Logs
 
 The Logs area shows application messages such as file operations, errors, notices, and other diagnostics.  If you're having an issue with the application this is the place to look when debugging.  The developers of Umamo will also ask you for a log export from here if you ask for help.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/editors/logs.png
 
-	:Show: A Logs editor in an area, with about a dozen lines, the Copy to Clipboard and Export to File buttons at the right of its header, and at least one warning line and one error line, so the colors can be told apart.
-	:Setup: Start Umamo, open a model, try to import a file that is not a model (an error), and switch an area to Logs.
-	:Crop: The Logs area, with its header.
-	:Save as: ``images/editors/logs.png``
-	:Caption: The Logs editor.
+	The Logs editor.
 
 Reading the Log
 ===============

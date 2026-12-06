@@ -4,14 +4,9 @@ Object Tab
 
 The Object tab is about the item as a whole: it's position, and relations.  It has two sections, :guilabel:`Transform` and :guilabel:`Relations`.  See :doc:`/editors/properties/index` for which item the tab shows.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/editors/properties_object.png
 
-	:Show: The Object tab of a drawable in Object Mode: the Transform section with the Position X and Position Z pair and the Size X and Size Z pair with its padlock, and the Relations section with the Parent Part and Parent Deformer fields, each with its clear button and dropper.
-	:Setup: Open a model whose drawable sits under a warp deformer, select the drawable, and open the Object tab.
-	:Crop: The Properties area, with its header.
-	:Save as: ``images/editors/properties_object.png``
-	:Caption: The Object tab of a drawable.
+	The Object tab of a drawable.
 
 Transform
 =========
@@ -72,14 +67,9 @@ Relations
 
 The :guilabel:`Relations` section binds the item to the part and the deformer that it belongs to.  Each is a search box with two buttons.  Type to find a name in the list, or use the dropper to pick the item on the screen.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/editors/properties_relations.png
 
-	:Show: A Parent Deformer field being used: the field focused with part of a name typed, and its list of matches open beneath it with one highlighted and a deformer icon beside each.
-	:Setup: Select a drawable under a warp deformer, open the Object tab, click the Parent Deformer field, and type a few letters.
-	:Crop: The Relations section.
-	:Save as: ``images/editors/properties_relations.png``
-	:Caption: Binding a drawable to a deformer.
+	Binding a drawable to a deformer.
 
 Parent Part
 -----------

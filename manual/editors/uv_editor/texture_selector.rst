@@ -40,7 +40,7 @@ If the drawable is not on any page, the area shows an empty square with the wire
 Find by Artwork
 ===============
 
-The magnifier button opens a searchable list of the layers of the source artwork.  Choosing a layer selects the first drawable that uses it, replacing the selection.  This is useful when you know the layer but not the name of the drawable.
+The magnifier button opens a searchable list of the layers of the source artwork.  Choosing a layer selects the first drawable that uses it, replacing the selection.  This is useful when you know the layer, but not the name of the drawable.
 
 Each entry shows the layer name, its size, and how many meshes use it, such as ``Eye L · 256 × 256 · 2 meshes``.  Layers that no drawable uses are dimmed.
 
@@ -65,7 +65,9 @@ Atlas Display versus Source Artwork
 
 Texture coordinates can be edited on either.  Art can only be placed on a page.
 
-This is separate from the :guilabel:`Show source artwork` setting of the puppet, which only affects what the viewports draw.  See :doc:`/editors/properties/document_tab`.
+You can edit the texture coordinates over either.  An edit on the source layer is converted back through the place of the art on its page.  You cannot move the art over a source layer and the editor will show the notice ``Show an atlas page in the UV editor to move placements.``  Show a page to move art.
+
+The :guilabel:`Show source artwork` setting of the puppet is separate.  It decides what the viewports draw the model from, and has no effect on the UV Editor.  See :doc:`/editors/properties/document_tab`.
 
 Pinned Selections That No Longer Exist
 ======================================

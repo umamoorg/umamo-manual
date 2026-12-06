@@ -6,14 +6,9 @@ The History editor lists the undo steps of the open puppet in order.  Click any 
 
 The history is not saved into the puppet file.  A puppet file that you open starts with a single step.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/editors/history.png
 
-	:Show: The History editor with about ten steps, the current step highlighted in the middle of the list, the steps after it dimmed, and the dot that marks the saved step on one of the rows.
-	:Setup: Open a model, make a few edits, save, make a few more, and then undo twice.
-	:Crop: The History area only.
-	:Save as: ``images/editors/history.png``
-	:Caption: The History editor.
+	The History editor.
 
 Reading the List
 ================
