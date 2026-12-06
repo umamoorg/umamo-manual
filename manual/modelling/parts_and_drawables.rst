@@ -12,7 +12,7 @@ Every drawable belongs to two separate trees:
 * **Organization tree** - Made of parts and drawables.  A part holds drawables and other parts in order, and a drawable is in exactly one part or at the top level.  This tree sets how the art is stacked and what is shown or hidden together.  The top of the list is the front.
 * **Deformer chain** - Made of deformers.  A drawable has one **parent deformer** or none, and so does a deformer.  This tree sets how the art moves: a drawable follows its parent deformer, which follows its own parent, and so on.  See :doc:`/rigging/deformers`.
 
-Moving a drawable to another part changes its stacking and visibility but does not move it.  Changing its parent deformer changes how it moves but not where it is stacked.
+Moving a drawable to another part changes its stacking and visibility, but does not move it.  Changing its parent deformer changes how it moves, but not where it is stacked.
 
 The Outliner shows both trees: the deformer chain is under the :guilabel:`Armature` and the organization tree is under the parts.  In the Properties editor, the :guilabel:`Parent Part` and :guilabel:`Parent Deformer` fields of the Object tab set each one.  See :doc:`/editors/outliner` and :doc:`/editors/properties/object_tab`.
 

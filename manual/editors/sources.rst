@@ -134,7 +134,7 @@ The icon of a row shows its status and its tooltip describes it.  Green is resol
 	  - The layer is skipped when reloading.
 	* - Unplaced
 	  - Tile
-	  - The tile is in the puppet but not on an atlas page.
+	  - The tile is in the puppet, but not on an atlas page.
 
 Row Actions
 ===========

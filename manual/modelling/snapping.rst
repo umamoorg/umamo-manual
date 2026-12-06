@@ -78,7 +78,7 @@ The snaps use the grid of the area.  A grid has a **scale**, the distance betwee
 
 By default the 2D Viewport has a scale of 100 world units and 10 subdivisions, so its snap step is 10 units.  The UV Editor has a scale of 256 texels and 8 subdivisions, so its snap step is 32 texels.  The defaults are set in the :guilabel:`Viewport` category of the Settings window and can be changed for a single area in its viewport overlays.  See :doc:`/editors/viewport_2d/overlays` and :doc:`/interface/settings`.
 
-Turning the grid overlay off hides the lines but does not change the snaps.
+Turning the grid overlay off hides the lines, but does not change the snaps.
 
 The 2D Cursor
 =============

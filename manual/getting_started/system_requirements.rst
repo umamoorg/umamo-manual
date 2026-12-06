@@ -2,7 +2,7 @@
 System Requirements
 *******************
 
-Umamo runs on Windows, macOS, and Linux.  Since it's a graphics editing program it uses more resources of your system than a typical program.  Depending on the size and complexity of the puppet models that you plan to work on your computer will need to meet certain minimum recommendations.
+Umamo runs on Windows, MacOS, and Linux.  Since it's a graphics editing program it uses more resources of your system than a typical program.  Depending on the size and complexity of the puppet models that you plan to work on your computer will need to meet certain minimum recommendations.
 
 .. list-table::
 	:header-rows: 1

@@ -93,7 +93,7 @@ The options of the last repack are remembered until Umamo is closed.  :guilabel:
 Pinned Tiles
 ------------
 
-With :guilabel:`Keep Pinned Tiles` on, pinned tiles stay at their placement and the other tiles are packed around them.  With it off, pinned tiles are packed like the rest but stay pinned.
+With :guilabel:`Keep Pinned Tiles` on, pinned tiles stay at their placement and the other tiles are packed around them.  With it off, pinned tiles are packed like the rest, but stay pinned.
 
 Tiles are pinned in the UV Editor with :kbd:`P` and unpinned with :kbd:`Alt-P`.  See :doc:`/editors/uv_editor/placement`.
 

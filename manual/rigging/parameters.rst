@@ -2,76 +2,85 @@
 Parameters
 **********
 
-A parameter is a dial that moves the model.  Angle X turns the head, Eye Open closes the eyelid, Breath lifts the chest.  A parameter does nothing by itself: it is a number with a range, and the objects of the model are **keyed** on it, which says what each of them looks like at some values of that number.  This page is about making and arranging the dials.  The editor that shows them is :doc:`/editors/parameters`.
+A parameter is a control that moves the model, such as Angle X to rotate the head or Eye Open to close an eyelid.  A parameter is a number with a range and does nothing by itself.  The objects of the model are **keyed** on it, which sets what each of them looks like at certain values.  See :doc:`/editors/parameters` for the editor that shows them.
 
 What a Parameter Is
 ===================
 
 A parameter has:
 
-* A **name**, the label in the Parameters editor.  It is yours to change.
-* An **ID**, which is what a Cubism runtime and a face tracker use to find it, such as ``ParamAngleX``.  The ID is set when the parameter is made or imported.  Renaming never changes it, and there is no field in Umamo to change it.
-* A **range**: a minimum, a maximum, and a **default**, the value of the dial at rest.
-* A **kind**: key form or blend shape.  See `Parameter Kinds`_.
+* **Name** - The label in the Parameters editor.  It can be changed freely.
+* **ID** - What a Cubism runtime or a face tracker uses to find the parameter, such as ``ParamAngleX``.  It is set when the parameter is created or imported.  Renaming does not change it and it cannot be edited in Umamo.
+* **Range** - A minimum, a maximum, and a default, which is the value at rest.
+* **Kind** - Key form or blend shape.  See `Parameter Kinds`_.
 
-The **pose** of the model is the value of every parameter.  A document is at its rest pose when every parameter is at its default, which is the pose that Edit Mode shows, and that Object Mode transforms need.  The Parameters editor moves the pose, and so does a key click in the Keyform Sheet.  A UMA file remembers the pose as the values that are away from their defaults.
+The **pose** of the model is the value of every parameter.  The model is at its rest pose when every parameter is at its default.  This is the pose that Edit Mode shows and that transforms in Object Mode need.  The pose is changed in the Parameters editor or by clicking a key in the Keyform Sheet.  The values that are not at their default are saved into the UMA file.
 
-The parameters of a model came from an import, from the starter template, or from you.  A new one is made by :guilabel:`Add Parameter` in the Parameters editor.  It is called ``New Parameter``, goes from -1 to 1, has a default of 0, and has the ID ``Param``, or ``Param2``, ``Param3``, and so on.  Rename it, and set its range.
+Parameters come from an import, from the parameter template, or from :guilabel:`Add Parameter` in the Parameters editor.  A new parameter is named ``New Parameter``, ranges from -1 to 1 with a default of 0, and has the ID ``Param``, ``Param2``, ``Param3``, and so on.
 
 Parameter Kinds
 ===============
 
-There are two kinds, and they work differently.
+The kind of a parameter is chosen when it is created and cannot be changed afterwards.
 
 Key Form Parameters
 -------------------
 
-The usual kind.  The objects that are keyed on it have a **shape at each key**, and as the dial moves between two keys the object is blended between their shapes.  A head that is keyed on Angle X at -30, 0, and 30 shows the left, the front, and the right.  The slider has a round thumb and its keys are circles.  See :doc:`/rigging/keyforms`.
+The usual kind.  Objects that are keyed on it have a shape at each key and between two keys the object is blended between their shapes.  For example, a head that is keyed on Angle X at -30, 0, and 30 shows the left, the front, and the right.  Its slider has a round thumb and its keys are circles.  See :doc:`/rigging/keyforms`.
 
 Blend Shape Parameters
 ----------------------
 
-A parameter that drives **additive** shapes.  Where a key form says "at this value the object looks like this", a blend shape says "at this value, add this much of that change", and several blend shapes on one object add together.  The slider has a square thumb and its keys are squares.  They are a Cubism 4.2 feature, so :guilabel:`Add Blend Shape Parameter` is in the menus only when the runtime target has them.  See :doc:`/rigging/blend_shapes` and :doc:`/files/runtime_targets`.
+Drives shapes that are added to an object.  A key form sets what the object looks like at a value.  A blend shape adds an amount of a change at a value, and several blend shapes on one object add together.  Its slider has a square thumb and its keys are squares.  Blend shape parameters are a Cubism 4.2 feature, so :guilabel:`Add Blend Shape Parameter` is only available when the runtime target supports them.  See :doc:`/rigging/blend_shapes` and :doc:`/files/runtime_targets`.
 
-The kind is chosen when the parameter is made.  The Parameters editor cannot change it afterwards.
+Key Form and Blend Shape Difference
+-----------------------------------
+
+The two kinds store different things.  A keyform stores what a property is at its key, such as the position of each vertex or lattice point, an opacity, or a draw order.  A blend shape key stores how far the property is from its rest shape and that change is added to what the keyforms give at the current pose.  A keyform parameter selects between shapes and a blend shape parameter adds to them.  You can think of a keyform as an absolute stored value and a blend shape that relatively adds on to stored values.
+
+A blend shape can also add to opacity, draw order, and colors, and to the pivot of a rotation deformer, depending on the object and the runtime target.  See :doc:`/rigging/blend_shapes`.
+
+* **Key form** - A vertex of the mouth is at x = 100 at Angle X 0 and at x = 140 at Angle X 30.  At Angle X 15 it is at x = 120.  Each key holds the position itself.
+* **Blend shape** - A Smile blend shape moves the vertex 4 pixels up at its key 1.  At 0.5 the vertex moves 2 pixels, and at 0 it does not move.  The key holds the 4 pixels of change.
+* **Together** - At Angle X 15 and Smile 0.5, the keyforms put the vertex at x = 120 and the blend shape moves it 2 pixels up from there.  The same blend shape works at every head angle.
+* **Keys needed** - With key forms only, a smile at every head angle needs the mouth keyed on Angle X at -30, 0, and 30 and on Smile at 0 and 1, which is 3 × 2 = 6 shapes.  As a blend shape it is the 3 shapes of the head turn and 1 shape for the smile.
+* **Sum** - Blend shapes on one object are added.  Two blend shapes that each move the vertex 3 pixels up, both at their key, move it 6 pixels.  Opacity and colors are limited to 0 to 1 after the sum, so a blend shape that adds 0.5 to an opacity of 0.8 gives 1.
 
 Range
 =====
 
-The range is set in the range editor of the parameter, with :guilabel:`Min`, :guilabel:`Default`, and :guilabel:`Max`.  The three are tidied after each change so that the minimum is not above the maximum and the default is inside the range.  See :doc:`/editors/parameters`.
+The range is set with the :guilabel:`Min`, :guilabel:`Default`, and :guilabel:`Max` fields of the parameter.  The values are adjusted after each change so that the minimum is not above the maximum and the default is inside the range.  See :doc:`/editors/parameters`.
 
-The range is the span the dial can be moved in, and it is the span that keys are made over.  Changing it is a change to the document, it works in any mode, and it is one undo step.  It does not move any key.  A key that is left outside the new range cannot be reached with the slider.
+The range is how far the slider can move and the span that keys are made over.  It can be changed in any mode.  Changing it does not move any keys, and a key that ends up outside the new range cannot be reached with the slider.
 
-The default matters more than it seems, because it is the rest pose.  Edit Mode shows the model there, and a warp that is not drawn at the default pose cannot be edited in Edit Mode, so keep the default inside the keys.
+The default is the rest pose.  Edit Mode shows the model there, and a warp that is not drawn at the default pose cannot be edited in Edit Mode, so keep the default within the keyed values.
 
 Groups
 ======
 
-A group is a named folder for parameters in the panel.  Groups help you find a dial among dozens and have no effect on how the model moves.  Make one with :guilabel:`New Group`, drag parameters in, and rename it.  They are saved in a UMA file and in a CMO3, and in the ``.cdi3.json`` file next to a MOC3.  A MOC3 that is imported without that file has no groups.  See :doc:`/files/cubism_interchange`.
-
-Groups are one level deep in the editor.  A model that was imported with nested groups keeps them.
+A group is a named folder for parameters in the Parameters editor.  Groups only organize the list and have no effect on how the model moves.  Create one with :guilabel:`New Group`, drag parameters into it, and rename it.  Groups are saved in an UMA file, in a CMO3, and in the ``.cdi3.json`` file next to a MOC3.  A MOC3 that is imported without that file has no groups.  See :doc:`/files/cubism_interchange`.
 
 Linked Pairs
 ============
 
-Two parameters can be **linked**, which Cubism calls combined parameters.  A linked pair is shown as one 2D pad, with one handle that moves both, such as Angle X and Angle Y for the head.  Each of the two stays an ordinary parameter, with its own range and its own keys.  The link changes only how the two are shown, and not the pose, so linking and unlinking move nothing.
+Two parameters can be **linked**, which Cubism calls combined parameters.  A linked pair is shown as one 2D pad with a single handle that moves both, such as Angle X and Angle Y for the head.  Each remains an ordinary parameter with its own range and keys.  Linking only changes how the two are shown, so linking and unlinking do not change the pose.
 
-A pair is the parameter and the one directly below it in the same group, and neither can be in another link.  A link travels in a UMA file, in a CMO3, and in the ``.cdi3.json`` file of a MOC3.
+A parameter is linked with the one directly below it in the same group and neither can be in another link.  Links are saved in an UMA file, in a CMO3, and in the ``.cdi3.json`` file of a MOC3.
 
-When a key is made while a linked pad is targeted, Umamo asks which of its two parameters the key is for.  See :doc:`/editors/parameters`.
+When a key is inserted while a linked pad is targeted, Umamo asks which of the two parameters the key is for.  See :doc:`/editors/parameters`.
 
 Parameter Templates
 ===================
 
-A new rig has to start with the dials that tools expect.  The **Parameter Template** is a setting in the :guilabel:`Import` category of the Settings window, and it says what a document that has no parameters gets when its first artwork is added.
+:guilabel:`Parameter Template` in the :guilabel:`Import` category of the Settings window sets which parameters a puppet without any gets when its first artwork is imported.
 
 :guilabel:`Humanoid`
-	The default.  The 39 standard parameters that Live2D publishes, with the IDs, ranges, and defaults that Live2D-compatible runtimes and face trackers look for.
+	The default.  The 39 standard parameters that Live2D publishes, with the IDs, ranges, and defaults that Live2D-compatible runtimes and face trackers expect.
 
 :guilabel:`None`
 	No parameters.
 
-A document that already has parameters keeps them whatever the template says.  The names are English and yours to change, and the IDs are not.  The Humanoid set is:
+A puppet that already has parameters keeps them regardless of the template.  The names are in English and can be changed, but the IDs cannot.  The Humanoid template has these parameters:
 
 .. list-table::
 	:header-rows: 1
@@ -113,30 +122,30 @@ A document that already has parameters keeps them whatever the template says.  T
 	  - -1 to 1
 	  - 0
 
-There is no command to apply a template to a document that has parameters already.  See :doc:`/artwork/importing`.
+A template cannot be applied to a puppet that already has parameters.  See :doc:`/artwork/importing`.
 
 Deleting a Parameter
 ====================
 
-:guilabel:`Delete Parameter` removes the dial and everything that was keyed on it.  Each object that was keyed on the parameter loses that axis and keeps its shape **at the default** of the parameter, so the model keeps its neutral look and loses only the motion of that dial.  If the default was not on a key, the nearest key is kept instead, and some objects look different at rest.  Then a notice says so: ``Parameter deleted.  3 object(s) now look different at the default pose.``  The blend shapes and weight limits that named the parameter are dropped, so that the file has no missing ID.  It is one undo step, and Undo brings back all of it.
+:guilabel:`Delete Parameter` removes the parameter and everything that was keyed on it.  Each object that was keyed on the parameter keeps the shape that it had at the default of the parameter, so the model keeps its neutral look and only loses the motion of that parameter.  If there was no key at the default, the nearest key is kept instead, so some objects look different at rest, and a notice shows how many.  The blend shapes and weight limits that used the parameter are also removed.  Undo restores all of it.
 
-Things outside the model can still name the parameter.  The physics settings of a CMO3, and the expression and motion files of a MOC3, are not edited by Umamo and are written unchanged, so an export reports the ones that now name a missing parameter.  See :doc:`/files/export_notices`.
+Files outside the puppet can still refer to the parameter.  The physics settings of a CMO3 and the expression and motion files of a MOC3 are not edited by Umamo and are written unchanged, so the export report lists the ones that refer to a missing parameter.  See :doc:`/files/export_notices`.
 
 Parameter Repeat
 ================
 
-A parameter can be marked to **repeat**, so that a value past its maximum comes back in at the minimum.  It is for dials that turn forever, such as a wheel or a tail that loops.  It is a Cubism 5.3 feature.
+A parameter can be marked to **repeat**, so that a value past its maximum wraps around to its minimum.  It is meant for motion that loops, such as a wheel or a tail.  It is a Cubism 5.3 feature.
 
-Umamo carries the mark and does not use it.  An imported mark is kept, shown among the restricted features of the runtime target as in use, and written back on export.  There is no control to set it, and the viewport does not wrap the value.  See :doc:`/files/runtime_targets`.
+Umamo keeps the mark, but does not use it.  An imported mark is listed as in use among the restricted features of the runtime target and is written back on export.  It cannot be set in Umamo and the viewport does not wrap the value.  See :doc:`/files/runtime_targets`.
 
 Current Limitations
 ===================
 
-* The ID of a parameter cannot be changed, so a new parameter has the ID ``Param`` or ``Param2``.  A runtime that looks for a standard ID needs the :guilabel:`Humanoid` template, or an imported model.
-* The kind of a parameter cannot be changed after it is made.
-* Parameter Repeat can be carried and cannot be set or played.
-* A template can only be applied when artwork is added to a document with no parameters.
-* The Parameters editor can rename, range, link, group, reorder, and delete a parameter.  It cannot copy one.
+* The ID of a parameter cannot be changed, so a new parameter always has an ID such as ``Param`` or ``Param2``.  A runtime that looks for a standard ID needs the :guilabel:`Humanoid` template or an imported model.
+* The kind of a parameter cannot be changed after it is created.
+* Parameter Repeat is kept, but cannot be set or played.
+* A template is only applied when artwork is imported into a puppet without parameters.
+* Parameters cannot be duplicated.
 
 .. seealso::
 

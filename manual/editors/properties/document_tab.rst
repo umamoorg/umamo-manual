@@ -27,7 +27,7 @@ Display
 =======
 
 :guilabel:`Show source artwork`
-	Draws each mesh in the viewports from its original artwork layer, instead of the packed atlas.  A mesh whose layer the puppet does not keep is still drawn from the atlas.  History labels the step ``Change Texture Display``.  The command palette has the same switch as :guilabel:`Toggle Source Artwork Display`, which has no shortcut.
+	Draws each mesh in the viewports from its original artwork layer, instead of the packed atlas.  A mesh whose layer the puppet does not keep is still drawn from the atlas.  History labels the step ``Change Texture Display``.  The command palette has the same switch as :guilabel:`Toggle Source Artwork Display`, which has no default shortcut.
 
 The setting belongs to the puppet, so it is saved with the file and it round-trips through a CMO3.  The checkbox is there for every open puppet, even one that has no source artwork to draw from.  The setting then records what you want, and it takes effect when the artwork is there.  A model opened from a MOC3 keeps no source artwork.
 

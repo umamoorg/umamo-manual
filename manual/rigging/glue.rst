@@ -7,38 +7,38 @@ Glue
 
 	This feature is not available in Umamo yet.  This page records its current status.
 
-Glue is a Cubism feature that welds two meshes together along a seam.  Umamo can carry glue, play it, and write it back, and it cannot make or edit it yet.
+Glue is a Cubism feature that welds two meshes together along a seam.  Umamo keeps the glue of an imported model, plays it, and writes it back on export, but it cannot create or edit glue yet.
 
 What Glue Does
 ==============
 
-When two pieces of art meet along an edge, such as the two strips of a ponytail or the seam of a sleeve, each is deformed on its own, and the seam can come apart as they move.  A **glue** joins them.  It is a list of pairs of vertices, one from each mesh, that sit along the seam.  After both meshes are deformed, each vertex of a pair is pulled toward the other, by a weight that each side has, scaled by the glue's **intensity**.
+Two pieces of art that meet along an edge, such as two strips of a ponytail or the seam of a sleeve, are deformed separately, so the seam can come apart as they move.  A **glue** joins them.  It is a list of pairs of vertices along the seam, one from each mesh.  After both meshes are deformed, the vertices of each pair are pulled toward each other by a weight that each side has, scaled by the **intensity** of the glue.
 
-The intensity is from 0, which welds nothing, to 1, which welds fully.  It can be keyed on a parameter, so that a seam can be glued at one pose and free at another.  A glue that was never animated has the intensity 1.
+The intensity ranges from 0, which welds nothing, to 1, which welds fully.  It can be keyed on a parameter so that a seam is glued at one pose and free at another.  A glue without keys has an intensity of 1.
 
-A glue belongs to neither a part nor a deformer, and it is not an object that you select.  It is named for the two drawables it joins, such as ``Hair Front ↔ Hair Back``.
+A glue does not belong to a part or a deformer and cannot be selected.  It is named for the two drawables that it joins, such as ``Hair Front ↔ Hair Back``.
 
 What You Can Do Today
 =====================
 
-An imported model keeps its glue, and Umamo uses it.
+The glue of an imported model is kept and used:
 
-* **Import and export.**  A CMO3 and a MOC3 bring their glue in, and Export CMO3 and Export MOC3 write it back.  A glue that names a drawable left out of the export is dropped, and the export report says so.  See :doc:`/files/cubism_interchange` and :doc:`/files/export_notices`.
-* **See it work.**  The viewport welds the seams as the model moves, and the weld stays after the meshes it joins are regenerated, keyed, or re-parented.
-* **Key its intensity.**  The Keyform Sheet has an owner row for each glue that is keyed, and its keys can be inserted, moved, and removed there like any other.  See :doc:`/editors/keyform_sheet`.
-* **Regenerate the meshes.**  :guilabel:`Generate Mesh from Art` keeps the vertices that a glue names, so that the weld stays.  A mesh that glue holds most of is skipped, with a notice, because regenerating it would change how it follows the mesh it is glued to.  :guilabel:`Generate Quad Mesh` reaches past any glued vertex.  See :doc:`/modelling/generate_mesh`.
-* **Delete a drawable.**  Deleting a glued drawable removes its glue.
+* **Import and export** - The glue of a CMO3 or a MOC3 is imported, and :guilabel:`Export CMO3` and :guilabel:`Export MOC3` write it back.  A glue that uses a drawable that is left out of the export is dropped, and the export report says so.  See :doc:`/files/cubism_interchange` and :doc:`/files/export_notices`.
+* **Playback** - The viewport welds the seams as the model moves.  The glue is kept when the meshes that it joins are regenerated, keyed, or reparented.
+* **Intensity keys** - The Keyform Sheet has an owner row for each glue that is keyed.  Its keys can be inserted, moved, and removed like any others.  See :doc:`/editors/keyform_sheet`.
+* **Regenerating meshes** - :guilabel:`Generate Mesh from Art` keeps the glued vertices.  A mesh with most of its vertices glued is skipped with a notice, because regenerating it would change how it follows the mesh that it is glued to.  :guilabel:`Generate Quad Mesh` extends past any glued vertex.  See :doc:`/modelling/generate_mesh`.
+* **Deleting a drawable** - Removes the glue of that drawable.
 
-What cannot be done: a glue cannot be made, selected, deleted by itself, or edited, and its intensity has no field in the Properties editor.  A copy made with Duplicate joins no glue, so the copy is not welded to anything.
+A glue cannot be created, selected, edited, or deleted by itself, and its intensity has no field in the Properties editor.  A copy made with Duplicate is not glued to anything.
 
 Planned
 =======
 
-The project's notes list editing glue among the things that are set aside for later.
+Editing glue is planned for later:
 
-* Tools to make a glue between two meshes, and to edit its pairs and weights.
-* A place in the interface to select a glue and to edit its intensity.  It is not decided where a glue should sit in the Outliner, since it belongs to neither a part nor a deformer.
-* Better handling of a vertex that is in more than one glue.  The renderer today welds one pair for each vertex.
+* Tools to create a glue between two meshes and to edit its pairs and weights.
+* A place in the interface to select a glue and edit its intensity.  Where a glue should be listed in the Outliner is not decided, because it does not belong to a part or a deformer.
+* Better handling of a vertex that is in more than one glue.  At present only one pair is welded for each vertex.
 
 .. seealso::
 

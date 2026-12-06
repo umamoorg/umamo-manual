@@ -14,7 +14,7 @@ Umamo offers:
 * Reading and writing ``.cmo3`` projects, tested with Cubism Editor 4.2 to 5.4.
 * Importing and exporting ``.moc3`` runtime models along with their sidecar files.
 * Importing layered artwork from Krita, Photoshop, and Clip Studio Paint, and keeping the puppet in sync when the artwork changes.
-* Windows, macOS, and Linux builds from one shared codebase.
+* Windows, MacOS, and Linux builds from one shared codebase.
 
 Umamo is free software, licensed under the GPLv3.  See :doc:`license`.
 
@@ -48,14 +48,14 @@ Umamo is a Kotlin Multiplatform project.  Desktop and Android builds come from t
 	  - Regularly built and tested.
 	* - Linux
 	  - Regularly built and tested.
-	* - macOS
+	* - MacOS
 	  - Working, minimally tested.
 	* - Android
 	  - Not yet.  An incomplete graphics layer is blocking it.  Android tablets with a pen and touch input are the goal.
 	* - iPadOS
 	  - The application and its interface load, but there is no puppet renderer yet.
 
-Builds are published for Windows on x64, macOS on Apple silicon, and Linux on x64 and arm64.  Intel Macs use the ``.jar`` build.  See :doc:`/getting_started/installing` for the downloads and :doc:`/getting_started/system_requirements` for your computer.
+Builds are published for Windows on x64, MacOS on Apple silicon, and Linux on x64 and arm64.  Intel Macs use the ``.jar`` build.  See :doc:`/getting_started/installing` for the downloads and :doc:`/getting_started/system_requirements` for your computer.
 
 What You Can Open and Save
 ==========================

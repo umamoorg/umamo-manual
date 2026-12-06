@@ -54,7 +54,7 @@ What is edited depends on the selection when Edit Mode is entered:
 #. Otherwise the meshes of the selected drawables are edited.
 #. If nothing selected has a mesh, the drawable that was edited last is selected and edited, or else the first drawable that can be.
 
-The pose is locked in Edit Mode.  The viewport shows the model at its default pose and the Parameters editor shows every slider at its default and locks it.  The parameter values come back when leaving Edit Mode.  Keys can be selected in the Keyform Sheet but cannot be changed.  See :doc:`/editors/parameters`.
+The pose is locked in Edit Mode.  The viewport shows the model at its default pose and the Parameters editor shows every slider at its default and locks it.  The parameter values come back when leaving Edit Mode.  Keys can be selected in the Keyform Sheet, but cannot be changed.  See :doc:`/editors/parameters`.
 
 Pose Mode
 ---------
@@ -100,7 +100,7 @@ Toggle Pose Mode
 	:Command palette: :guilabel:`Toggle Pose Mode`
 	:Shortcut: :kbd:`Ctrl-Tab`
 
-Enters Pose Mode.  In Pose Mode it returns to the mode that Pose Mode was entered from.  On macOS this shortcut uses the Control key and not :kbd:`Cmd`.
+Enters Pose Mode.  In Pose Mode it returns to the mode that Pose Mode was entered from.  On MacOS this shortcut uses the Control key and not :kbd:`Cmd`.
 
 When a Mode Refuses to Open
 ===========================
