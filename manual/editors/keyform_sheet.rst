@@ -4,14 +4,9 @@ Keyform Sheet
 
 The Keyform Sheet shows the keys on the parameters that are targeted in the Parameters editor.  Use it to see, select, move, add, and remove keys.  See :doc:`/rigging/keyforms` for what keys are and what they do in a rig.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/editors/keyform_sheet.png
 
-	:Show: The Keyform Sheet with a section for one parameter: its ruler with a playhead, a collapsed owner row with summary marks, and an open owner row with a Geometry track and an Opacity track, with a few round marks.  One mark selected, and an orange ring on a track that holds an edit that is not keyed.
-	:Setup: Open a model with keyed warp deformers, target a parameter such as Angle X in the Parameters editor, and type an opacity in the Properties editor of a keyed deformer without pressing I.
-	:Crop: The Keyform Sheet area, with its header.
-	:Save as: ``images/editors/keyform_sheet.png``
-	:Caption: The Keyform Sheet.
+	The Keyform Sheet.
 
 Concept
 =======

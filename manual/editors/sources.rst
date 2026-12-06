@@ -4,14 +4,9 @@ Sources
 
 The Sources editor lists the artwork files that the puppet was made from, their layers, and the drawables that use them.  Use it to see what is bound to what, to reload files changed in your art program, and to repair broken bindings.  See :doc:`/artwork/relinking_and_reloading` for what bindings are and how reloading works.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/editors/sources.png
 
-	:Show: The Sources editor with its header and a table: one artwork file, open, with its layers, one layer open to show a piece of art and the drawable under it, one layer with an amber status icon and the review button, and the Unbound Art group at the end.
-	:Setup: Import a layered file, change the name of a layer in the art program, reload, and open the Sources editor.
-	:Crop: The Sources area, with its header.
-	:Save as: ``images/editors/sources.png``
-	:Caption: The Sources editor.
+	The Sources editor.
 
 Reading the Table
 =================

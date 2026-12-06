@@ -6,14 +6,9 @@ The Puppet tab has the settings of the puppet as a whole: the size of the canvas
 
 Each change is one undo step, and is saved with the puppet file.  See :doc:`/editors/history`.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/editors/properties_puppet.png
 
-	:Show: The Puppet tab with its three sections open: Canvas with the Width, Height, Origin X, and Origin Z fields, Display with the Show source artwork checkbox, and Runtime with the Target list.
-	:Setup: Open a model with nothing selected.
-	:Crop: The Properties area, with its header.
-	:Save as: ``images/editors/properties_puppet.png``
-	:Caption: The Puppet tab.
+	The Puppet tab.
 
 Canvas
 ======

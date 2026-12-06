@@ -11,14 +11,9 @@ The Properties editor shows the settings of the puppet, and the settings of the 
 	object_tab
 	data_tab
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/editors/properties.png
 
-	:Show: The Properties editor beside a 2D Viewport, on the Data tab of a drawable.  The tab strip on the left with all three tabs, and the Mesh, Texture, and Blend sections open.  The search field in the header.
-	:Setup: Open a model, select a drawable, and open the Data tab.
-	:Crop: The Properties area, with its header.
-	:Save as: ``images/editors/properties.png``
-	:Caption: The Properties editor.
+	The Properties editor.
 
 Layout
 ======
@@ -88,14 +83,9 @@ Type in the search field of the header to find a setting by its name.  The match
 
 When nothing matches, the area says ``No matching properties.``  Clear the field to get your tabs and folds back.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/editors/properties_search.png
 
-	:Show: The Properties editor with ``color`` typed in the search field, on the Data tab of a drawable: the Blend section with only the Multiply Color and Screen Color rows, and the tab strip reduced to the tabs that match.
-	:Setup: Select a drawable on a puppet whose runtime target is No Target, open the Data tab, and type ``color``.
-	:Crop: The Properties area, with its header.
-	:Save as: ``images/editors/properties_search.png``
-	:Caption: Searching the properties.
+	Searching the properties.
 
 Keyable Fields
 ==============

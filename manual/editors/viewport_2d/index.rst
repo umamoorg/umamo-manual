@@ -65,7 +65,6 @@ The rightmost control at the end of the header is combination button and dropdow
 .. figure:: /images/editors/viewport_header.png
 
 	The header of the 2D Viewport in Edit Mode.
-.. admonition:: Screenshot needed
 
 Toolbar
 =======

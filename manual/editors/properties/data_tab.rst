@@ -4,14 +4,9 @@ Data Tab
 
 The Data tab is about what the item consists.  The tab, and its icon, change with each component: a drawable gets its mesh, its texture, and the way it is blended; a deformer gets its colors and its lattice or its angle; a part gets its grouping.  See :doc:`/editors/properties/index` for the item the tab shows and for the fields that can be keyed.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/editors/properties_data_drawable.png
 
-	:Show: The Data tab of a drawable with the Mesh, Texture, Blend, and Blend Shapes sections open.  In the Blend section, the Draw Order, Opacity, Blend, Alpha, Multiply Color, Screen Color, Cull Back Faces, Masked By, and Invert Mask rows, with at least one mask in the list and one field tinted green.
-	:Setup: Use a model with the runtime target No Target.  Select a drawable that has a mask and a keyed opacity, and set the parameters off a key.
-	:Crop: The Properties area, with its header.
-	:Save as: ``images/editors/properties_data_drawable.png``
-	:Caption: The Data tab of a drawable.
+	The Data tab of a drawable.
 
 Drawable
 ========
@@ -133,14 +128,9 @@ An isolated part has more rows, which are the settings of the layer: :guilabel:`
 
 The layer is only shown while the part is :guilabel:`Isolated`, and it is kept while you change the mode, so choosing :guilabel:`Grouped` and then :guilabel:`Isolated` again gives you the settings back.  Isolated parts need a runtime target of Cubism 5.3 or :guilabel:`No Target (All Features)`.  Under an older target the list does not offer :guilabel:`Isolated`, unless the part already is, and then the layer rows are left out and cannot be edited.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/editors/properties_data_part.png
 
-	:Show: The Data tab of an isolated part: Guide Image, Draw Order, and Group Mode set to Isolated, then the layer rows Opacity, Blend, Alpha, Multiply Color, Screen Color, Masked By with one drawable and one part in the list, and Invert Mask.
-	:Setup: Use a model with the runtime target No Target.  Select a part, and set its Group Mode to Isolated.
-	:Crop: The Properties area, with its header.
-	:Save as: ``images/editors/properties_data_part.png``
-	:Caption: The Data tab of an isolated part.
+	The Data tab of an isolated part.
 
 Blend Mode and Alpha Mode Lists
 ===============================

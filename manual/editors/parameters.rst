@@ -4,14 +4,9 @@ Parameters
 
 The Parameters editor has a control for every parameter of the rig.  Use it to pose the model with the sliders, to add and arrange the parameters, and to choose the parameter that the next key is made on.  A parameter that is linked with the one below it is shown as one 2D pad.  What a parameter is, and what it does to the rig, is in :doc:`/rigging/parameters`.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/editors/parameters.png
 
-	:Show: The Parameters editor with its header, and the list under it: a group that is open with two sliders and one 2D pad, a second group that is closed, and one slider outside any group.  One slider has key marks on its track, one has its range editor open, and one island has the accent outline.
-	:Setup: Open a model that has parameter groups and one linked pair of parameters.  Click the grip of one parameter, and click the name of another to open its range.
-	:Crop: The Parameters area, with its header.
-	:Save as: ``images/editors/parameters.png``
-	:Caption: The Parameters editor.
+	The Parameters editor.
 
 Row Types
 =========
@@ -75,14 +70,9 @@ Above the track are the parameter's name, the value field, and a link button if 
 
 To rename the parameter, double-click its name or use :guilabel:`Rename` in the context menu.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/editors/parameters_sliders.png
 
-	:Show: Three sliders one over another: one at its default, with round key marks on its track; one away from its default, with its reset button showing; and one with its range editor open, with the Min, Default, and Max fields.
-	:Setup: Open a model with keyed parameters.  Move one slider off its default, and click the name of another to open its range.
-	:Crop: The three islands.
-	:Save as: ``images/editors/parameters_sliders.png``
-	:Caption: Sliders.
+	Sliders.
 
 Range
 -----

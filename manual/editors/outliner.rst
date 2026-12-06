@@ -4,14 +4,9 @@ Outliner
 
 The Outliner lists everything in the rig as a tree: the deformers, and the parts with the drawables and the parts inside them.  Use it to find an object by name, select it, hide it or make it unselectable, rename it, delete it, or move it to another parent.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/editors/outliner.png
 
-	:Show: The Outliner with the Puppet root open: the Armature with a couple of deformers, and a few parts, one of them open to show drawables and a sub-part.  One drawable selected.  The pointer and the eye columns visible, and one drawable hidden so that its row is dimmed and its eye struck through.
-	:Setup: Open a model that has a warp deformer and a few parts, select a drawable, and hide another one.
-	:Crop: The Outliner area, with its header.
-	:Save as: ``images/editors/outliner.png``
-	:Caption: The Outliner.
+	The Outliner.
 
 The Tree
 ========
@@ -87,14 +82,9 @@ Row Menu
 
 Right-click a row to open its menu.  Right-clicking does not select the row.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/editors/outliner_row_menu.png
 
-	:Show: The row menu of a part: Select Hierarchy, Toggle Visibility, Toggle Selectability, Rename, Create Warp Deformer, Delete, and Delete Hierarchy.
-	:Setup: In Object Mode, right-click a part in the Outliner.
-	:Crop: The row and the menu.
-	:Save as: ``images/editors/outliner_row_menu.png``
-	:Caption: The row menu of a part.
+	The row menu of a part.
 
 Select Hierarchy
 ----------------
