@@ -55,7 +55,7 @@ Pin Art Placement
 	:class: refbox
 
 	:Mode: Object Mode
-	:Menu: Command palette
+	:Command palette: :guilabel:`Pin Art Placement`
 	:Shortcut: :kbd:`P`
 
 Pins the art of the selected drawables.
@@ -67,7 +67,7 @@ Unpin Art Placement
 	:class: refbox
 
 	:Mode: Object Mode
-	:Menu: Command palette
+	:Command palette: :guilabel:`Unpin Art Placement`
 	:Shortcut: :kbd:`Alt-P`
 
 Unpins the art of the selected drawables.

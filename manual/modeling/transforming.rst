@@ -46,7 +46,7 @@ Vertex Slide
 .. admonition:: Reference
 	:class: refbox
 
-	:Menu: Command palette
+	:Command palette: :guilabel:`Vertex Slide`
 	:Shortcut: :kbd:`Shift-V`
 
 Duplicate

@@ -21,7 +21,7 @@ Fit View
 .. admonition:: Reference
 	:class: refbox
 
-	:Menu: Command palette
+	:Command palette: :guilabel:`Fit View`
 	:Shortcut: :kbd:`Ctrl-0`
 
 Frames the whole model, centered.  In a UV Editor it frames the texture page or artwork, along with any mesh that extends past it.
@@ -32,7 +32,7 @@ Frame All
 .. admonition:: Reference
 	:class: refbox
 
-	:Menu: Command palette
+	:Command palette: :guilabel:`Frame All`
 	:Shortcut: :kbd:`Home`
 
 The same as :guilabel:`Fit View` in a viewport or UV Editor.  In the Keyform Sheet it frames all of the keys.  See :doc:`/editors/keyform_sheet`.
@@ -54,7 +54,7 @@ Actual Size (100%)
 .. admonition:: Reference
 	:class: refbox
 
-	:Menu: Command palette
+	:Command palette: :guilabel:`Actual Size (100%)`
 	:Shortcut: :kbd:`Ctrl-1`
 
 Centers the view and sets the zoom to 100%, where one canvas pixel is one screen pixel.
@@ -65,7 +65,7 @@ Zoom In
 .. admonition:: Reference
 	:class: refbox
 
-	:Menu: Command palette
+	:Command palette: :guilabel:`Zoom In`
 	:Shortcut: :kbd:`Ctrl-Equals`
 
 Zooms in one step around the center of the area.  :guilabel:`Zoom In (Large Step)` on :kbd:`Ctrl-Shift-Equals` uses the coarse step.
@@ -76,7 +76,7 @@ Zoom Out
 .. admonition:: Reference
 	:class: refbox
 
-	:Menu: Command palette
+	:Command palette: :guilabel:`Zoom Out`
 	:Shortcut: :kbd:`Ctrl-Minus`
 
 Zooms out one step around the center of the area.  :guilabel:`Zoom Out (Large Step)` on :kbd:`Ctrl-Shift-Minus` uses the coarse step.
@@ -87,7 +87,7 @@ Zoom Region
 .. admonition:: Reference
 	:class: refbox
 
-	:Menu: Command palette
+	:Command palette: :guilabel:`Zoom Region`
 	:Shortcut: :kbd:`Shift-B`
 
 Drag a box in the area to zoom the view so that the box fills it.  Press :kbd:`Escape` to cancel.

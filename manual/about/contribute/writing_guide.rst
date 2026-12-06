@@ -88,7 +88,10 @@ A section about one operator or tool starts with a Reference block that says whe
 	The editor mode the operator is available in.  Leave the line out when it works in any mode.
 
 ``Menu``
-	The menu path, written with ``menuselection``.  Use ``Context menu`` for the right-click menu, ``Toolbar`` for a Toolbar button, and ``Command palette`` for an operator that is only reachable there.
+	The menu path, written with ``menuselection``.  Use ``Context menu`` for the right-click menu and ``Toolbar`` for a Toolbar button.
+
+``Command palette``
+	The name to search for in the command palette, written with ``guilabel``.  Use it in place of ``Menu`` for an operator that is only reachable there.  Write the name as the palette lists it, which can differ from the heading or from the label of a button.
 
 ``Shortcut``
 	The shortcut of the Default keymap preset, written with ``kbd``.  Write ``Ctrl`` for the primary modifier, which is ``Cmd`` on macOS.  A shortcut that uses the Control key itself, such as Toggle Pose Mode, stays ``Ctrl`` on macOS, so say so on that page.  Spell out punctuation and numpad keys (``Minus``, ``Period``, ``NumpadPlus``) so that ``kbd`` does not mistake them for separators.

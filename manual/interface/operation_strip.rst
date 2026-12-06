@@ -41,7 +41,7 @@ Adjust Last Operation
 .. admonition:: Reference
 	:class: refbox
 
-	:Menu: Command palette
+	:Command palette: :guilabel:`Adjust Last Operation`
 	:Shortcut: :kbd:`F9`
 
 Opens or closes the strip.  It is not available when the last operation has no strip.
