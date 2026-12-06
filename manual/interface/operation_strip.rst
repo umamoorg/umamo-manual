@@ -54,7 +54,7 @@ These are the operations with a strip, and the rows of each.  The rows with a un
 Transform
 ---------
 
-The title is the name of the step: ``Move Vertices``, ``Rotate Lattice Points``, ``Scale Objects``, ``Move UVs``, and so on.  See :doc:`/modeling/transforming`.
+The title is the name of the step: ``Move Vertices``, ``Rotate Lattice Points``, ``Scale Objects``, ``Move UVs``, and so on.  See :doc:`/modelling/transforming`.
 
 .. list-table::
 	:header-rows: 1
@@ -84,7 +84,7 @@ The title is the name of the step: ``Move Vertices``, ``Rotate Lattice Points``,
 	  - Same
 	  - Limits the influence to vertices joined to the selection by edges.
 
-See :doc:`/modeling/proportional_editing`.
+See :doc:`/modelling/proportional_editing`.
 
 Slide Vertex
 ------------
@@ -94,7 +94,7 @@ One row, :guilabel:`Factor`.  It says where along its edge the vertex landed: 0 
 Merge
 -----
 
-One row, :guilabel:`Merge At`, with three choices: :guilabel:`Center` merges the vertices at the middle of them, and :guilabel:`First` and :guilabel:`Last` merge them onto the first or last vertex that you selected.  See :doc:`/modeling/meshes`.
+One row, :guilabel:`Merge At`, with three choices: :guilabel:`Center` merges the vertices at the middle of them, and :guilabel:`First` and :guilabel:`Last` merge them onto the first or last vertex that you selected.  See :doc:`/modelling/meshes`.
 
 Generate Mesh from Art
 ----------------------
@@ -133,7 +133,7 @@ The strip of :guilabel:`Generate Mesh from Art` has the parameters of the mesher
 	* - :guilabel:`Deformation Tolerance`
 	  - How far the new mesh may stray from the shapes the rig gives the old one.  Where it would stray further, the old vertices that hold those shapes are kept.
 
-:guilabel:`Generate Quad Mesh` has one row, :guilabel:`Margin`, which says how far the quad reaches past the art.  These are the same parameters as the ``mesh`` command of the command line tool.  See :doc:`/modeling/generate_mesh`.
+:guilabel:`Generate Quad Mesh` has one row, :guilabel:`Margin`, which says how far the quad reaches past the art.  These are the same parameters as the ``mesh`` command of the command line tool.  See :doc:`/modelling/generate_mesh`.
 
 Create Warp Deformer
 --------------------
@@ -224,8 +224,8 @@ The strip after you move, turn, or scale art on its atlas page in the UV Editor:
 
 .. seealso::
 
-	* :doc:`/modeling/transforming`
-	* :doc:`/modeling/generate_mesh`
+	* :doc:`/modelling/transforming`
+	* :doc:`/modelling/generate_mesh`
 	* :doc:`/rigging/deformers`
 	* :doc:`/artwork/importing`
 	* :doc:`/artwork/atlas_packing`

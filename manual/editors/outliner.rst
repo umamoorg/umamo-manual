@@ -70,7 +70,7 @@ Two columns of icons are at the right end of each row:
 
 Click an icon to toggle it.  :kbd:`Shift`-click to apply the change to the row and everything under it.
 
-Hiding a part hides everything inside it regardless of their own visibility.  See :doc:`/modeling/parts_and_drawables`.
+Hiding a part hides everything inside it regardless of their own visibility.  See :doc:`/modelling/parts_and_drawables`.
 
 Renaming
 ========
@@ -161,7 +161,7 @@ A row is dimmed when its object is hidden or when it is a part marked as a guide
 
 .. seealso::
 
-	* :doc:`/modeling/parts_and_drawables`
+	* :doc:`/modelling/parts_and_drawables`
 	* :doc:`/rigging/deformers`
 	* :doc:`/editors/properties/object_tab`
 	* :doc:`/editors/history`

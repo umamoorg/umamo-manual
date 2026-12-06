@@ -26,7 +26,7 @@ Art that is shared by several drawables moves with all of them.
 Moving, Rotating, and Scaling Art
 =================================
 
-Select the drawables whose art you want to place and with the pointer over the UV Editor press :kbd:`G` to move, :kbd:`R` to rotate, or :kbd:`S` to scale.  Click or press :kbd:`Enter` to confirm.  Press :kbd:`Escape` or right-click to cancel.  The axis locks work as they do for other transforms.  See :doc:`/modeling/transforming`.
+Select the drawables whose art you want to place and with the pointer over the UV Editor press :kbd:`G` to move, :kbd:`R` to rotate, or :kbd:`S` to scale.  Click or press :kbd:`Enter` to confirm.  Press :kbd:`Escape` or right-click to cancel.  The axis locks work as they do for other transforms.  See :doc:`/modelling/transforming`.
 
 * Art moves in whole pixels of the page.
 * Rotating and scaling use the pivot chosen with :guilabel:`Pivot Point` in the header.  See :doc:`/interface/pie_menus`.
@@ -99,4 +99,4 @@ Repacking moves all art that is not pinned, so pin the pieces that you have plac
 	* :doc:`/editors/uv_editor/index`
 	* :doc:`/artwork/atlas_packing`
 	* :doc:`/editors/viewport_2d/sidebar`
-	* :doc:`/modeling/transforming`
+	* :doc:`/modelling/transforming`

@@ -2,7 +2,7 @@
 Umamo Manual
 *****************
 
-Welcome to the manual for Umamo, an open-source, cross-platform modeling editor for 2D puppet animation.
+Welcome to the manual for Umamo, an open-source, cross-platform modelling editor for 2D puppet animation.
 
 .. note::
 
@@ -17,7 +17,7 @@ Welcome to the manual for Umamo, an open-source, cross-platform modeling editor 
 	interface/index
 	editors/index
 	artwork/index
-	modeling/index
+	modelling/index
 	rigging/index
 	files/index
 	command_line/index

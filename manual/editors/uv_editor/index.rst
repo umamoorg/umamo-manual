@@ -50,7 +50,7 @@ Select mode buttons
 	The UV snap menu, also available as the pie on :kbd:`Shift-S`.  See :doc:`/editors/uv_editor/editing`.
 
 Proportional editing
-	The toggle, the falloff, and the :guilabel:`Proportional Size` in texels.  Only shown in Edit Mode.  See :doc:`/modeling/proportional_editing`.
+	The toggle, the falloff, and the :guilabel:`Proportional Size` in texels.  Only shown in Edit Mode.  See :doc:`/modelling/proportional_editing`.
 
 :guilabel:`Show Overlays` and :guilabel:`Viewport Overlays`
 	The overlays of the area.  See :doc:`/editors/viewport_2d/overlays`.
@@ -76,7 +76,7 @@ Right-click on the picture to open the context menu:
 * :guilabel:`Mirror X` and :guilabel:`Mirror Y`, which are dimmed outside Edit Mode.
 * :guilabel:`Generate Mesh from Art` and :guilabel:`Generate Quad Mesh`, in either mode, each dimmed when its command is not available.  They show their shortcut when they have one.
 
-The right-click menu of the area itself, with the layout commands, is on the header.  See :doc:`/interface/window_system` and :doc:`/modeling/generate_mesh`.
+The right-click menu of the area itself, with the layout commands, is on the header.  See :doc:`/interface/window_system` and :doc:`/modelling/generate_mesh`.
 
 Sidebar
 =======

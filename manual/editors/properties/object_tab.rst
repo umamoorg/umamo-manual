@@ -60,7 +60,7 @@ Rotation Deformer
 Part
 ----
 
-The rows are the center and the size of everything the part holds.  They are read-only.  To move a part, move what is inside it.  See :doc:`/modeling/transforming`.
+The rows are the center and the size of everything the part holds.  They are read-only.  To move a part, move what is inside it.  See :doc:`/modelling/transforming`.
 
 Relations
 =========
@@ -116,5 +116,5 @@ The rows of :guilabel:`Transform` change things as whole objects, so they work i
 
 	* :doc:`/editors/viewport_2d/sidebar`
 	* :doc:`/editors/outliner`
-	* :doc:`/modeling/transforming`
+	* :doc:`/modelling/transforming`
 	* :doc:`/editors/properties/data_tab`

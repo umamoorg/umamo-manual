@@ -32,14 +32,14 @@ The controls below are listed from left to right.  If the header is too narrow, 
 Editor Mode
 -----------
 
-The first control from the left, after the area type selector, changes the mode of the editor.  Its list has :guilabel:`Object Mode`, :guilabel:`Edit Mode`, and :guilabel:`Pose Mode`.  The editor mode determines what kind of actions you can take and sets the editing flow.  :kbd:`Tab` toggles Edit Mode, and :kbd:`Ctrl-Tab` toggles Pose Mode.  See :doc:`/modeling/modes`.
+The first control from the left, after the area type selector, changes the mode of the editor.  Its list has :guilabel:`Object Mode`, :guilabel:`Edit Mode`, and :guilabel:`Pose Mode`.  The editor mode determines what kind of actions you can take and sets the editing flow.  :kbd:`Tab` toggles Edit Mode, and :kbd:`Ctrl-Tab` toggles Pose Mode.  See :doc:`/modelling/modes`.
 
 Changing the editor mode is global across the application and changes the editing mode of the 2D Viewport and UV Editor matching.
 
 Select Mode
 -----------
 
-When in Edit Mode there is a three member selection toggle on the left side of the header for Vertices, Edges, and Faces.  Press :kbd:`1`, :kbd:`2`, and :kbd:`3` respectively to toggle through the selection modes.  See :doc:`/modeling/selecting`.
+When in Edit Mode there is a three member selection toggle on the left side of the header for Vertices, Edges, and Faces.  Press :kbd:`1`, :kbd:`2`, and :kbd:`3` respectively to toggle through the selection modes.  See :doc:`/modelling/selecting`.
 
 Transform Pivot Point
 ---------------------
@@ -50,12 +50,12 @@ Snap
 ----
 
 The second control in the middle header button group opens the snap menu that will move the 2D cursor or the current selection to another location.
-A magnet button that opens the snap menu: four entries that move the 2D cursor, and, after a rule, four that move the selection.  These are the same choices that are accessible from :guilabel:`Snap` pie when pressing :kbd:`Shift-S`.  See :doc:`/modeling/snapping`.
+A magnet button that opens the snap menu: four entries that move the 2D cursor, and, after a rule, four that move the selection.  These are the same choices that are accessible from :guilabel:`Snap` pie when pressing :kbd:`Shift-S`.  See :doc:`/modelling/snapping`.
 
 Proportional Editing
 --------------------
 
-The rightmost control in the middle header button group controls proportional editing and is split into two parts.  The left button toggles proportional editing which can also be toggled by pressing :kbd:`O`.  The right dropdown button opens a menu to change the the proportional falloff mode, whether proportional affects connected vertices only(:guilabel:`Connected Only`), and the size of the brush(:guilabel:`Proportional Size`).  The dropdown button will show the glyph of the current proportional falloff mode.  See :doc:`/modeling/proportional_editing`.
+The rightmost control in the middle header button group controls proportional editing and is split into two parts.  The left button toggles proportional editing which can also be toggled by pressing :kbd:`O`.  The right dropdown button opens a menu to change the the proportional falloff mode, whether proportional affects connected vertices only(:guilabel:`Connected Only`), and the size of the brush(:guilabel:`Proportional Size`).  The dropdown button will show the glyph of the current proportional falloff mode.  See :doc:`/modelling/proportional_editing`.
 
 Viewport Overlays
 -----------------
@@ -93,7 +93,7 @@ The toolbar is the short collapsible column at the left edge.  Its five buttons 
 	  - :kbd:`S`
 	  - Scales the selection around the pivot point.
 
-Despite their names, the three transform buttons work on whole objects in Object Mode and on lattice points in Pose Mode.  See :doc:`/modeling/transforming`.
+Despite their names, the three transform buttons work on whole objects in Object Mode and on lattice points in Pose Mode.  See :doc:`/modelling/transforming`.
 
 :kbd:`T` toggles the toolbar for the area under the pointer.  :guilabel:`Show Toolbar by Default` in :doc:`/interface/settings` sets whether new areas show it.
 
@@ -109,7 +109,7 @@ In Object Mode whole objects are selected: drawables by their art and warp defor
 * **Drag** - Selects the objects inside the box.  :kbd:`Shift` adds to the selection.
 * :kbd:`Shift`-right-click - Places the 2D cursor.
 
-Objects that are hidden or not selectable are skipped.  :kbd:`A` selects all, :kbd:`Ctrl-I` inverts the selection, and :kbd:`Escape` clears it.  See :doc:`/modeling/selecting`.
+Objects that are hidden or not selectable are skipped.  :kbd:`A` selects all, :kbd:`Ctrl-I` inverts the selection, and :kbd:`Escape` clears it.  See :doc:`/modelling/selecting`.
 
 Context Menu
 ============
@@ -212,7 +212,7 @@ These are the shortcuts of the default keymap for the 2D Viewport.  The full lis
 
 	* :doc:`/editors/viewport_2d/navigation`
 	* :doc:`/editors/viewport_2d/overlays`
-	* :doc:`/modeling/modes`
-	* :doc:`/modeling/selecting`
+	* :doc:`/modelling/modes`
+	* :doc:`/modelling/selecting`
 	* :doc:`/interface/pie_menus`
 	* :doc:`/interface/operation_strip`

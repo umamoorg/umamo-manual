@@ -173,7 +173,7 @@ Glue owners and blend shape tracks have no context menu.
 Edit Mode Restriction
 =====================
 
-Keys cannot be changed in Edit Mode.  Marks can still be selected, but they cannot be moved, inserted, or deleted.  Switch to Object Mode or Pose Mode to edit keys.  See :doc:`/modeling/modes`.
+Keys cannot be changed in Edit Mode.  Marks can still be selected, but they cannot be moved, inserted, or deleted.  Switch to Object Mode or Pose Mode to edit keys.  See :doc:`/modelling/modes`.
 
 .. seealso::
 

@@ -70,4 +70,4 @@ Whether artwork can be added depends on where the puppet came from:
 
 	* :doc:`/editors/sources`
 	* :doc:`/editors/uv_editor/index`
-	* :doc:`/modeling/generate_mesh`
+	* :doc:`/modelling/generate_mesh`

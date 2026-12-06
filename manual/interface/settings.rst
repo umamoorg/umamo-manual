@@ -140,7 +140,7 @@ How artwork is brought into a puppet file.  See :doc:`/artwork/importing`.
 	  - The mesh that each new layer starts with: one :guilabel:`Generated from Art`, or a plain :guilabel:`Quad`.
 	* - :guilabel:`Mesh Generation Preset`
 	  - Standard
-	  - The preset for generated meshes: :guilabel:`Standard`, :guilabel:`Fine`, or :guilabel:`Coarse`.  See :doc:`/modeling/generate_mesh`.
+	  - The preset for generated meshes: :guilabel:`Standard`, :guilabel:`Fine`, or :guilabel:`Coarse`.  See :doc:`/modelling/generate_mesh`.
 	* - :guilabel:`Align Added Artwork`
 	  - Center
 	  - Where a file that is added later sits on the canvas, among the nine places from :guilabel:`Top Left` to :guilabel:`Bottom Right`.  It sets the :guilabel:`Align` row of the import's operation strip.

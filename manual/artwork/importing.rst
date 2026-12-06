@@ -40,7 +40,7 @@ What Import Creates
 * **Atlas tiles** - One for each layer, holding the pixels of the layer and bound to it so that the layer can be found again when reloading.  See `Packing on Import`_.
 * **Source** - A record of the file with its path and list of layers.  It is listed in the Sources editor and is used for reloading and relinking.
 
-A clipping layer becomes a drawable that is masked by the layer it clips to.  A clipping layer with nothing to clip to is imported unclipped.  See :doc:`/modeling/blending_and_masking`.
+A clipping layer becomes a drawable that is masked by the layer it clips to.  A clipping layer with nothing to clip to is imported unclipped.  See :doc:`/modelling/blending_and_masking`.
 
 A folder with a blend mode other than Normal or an opacity below 100% becomes a part that is composited as one layer with that blend mode and opacity.  See :doc:`/editors/properties/data_tab`.
 
@@ -92,7 +92,7 @@ Initial Mesh and Parameter Template
 These are in the :guilabel:`Import` category of :menuselection:`Edit --> Settings…`.  See :doc:`/interface/settings`.
 
 :guilabel:`Initial Mesh`
-	* :guilabel:`Generated from Art` - Each drawable gets a mesh that follows its art, using the :guilabel:`Mesh Generation Preset`.  This is the default.  A layer that cannot be meshed gets a quad instead.  See :doc:`/modeling/generate_mesh`.
+	* :guilabel:`Generated from Art` - Each drawable gets a mesh that follows its art, using the :guilabel:`Mesh Generation Preset`.  This is the default.  A layer that cannot be meshed gets a quad instead.  See :doc:`/modelling/generate_mesh`.
 	* :guilabel:`Quad` - Each drawable gets a single rectangle around its art.
 
 :guilabel:`Parameter Template`
@@ -128,6 +128,6 @@ If the file has no layers with pixels or is not a recognized format, nothing is 
 
 	* :doc:`/artwork/supported_formats`
 	* :doc:`/editors/sources`
-	* :doc:`/modeling/generate_mesh`
+	* :doc:`/modelling/generate_mesh`
 	* :doc:`/artwork/atlas_packing`
 	* :doc:`/interface/settings`

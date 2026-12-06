@@ -61,17 +61,15 @@ Example
 
 I've tested the following .PSD image, with multiple layers:
 
-.. image:: ./img/full-image.png
-   :width: 100%
-   :align: center
-   :alt: Original image with textures in different layers - for a L2D model.
+.. figure:: /images/command_line/full_image.png
 
-The packed texture atlas looks like :
+	Original image with textures in different layers - for a L2D model.
 
-.. image:: ./img/page_00.png
-   :width: 100%
-   :align: center
-   :alt: The packed texture atlas for the L2D model pictured above.
+The packed texture atlas looks like:
+
+.. figure:: /images/command_line/page_00.png
+
+	The packed texture atlas for the L2D model pictured above.
 
 
 Output Files
