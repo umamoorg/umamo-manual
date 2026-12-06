@@ -148,7 +148,7 @@ A layer that should not be in the rig, such as a sketch or a reference, can be *
 Missing Files
 =============
 
-The puppet file stores the path of each artwork file but not the file itself.  When a file can no longer be found:
+The puppet file stores the path of each artwork file, but not the file itself.  When a file can no longer be found:
 
 * The Sources editor marks it with a red broken file icon.
 * Reloading skips it.

@@ -140,7 +140,7 @@ Each setting on this page was introduced in a version of Cubism.  The runtime ta
 	  - The list only has :guilabel:`Normal` and the two legacy modes.  A MOC3 export changes a newer mode to the nearest older one: the Additive modes become :guilabel:`Additive (Legacy)`, :guilabel:`Multiply` becomes :guilabel:`Multiply (Legacy)`, and every other mode becomes :guilabel:`Normal`.  The alpha mode becomes :guilabel:`Over`.
 	* - :guilabel:`Isolated` parts
 	  - Cubism 5.3
-	  - The group mode is not offered.  A MOC3 export makes an isolated part :guilabel:`Grouped`, so its contents keep one place in the stack but are no longer drawn as one layer.
+	  - The group mode is not offered.  A MOC3 export makes an isolated part :guilabel:`Grouped`, so its contents keep one place in the stack, but are no longer drawn as one layer.
 
 The runtime target only limits what can be *authored*.  Nothing is removed from the puppet: a model that already uses one of these settings keeps it, Umamo still draws it, and its control stays visible so that it can be changed.  An UMA file and a CMO3 file store all of them.  Only a MOC3 export strips them, and it reports what it changed, so exporting again with a higher target brings the settings back.  A part used as a mask works on every target because it is written as drawables.  See :doc:`/files/export_notices`.
 

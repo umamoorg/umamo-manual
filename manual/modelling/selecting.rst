@@ -104,7 +104,7 @@ Clear Selection
 
 	:Command palette: :guilabel:`Clear Selection`
 
-Deselects everything.  It has no shortcut.  Clicking on empty canvas clears the selection in every mode, and :kbd:`Escape` clears it in Object Mode.
+Deselects everything.  It has no default shortcut.  Clicking on empty canvas clears the selection in every mode, and :kbd:`Escape` clears it in Object Mode.
 
 Mesh Select Modes
 =================

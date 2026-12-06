@@ -177,7 +177,7 @@ Generate Quad Mesh
 	:Mode: Object Mode, Edit Mode
 	:Menu: Context menu
 
-Replaces the mesh of each selected drawable with a single rectangle of two triangles around its art.  This is the mesh with the fewest vertices that still covers the drawable, for art that does not need to bend within itself.  Like Generate Mesh from Art, it also applies to the drawables that share art with the selection, is one undo step, and keeps the rig.  It is also available from the :guilabel:`Generate Quad Mesh` button in the Data tab and has no shortcut.
+Replaces the mesh of each selected drawable with a single rectangle of two triangles around its art.  This is the mesh with the fewest vertices that still covers the drawable, for art that does not need to bend within itself.  Like Generate Mesh from Art, it also applies to the drawables that share art with the selection, is one undo step, and keeps the rig.  It is also available from the :guilabel:`Generate Quad Mesh` button in the Data tab and has no default shortcut.
 
 It has two settings:
 

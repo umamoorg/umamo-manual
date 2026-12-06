@@ -7,7 +7,7 @@ The manual is built with `Sphinx <https://www.sphinx-doc.org/>`__ and the `Furo 
 Setting Up
 ==========
 
-You need Python 3.13 or newer and `Git <https://git-scm.com/>`__.  On Linux and macOS you also need ``make``.
+You need Python 3.13 or newer and `Git <https://git-scm.com/>`__.  On Linux and MacOS you also need ``make``.
 
 Get the source and let the Makefile create a virtual environment with everything the build needs:
 

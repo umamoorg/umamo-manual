@@ -138,7 +138,7 @@ Most of these appear by the pointer, because they explain why a gesture did noth
 	  - The new lattice crosses itself over art that sits in it.  Check the art.
 	* - The lattice was rebuilt as a close approximation, so its motion may differ slightly.  Check it and adjust if needed.  The lattice was rebuilt as a close approximation, so its motion may differ slightly.  *N* object(s) under it could not keep their place, so their art has moved.
 	  - Changing the resolution of a lattice that is keyed has to resample its keyforms.  Look at the motion afterwards.
-	* - *name* was moved to its new parent but could not keep its place: The new deformers could not map its position.  *N* object(s) were moved to their new parent but could not keep their place: The new deformers could not map their positions.
+	* - *name* was moved to its new parent, but could not keep its place: The new deformers could not map its position.  *N* object(s) were moved to their new parent, but could not keep their place: The new deformers could not map their positions.
 	  - Keep in Place could not hold the object where it was under its new parent.  Move it by hand.
 	* - Proportional editing on.  Proportional editing off.  Proportional editing: Connected only.  Proportional editing: All within radius.
 	  - Confirmations of a toggle.  See :doc:`/modelling/proportional_editing`.

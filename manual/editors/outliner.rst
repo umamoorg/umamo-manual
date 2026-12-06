@@ -53,7 +53,7 @@ Selecting Rows
 The selection is shared with the other editors.  An object that is not selectable in the viewport can still be selected here.
 
 * **Click** - Selects the row and clears the rest.
-* :kbd:`Ctrl`-click (:kbd:`Cmd` on macOS) - Adds the row to the selection or removes it.
+* :kbd:`Ctrl`-click (:kbd:`Cmd` on MacOS) - Adds the row to the selection or removes it.
 * :kbd:`Shift`-click - Adds every visible row from the active row to the clicked row.
 
 The last clicked row is the active one and its name is shown on the status bar.  The root and the Armature cannot be selected.

@@ -123,7 +123,7 @@ Lattices Are Meshes Too
 
 The lattice of a warp deformer is edited in Edit Mode with the same tools as a mesh: The select modes, box and circle select, Grab, Rotate, and Scale, proportional editing, and snapping.  Its points are its vertices and its cells form a grid.  See :doc:`/rigging/deformers`.
 
-The difference is that the topology of a lattice is fixed.  Its points can be moved but not added, merged, or connected, so Merge, Connect, Rip, and Duplicate show a notice on a lattice and change nothing.  To change the number of rows and columns, use the :guilabel:`Rows` and :guilabel:`Columns` fields of the Data tab or :guilabel:`Subdivide Lattice`.
+The difference is that the topology of a lattice is fixed.  Its points can be moved, but not added, merged, or connected, so Merge, Connect, Rip, and Duplicate show a notice on a lattice and change nothing.  To change the number of rows and columns, use the :guilabel:`Rows` and :guilabel:`Columns` fields of the Data tab or :guilabel:`Subdivide Lattice`.
 
 Current Limitations
 ===================
@@ -131,7 +131,7 @@ Current Limitations
 * Meshes only have triangles.  No operation makes a quad, and a selected face is always a triangle.
 * There are no commands to delete selected vertices or faces.  To remove part of a mesh, generate the mesh again with different settings.
 * Vertex Slide, Rip, and the Grab that follows a Duplicate need the pointer over the viewport.
-* Meshes are edited at rest.  Pose Mode shapes the lattices of warp deformers but not the vertices of a mesh.
+* Meshes are edited at rest.  Pose Mode shapes the lattices of warp deformers, but not the vertices of a mesh.
 
 .. seealso::
 
