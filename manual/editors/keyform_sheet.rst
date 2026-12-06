@@ -2,7 +2,7 @@
 Keyform Sheet
 *************
 
-The Keyform Sheet shows where things are keyed on a parameter.  For each parameter that you target in the Parameters editor, it draws the range of the parameter from left to right, and a track for every property of every object that has keys on it.  Use it to see the keys of a rig, to select them, to move them, and to add and remove them.  What a key is, and what the keys of a rig do, is in :doc:`/rigging/keyforms`.
+The Keyform Sheet shows where things are keyed on a parameter.  For each parameter that you target in the Parameters editor, it draws the range of the parameter from left to right, and a track for every property of every object that has keys on it.  Use it to see the keys of a rig, and to select, move, add, and remove them.  What a key is, and what the keys of a rig do, is in :doc:`/rigging/keyforms`.
 
 .. admonition:: Screenshot needed
 	:class: screenshot-needed
@@ -16,7 +16,7 @@ The Keyform Sheet shows where things are keyed on a parameter.  For each paramet
 Concept
 =======
 
-A timeline has time across the top.  The sheet has the **value of one parameter**.  The ruler runs from the minimum to the maximum of the parameter, and a key stands at the value that it was made at.  The line on the ruler is the **playhead**, which is the value that the parameter has now.  When you move the slider in the Parameters editor, the playhead follows.
+In comparison to a timeline has where it has a time interval across the top, the sheet has the value of one parameter.  The ruler runs from the minimum to the maximum of the parameter, and a key stands at the value that it was made at.  The line on the ruler is the **playhead**, which is the value that the parameter has now.  When you move the slider in the Parameters editor, the playhead follows.
 
 The sheet has no controls for the parameters.  It shows the ones that are **targeted**, which you choose by clicking a parameter in the Parameters editor.  With none targeted the sheet is empty.  With a linked pair targeted, such as the two axes of a 2D pad, it has a section for each axis, in the order of the Parameters editor, one under the other.  Click the heading of a section to fold it away.  See :doc:`/editors/parameters`.
 
@@ -105,9 +105,9 @@ Insert Keyframe
 	:Menu: Context menu
 	:Shortcut: :kbd:`I`
 
-Over a track of the sheet, makes a key **at the spot you point at**.  The new key keeps the shape of the track as it was, so inserting does not change anything on its own.  Then you move the parameter to the new key and edit.
+Over a track of the sheet, makes a key at the spot you point at.  The new key keeps the shape of the track as it was, so inserting does not change anything on its own.  Then you move the parameter to the new key and edit.
 
-Over a property in the Properties editor, or when the pointer is over nothing in particular, makes a key **at the pose**.  If you edited the property and have not keyed it, the edit is what the key stores.  If you have not edited it, the key stores what the property is now, which pins what is on the screen before you go on to edit.  In Pose Mode, over a 2D Viewport, it keys the lattices of the posed warps.  See :doc:`/rigging/posing_warps`.
+Over a property in the Properties editor, or when the pointer is over nothing in particular, makes a key at the pose.  If you edited the property and have not keyed it, the edit is what the key stores.  If you have not edited it, the key stores what the property is now, which pins what is on the screen before you go on to edit.  In Pose Mode, over a 2D Viewport, it keys the lattices of the posed warps.  See :doc:`/rigging/posing_warps`.
 
 If the pointer is over nothing that can be keyed, a notice says ``Point at a keyable property to insert a keyframe.``  Insert is one undo step.
 
@@ -121,7 +121,7 @@ Delete Keyframe
 	:Menu: Context menu
 	:Shortcut: :kbd:`Alt-I`
 
-Removes the key under the pointer.  Pointing at a track but not at a key removes nothing, so it can never take a key that you were not pointing at.  Over a Properties field it removes the key at the pose.
+Removes the key under the pointer.  Pointing at a track but not at a key removes nothing.  Over a Properties field it removes the key at the pose.
 
 :guilabel:`Delete Selected Keys` removes every selected key in one step.  It is :kbd:`Delete` in the Default keymap, and it is in the command palette.
 

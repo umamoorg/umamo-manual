@@ -49,7 +49,7 @@ The dropdown at the left end of the header of an area switches it to another edi
 	* - Set the options of the tool in use
 	  - :doc:`/editors/tool_settings`, which is not built yet.  The settings of an operation are in the operation strip today.
 
-The 2D Viewport and the UV Editor are the **work surfaces**: they draw the model, take the pointer for selecting and transforming, and show the operation strip.  The others are panels that read from the model and write to it through their fields and lists, and all of them show the same model and the same selection.  Select something in one, and it is selected in the others.
+The 2D Viewport and the UV Editor are the **work surfaces**: they draw the model, take the pointer for selecting and transforming, and show the operation strip.  The others are panels that read from the model and write to it through their fields and lists, and all of them show the same model and the same selection.
 
 The Area Header
 ===============

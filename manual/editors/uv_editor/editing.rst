@@ -8,7 +8,7 @@ Edit Mode is shared by all the editors.  Enter it on a drawable that has a mesh 
 
 .. figure:: /images/editors/uv_editing.png
 
-	Editing an UV mesh, rotating with proportional editing turned on.
+	Editing a UV mesh, rotating with proportional editing turned on.
 
 Selecting and Editing Elements
 ==============================
@@ -74,12 +74,12 @@ Proportional Editing
 
 Proportional editing moves the texture coordinates near the selection a little, by distance.  It works in Edit Mode, in the UV Editor as it does in the 2D Viewport: :kbd:`O` turns it on and off, and :kbd:`Alt-O` switches :guilabel:`Connected Only`.  The falloff curve and :guilabel:`Connected Only` are shared with the viewport.  See :doc:`/modeling/proportional_editing`.
 
-The **size** of the influence is the one thing the UV Editor keeps for itself, because the viewport measures it in world units and a texture in texels.  It is in texels, in the :guilabel:`Proportional Size` row of the header, and the wheel changes it during a gesture.  Each picture keeps its own size: going to another page, or to a source layer, brings back the size that you left there.  The size is not saved with the puppet file.
+The size of the influence is the one thing the UV Editor keeps for itself, because the viewport measures it in world units and a texture in texels.  It is in texels, in the :guilabel:`Proportional Size` row of the header, and the wheel changes it during a gesture.  Each picture keeps its own size: going to another page, or to a source layer, brings back the size that you left there.  The size is not saved with the puppet file.
 
 View-Only in Pose Mode
 ======================
 
-In Pose Mode the UV Editor only shows.  Posing has nothing to do with texture, so nothing here can be selected or moved, the element controls leave the header, and no gesture, snap, or pie opens.  You can still change the picture and navigate.  See :doc:`/modeling/modes`.
+In Pose Mode the UV Editor is view-only.  Posing has nothing to do with texture, so nothing here can be selected or moved, the element controls leave the header, and no gesture, snap, or pie opens.  You can still change the picture and navigate.  See :doc:`/modeling/modes`.
 
 .. seealso::
 

@@ -16,7 +16,7 @@ Hold the pointer over a section, a row, or a field of the list for a description
 
 .. figure:: /images/editors/viewport_overlays.png
 
-	The context menu in Edit Mode.
+	The Viewport Overlays list.
 
 Guides
 ======
@@ -117,7 +117,7 @@ Application Defaults and Colors
 
 An area starts with every overlay on except the wireframe and the deformers, with the application's grid, and with both opacities at 100 percent.  The application's grid, 100 world units with 10 subdivisions in the 2D Viewport and 256 texels with 8 in the UV Editor, is set under :guilabel:`Viewport` in :menuselection:`Edit --> Settings…`.
 
-The colors of the overlays are your colors, and are set under :guilabel:`Colors`: the tint of the selection, the colors of the elements of a mesh in Edit Mode, and the colors of the lattices.  See :doc:`/interface/settings`.
+The colors of the overlays are set under :guilabel:`Colors`: the tint of the selection, the colors of the elements of a mesh in Edit Mode, and the colors of the lattices.  See :doc:`/interface/settings`.
 
 UV Editor Differences
 =====================

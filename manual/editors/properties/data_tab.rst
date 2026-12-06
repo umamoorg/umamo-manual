@@ -129,7 +129,7 @@ The :guilabel:`Part` section.
 	* :guilabel:`Grouped`: the whole part stacks at the draw order of the part.
 	* :guilabel:`Isolated`: like :guilabel:`Grouped`, and the part is also drawn as one layer with its own opacity, blend, colors, and masks.
 
-An **isolated** part has more rows, which are the settings of the layer: :guilabel:`Opacity`, :guilabel:`Blend`, :guilabel:`Alpha`, :guilabel:`Multiply Color`, :guilabel:`Screen Color`, :guilabel:`Masked By`, and :guilabel:`Invert Mask`.  They work as the same rows of a drawable do, with two differences.  The opacity applies once to the whole layer, so drawables that overlap inside the part do not show through each other.  And :guilabel:`Masked By` can hold parts as well as drawables: a part stands for every drawable inside it, and keeps standing for them as they change.  A part cannot mask itself.
+An isolated part has more rows, which are the settings of the layer: :guilabel:`Opacity`, :guilabel:`Blend`, :guilabel:`Alpha`, :guilabel:`Multiply Color`, :guilabel:`Screen Color`, :guilabel:`Masked By`, and :guilabel:`Invert Mask`.  They work as the same rows of a drawable do, with two differences.  The opacity applies once to the whole layer, so drawables that overlap inside the part do not show through each other.  And :guilabel:`Masked By` can hold parts as well as drawables: a part stands for every drawable inside it, and keeps standing for them as they change.  A part cannot mask itself.
 
 The layer is only shown while the part is :guilabel:`Isolated`, and it is kept while you change the mode, so choosing :guilabel:`Grouped` and then :guilabel:`Isolated` again gives you the settings back.  Isolated parts need a runtime target of Cubism 5.3 or :guilabel:`No Target (All Features)`.  Under an older target the list does not offer :guilabel:`Isolated`, unless the part already is, and then the layer rows are left out and cannot be edited.
 
@@ -173,7 +173,7 @@ The :guilabel:`Alpha` list has five modes.
 :guilabel:`Conjoint` and :guilabel:`Disjoint`
 	Change how soft edges overlap.
 
-A runtime target before Cubism 5.3 offers only :guilabel:`Over`, plus the mode the item already has, so that the only way forward from a mode the target cannot play is back to :guilabel:`Over`.  See :doc:`/files/runtime_targets`.
+A runtime target before Cubism 5.3 offers only :guilabel:`Over`, plus the mode the item already has.  An item on a mode the target cannot play can only be changed back to :guilabel:`Over`.  See :doc:`/files/runtime_targets`.
 
 .. seealso::
 

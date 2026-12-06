@@ -74,7 +74,7 @@ Which sections each kind of item has:
 	  - :guilabel:`Transform`, :guilabel:`Relations`
 	  - :guilabel:`Part`
 
-A section that has nothing to show for an item is left out, and not shown empty.  :guilabel:`Blend Shapes` is only there when the item has a blend shape.  A drawable without a mesh has no place, and so has no :guilabel:`Transform`.
+A section that has nothing to show for an item is left out.  :guilabel:`Blend Shapes` is only there when the item has a blend shape.  A drawable without a mesh has no place, and so has no :guilabel:`Transform`.
 
 Searching Properties
 ====================
@@ -176,7 +176,7 @@ Runtime Target Gating
 The :guilabel:`Runtime` setting of the puppet says which Cubism runtime the model is for.  The Properties editor does not offer what that runtime cannot play.
 
 * A **row** for a feature that the target lacks is left out.  This covers :guilabel:`Multiply Color`, :guilabel:`Screen Color`, :guilabel:`Invert Mask`, :guilabel:`Bilinear (Quad)`, and the isolated-part controls.
-* A **list** offers the values that the target supports, and the value the item has now, so that a value you already use is never missing from its own list.  This covers :guilabel:`Blend`, :guilabel:`Alpha`, and :guilabel:`Group Mode`.
+* A **list** offers the values that the target supports, and the value the item has now, even when the target does not support it.  This covers :guilabel:`Blend`, :guilabel:`Alpha`, and :guilabel:`Group Mode`.
 
 The setting hides controls and takes nothing from the puppet.  An item that uses a feature the target lacks keeps it, and keeps rendering with it.  Only a MOC3 export leaves it out.  See :doc:`/files/runtime_targets` for the targets and the features, and :doc:`/files/exporting` for the export.
 

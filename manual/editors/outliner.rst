@@ -2,7 +2,7 @@
 Outliner
 ********
 
-The Outliner lists everything in the rig as a tree: the deformers, and the parts with the drawables and the parts inside them.  It is the place to find an object by name, to select it, to hide it or make it unselectable, to rename it, to delete it, and to move it to another parent.
+The Outliner lists everything in the rig as a tree: the deformers, and the parts with the drawables and the parts inside them.  Use it to find an object by name, select it, hide it or make it unselectable, rename it, delete it, or move it to another parent.
 
 .. admonition:: Screenshot needed
 	:class: screenshot-needed
@@ -21,7 +21,7 @@ There is one root, :guilabel:`Puppet`, and everything is under it.
 * The :guilabel:`Armature` comes first.  It holds the deformers, nested the way the rig nests them: a deformer is inside the deformer that is its parent.  The Armature is there even when the rig has no deformers.
 * The **parts** follow, with any drawables that sit at the top level, in the order of the rig.  Each part lists its drawables and the parts inside it, in their order.
 
-Each row has an arrow to open or close it, a small icon for what it is, and its name.  Only the root is open at first.  A closed part that has a selected object somewhere inside it is marked, so that you can tell where the selection is.
+Each row has an arrow to open or close it, a small icon for what it is, and its name.  Only the root is open at first.  A closed part that has a selected object somewhere inside it is marked.
 
 When you select an object somewhere else, such as by clicking it in the 2D Viewport, the Outliner opens the branches above its row and scrolls to it.  A click in the Outliner itself never scrolls the list.
 
@@ -37,7 +37,7 @@ Search
 
 Type part of a name to see only the rows that match, with the branches above them.  The match ignores upper and lower case.  Every branch opens while a search is on, so a match is never hidden in a closed branch, and the arrows do nothing until the search is cleared.
 
-If you clicked a row among the results, clearing the search brings the tree back with that row in view.  The search text is not saved with the puppet file, so the file always reopens to the whole tree.
+If you clicked a row among the results, clearing the search brings the tree back with that row in view.  The search text is not saved with the puppet file.
 
 Filters
 -------

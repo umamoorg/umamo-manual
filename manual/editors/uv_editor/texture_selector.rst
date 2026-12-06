@@ -42,7 +42,7 @@ What is drawn over the picture depends on the mode.  In Object Mode, it is the i
 Find by Artwork
 ===============
 
-The button with the magnifier opens a list of the layers of the source artwork, and selects the drawable that uses the one you choose.  It is there only when the puppet keeps source artwork.  It is a way to find a drawable by its picture, when you know the layer and not the name of the drawable.
+The button with the magnifier opens a list of the layers of the source artwork, and selects the drawable that uses the one you choose.  It is there only when the puppet keeps source artwork.  Use it when you know the layer and not the name of the drawable.
 
 * Type in the search box to narrow the list.  The search ranks the layers with the same rules as the command palette, so ``eye`` finds the eye layers as it finds the eye commands.  See :doc:`/interface/command_palette`.
 * A row names the layer, its size in pixels, and how many meshes use it, such as ``Eye L · 256 × 256 · 2 meshes``.  Duplicated art is common, and the count shows that a row selects one of several.
@@ -71,9 +71,9 @@ The two pictures hold the same art, in different places.
 * The **page** is the atlas, the sheet that the renderer reads.  The meshes address it, and what you move here is what the model samples.  Art is packed on a page, and can be moved, turned, scaled, and pinned on it.  See :doc:`/editors/uv_editor/placement`.
 * The **source layer** is the artwork as it came from the file, before it was packed.  Umamo works out where the mesh lies on it from the place of the art on its page, so the picture is the whole layer, at its size.
 
-You can edit the texture coordinates over either.  An edit on the source layer is converted back through the place of the art on its page.  You cannot move the art over a source layer, because the layer is not a page: the editor says ``Show an atlas page in the UV editor to move placements.``  Show a page to move art.
+You can edit the texture coordinates over either.  An edit on the source layer is converted back through the place of the art on its page.  You cannot move the art over a source layer, and the editor says ``Show an atlas page in the UV editor to move placements.``  Show a page to move art.
 
-The :guilabel:`Show source artwork` setting of the puppet is a different thing.  It decides what the viewports draw the model from, and has no effect on the UV Editor.  See :doc:`/editors/properties/document_tab`.
+The :guilabel:`Show source artwork` setting of the puppet is separate.  It decides what the viewports draw the model from, and has no effect on the UV Editor.  See :doc:`/editors/properties/document_tab`.
 
 Pinned Selections That No Longer Exist
 ======================================

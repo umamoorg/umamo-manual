@@ -64,7 +64,7 @@ In **Object Mode** the islands of every visible mesh on the picture are drawn, a
 
 In **Edit Mode** only the meshes that you are editing are drawn, with their vertices, edges, and faces, because those are the ones whose coordinates can move.  You select elements and transform them.  See :doc:`/editors/uv_editor/editing`.
 
-In **Pose Mode** the editor only shows.  Posing has nothing to do with the texture.  You can change the picture and navigate, and nothing else.
+In **Pose Mode** the editor is view-only, because posing has nothing to do with the texture.  You can change the picture and navigate, and nothing else.
 
 A mesh that is hidden is neither drawn nor picked in Object Mode.  A mesh without texture coordinates is never shown.
 
@@ -76,7 +76,7 @@ A right-click on the picture, when no gesture is in progress, opens a menu of th
 * :guilabel:`Mirror X` and :guilabel:`Mirror Y`, which are dimmed outside Edit Mode.
 * :guilabel:`Generate Mesh from Art` and :guilabel:`Generate Quad Mesh`, in either mode, each dimmed when its command is not available.  They show their shortcut when they have one.
 
-The menu has only the operations of the editor.  The right-click menu of the area itself, with the layout commands, is on the header.  See :doc:`/interface/window_system` and :doc:`/modeling/generate_mesh`.
+The right-click menu of the area itself, with the layout commands, is on the header.  See :doc:`/interface/window_system` and :doc:`/modeling/generate_mesh`.
 
 Sidebar
 =======

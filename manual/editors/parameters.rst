@@ -2,7 +2,7 @@
 Parameters
 **********
 
-The Parameters editor has a control for every parameter of the rig.  You move the sliders to pose the model, you add and arrange the parameters, and you choose the parameter that the next key is made on.  A parameter that is linked with the one below it is shown as one 2D pad.  What a parameter is, and what it does to the rig, is in :doc:`/rigging/parameters`.
+The Parameters editor has a control for every parameter of the rig.  Use it to pose the model with the sliders, to add and arrange the parameters, and to choose the parameter that the next key is made on.  A parameter that is linked with the one below it is shown as one 2D pad.  What a parameter is, and what it does to the rig, is in :doc:`/rigging/parameters`.
 
 .. admonition:: Screenshot needed
 	:class: screenshot-needed
@@ -47,14 +47,14 @@ The :guilabel:`New Group` button makes an empty group called ``New Group`` at th
 Search
 ------
 
-Type part of a name to list only the parameters that match.  The text is also matched against the **ID** of the parameter, so ``ParamAngleX`` finds the axis however it was renamed.  The match ignores upper and lower case.
+Type part of a name to list only the parameters that match.  The text is also matched against the ID of the parameter, so ``ParamAngleX`` finds the axis however it was renamed.  The match ignores upper and lower case.
 
 Every group opens while you search, so a match is never hidden in a closed group, and a group with no match is left out.  The text is not saved with the puppet file.
 
 Reset All
 ---------
 
-The :guilabel:`Reset All` button puts every parameter back to its default, as one undo step.  It is the quick way back to the rest pose.  It does nothing in Edit Mode.  See `Edit Mode Lock`_.
+The :guilabel:`Reset All` button puts every parameter back to its default, as one undo step.  It does nothing in Edit Mode.  See `Edit Mode Lock`_.
 
 Filters
 -------
@@ -62,14 +62,14 @@ Filters
 The :guilabel:`Filters` button opens a list with one checkbox:
 
 :guilabel:`Only parameters the selection uses`
-	Lists only the parameters that move the selected objects.  For a drawable, these are the parameters of its own keyforms and of every deformer above it.  For a deformer, they are its own and those of its parents.  For a part, they are its draw order and those of the drawables inside it.  With nothing selected the filter lists everything, so the editor is never empty by surprise.  It is off at first, and it is saved with the puppet file.
+	Lists only the parameters that move the selected objects.  For a drawable, these are the parameters of its own keyforms and of every deformer above it.  For a deformer, they are its own and those of its parents.  For a part, they are its draw order and those of the drawables inside it.  With nothing selected the filter lists everything.  It is off at first, and it is saved with the puppet file.
 
 The button has a different glyph while the filter is on.
 
 Sliders
 =======
 
-A slider is for one parameter.  Click or drag anywhere on the track to set the value.  While you drag, the model follows in every viewport, and the release is one undo step, ``Adjust Parameter``.  The thumb is round for a keyform parameter and square for a blend-shape parameter.
+Click or drag anywhere on the track of a slider to set the value.  While you drag, the model follows in every viewport, and the release is one undo step, ``Adjust Parameter``.  The thumb is round for a keyform parameter and square for a blend-shape parameter.
 
 Above the track is a line with the name of the parameter, a small reset button when the value is not the default, a field with the value, and, if the parameter can be linked, a link button at the end.  Double-click the name to rename the parameter, :kbd:`Enter` to keep the new name and :kbd:`Escape` to go back.  The context menu has :guilabel:`Rename` too.
 
@@ -103,12 +103,12 @@ When the value is not the default, a small button with a reset arrow shows befor
 Key Marks
 ---------
 
-The track shows a mark for every value that an object has a key at, so that you can see where the keys are and move onto one.
+The track shows a mark for every value that an object has a key at.
 
 * A **circle** is a key of a keyform grid.
 * A **square** is a key of a blend shape.
 
-The marks are the keys of the whole model, from every object, and not only of what is selected.  A parameter that nothing is keyed on has none.  A mark is only a guide: the thumb does not snap to it.  See :doc:`/editors/keyform_sheet` for the keys of a single object.
+The marks are the keys of the whole model, from every object, and not only of what is selected.  A parameter that nothing is keyed on has none.  The thumb does not snap to a mark.  See :doc:`/editors/keyform_sheet` for the keys of a single object.
 
 The 2D Pad and Linking
 ======================
@@ -132,7 +132,7 @@ Choosing the Parameter to Key
 The editor also chooses the parameter that keys are made on.  This is the **targeted** parameter, and it is shared with the other areas, so a Keyform Sheet follows what you choose here.  The targeted parameter has a thick outline in the accent color.
 
 * Click the **empty part of an island**, or click its **grip**, to target its parameter.  Click the grip of a pad and both of its axes are targeted, with the horizontal one as the main axis.
-* Dragging a slider does not change the target, because moving a slider is a pose and not a choice.  The name and the value field do not either.
+* Dragging a slider does not change the target, and neither do the name and the value field.
 * Choosing is one undo step, ``Select Parameter``.
 * A group header owns no parameter, and the grip of a group targets nothing.
 
@@ -141,7 +141,7 @@ The key that :kbd:`I` makes, in the Properties editor, the Keyform Sheet, or the
 Groups
 ======
 
-A group collects parameters under a name.  Its header is a bar with an arrow.
+A group collects parameters under a name.
 
 * **Click** the header to open or close the group.
 * **Double-click** the name to rename it.  :kbd:`Enter` keeps the new name and :kbd:`Escape` goes back to the old one.
@@ -194,7 +194,7 @@ Edit Mode works on the mesh at rest, and it holds the pose still.  While you are
 * They cannot be moved, and :guilabel:`Reset All` does nothing.
 * The pose that you had in Object Mode is kept, and it comes back when you leave Edit Mode.
 
-Everything that changes the puppet and not the pose still works: ranges, links, names, new parameters and groups, deleting, and reordering.  Pose Mode does not lock the sliders, because the pose is what Pose Mode works with.  See :doc:`/modeling/modes`.
+Everything that changes the puppet and not the pose still works: ranges, links, names, new parameters and groups, deleting, and reordering.  Pose Mode does not lock the sliders.  See :doc:`/modeling/modes`.
 
 Deleting a Parameter
 ====================
