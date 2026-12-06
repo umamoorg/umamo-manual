@@ -91,7 +91,7 @@ Toggle Edit Mode
 .. admonition:: Reference
 	:class: refbox
 
-	:Menu: Command palette
+	:Command palette: :guilabel:`Toggle Edit Mode`
 	:Shortcut: :kbd:`Tab`
 
 Enters Edit Mode from Object Mode or Pose Mode.  In Edit Mode it goes back to the mode that Edit Mode was entered from.  If that was Pose Mode and the model can no longer be posed, because its deformers are gone, it goes to Object Mode.
@@ -104,7 +104,7 @@ Toggle Pose Mode
 .. admonition:: Reference
 	:class: refbox
 
-	:Menu: Command palette
+	:Command palette: :guilabel:`Toggle Pose Mode`
 	:Shortcut: :kbd:`Ctrl-Tab`
 
 Enters Pose Mode, and in Pose Mode goes back to the mode it was entered from.  :kbd:`Ctrl-Tab` is the same in all three presets.

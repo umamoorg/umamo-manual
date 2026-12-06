@@ -95,7 +95,7 @@ Clear Selection
 .. admonition:: Reference
 	:class: refbox
 
-	:Menu: Command palette
+	:Command palette: :guilabel:`Clear Selection`
 
 Deselects everything.  There is no shortcut for it: in Object Mode :kbd:`Escape` clears the selection, and a click on empty canvas does it in every mode.
 
@@ -140,7 +140,7 @@ Select Linked under Cursor
 	:class: refbox
 
 	:Mode: Edit Mode, Pose Mode
-	:Menu: Command palette
+	:Command palette: :guilabel:`Select Linked under Cursor`
 	:Shortcut: :kbd:`L`
 
 Selects the whole piece of mesh that is under the pointer.  Point at an element, and press :kbd:`L`.  The pointer has to be over the viewport, or the UV Editor, and over an element of the mesh.
@@ -173,7 +173,7 @@ Switch Editing Object
 	:class: refbox
 
 	:Mode: Edit Mode, Pose Mode
-	:Menu: Command palette
+	:Command palette: :guilabel:`Switch Editing Object`
 	:Shortcut: :kbd:`Alt-Q`
 
 Makes the object under the pointer the one that is edited.  In Edit Mode it is a drawable, and in Pose Mode a warp deformer.  When several drawables are stacked at that spot, a list opens to pick from.

@@ -112,7 +112,7 @@ Vertex Slide
 	:class: refbox
 
 	:Mode: Edit Mode, Pose Mode
-	:Menu: Command palette
+	:Command palette: :guilabel:`Vertex Slide`
 	:Shortcut: :kbd:`Shift-V`
 
 Slides the **active** vertex along one of the edges that meet at it, without leaving the edge.  Click a vertex so that it is the active one, point at the viewport, and press :kbd:`Shift-V`.  As you move the pointer, the vertex follows the edge that suits the pointer best, and it hops from one edge to another when the pointer does.  Confirm and cancel work as for the other transforms.

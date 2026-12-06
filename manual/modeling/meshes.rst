@@ -109,7 +109,7 @@ Rip
 	:class: refbox
 
 	:Mode: Edit Mode
-	:Menu: Command palette
+	:Command palette: :guilabel:`Rip`
 	:Shortcut: :kbd:`V`
 
 Tears the mesh open at the selected vertices.  A vertex where several triangles meet is split in two, and the triangles on the side of the pointer are moved to the copy.  A Grab starts at once, without proportional editing, and when you pull the copy away a seam opens.
