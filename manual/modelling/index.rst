@@ -1,8 +1,8 @@
-********
-Modeling
-********
+*********
+Modelling
+*********
 
-Modeling is the work of giving a model its shape: deciding which pieces of art there are, how they are grouped and stacked, how finely each one is meshed, and how it is cut, blended, and tinted.  It comes between importing the artwork and rigging it.  The art is there, and it does not move yet.  This chapter is about the tools for that work.  Moving the model is in :doc:`/rigging/index`.
+Modelling is the work of giving a model its shape: deciding which pieces of art there are, how they are grouped and stacked, how finely each one is meshed, and how it is cut, blended, and tinted.  It comes between importing the artwork and rigging it.  The art is there, and it does not move yet.  This chapter is about the tools for that work.  Moving the model is in :doc:`/rigging/index`.
 
 .. toctree::
 	:maxdepth: 1
@@ -33,7 +33,7 @@ A model is made of three kinds of objects.
 
 The first two are arranged in a tree that sets the stacking order.  The deformers are arranged in another tree that sets how things move.  Every drawable is in both.  See :doc:`/modelling/parts_and_drawables`.
 
-Where Modeling Happens
+Where Modelling Happens
 ======================
 
 Most of it is in the **Modelling** workspace, which Umamo opens in.  See :doc:`/interface/workspaces`.

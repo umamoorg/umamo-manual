@@ -6,18 +6,12 @@ Proportional editing moves, turns, or scales the vertices **near** the selection
 
 It works in Edit Mode and in Pose Mode, with Grab, Rotate, and Scale, on vertices and on lattice points.  It is not offered in Object Mode.  The UV Editor has it too; see :doc:`/editors/uv_editor/editing`.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
-
-	:Show: A mesh in the middle of a grab with proportional editing on: one vertex pulled away, the vertices around it following by less, the circle of the reach drawn, and the badge at the top reading Proportional Smooth.
-	:Setup: Open a model, enter Edit Mode on a drawable with a fine mesh, select one vertex, press O, press G, and move the pointer.
-	:Crop: The viewport.
-	:Save as: ``images/modelling/proportional.mp4``
-	:Caption: Proportional editing during a grab.
-
-.. figure:: /images/modelling/proportional.mp4
-
-	Proportional editing during a grab.
+.. video:: /images/modelling/proportional.mp4
+	:caption: Proportional editing during a grab.
+	:width: 100%
+	:autoplay:
+	:loop:
+	:muted:
 
 Enabling It
 ===========
