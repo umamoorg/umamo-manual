@@ -2,7 +2,7 @@
 Artwork
 *******
 
-A Umamo model starts as artwork.  Importing a layered file creates a drawable with a mesh for each layer and a texture atlas that holds the art.  This chapter covers how artwork gets into a puppet, how it is kept up to date while the artwork changes, and how it is packed into the atlas.
+An Umamo model starts as artwork.  Importing a layered file creates a drawable with a mesh for each layer and a texture atlas that contains the art as individual tiles.  This chapter covers how artwork gets into a puppet, how it is kept up to date while the artwork changes, and how it is packed into the atlas.
 
 .. toctree::
 	:maxdepth: 1
@@ -25,14 +25,9 @@ The Source-Art Workflow
 
 The artwork files themselves are not stored in the puppet file.  It stores their paths and a copy of the pixels of every piece of art.  See :doc:`/files/uma`.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/artwork/workflow.webp
 
-	:Show: The Texture workspace with a model made from artwork: the UV Editor showing an atlas page, the 2D Viewport, and the column of the Sources editor with a file open to its layers, the Outliner, and the Properties editor.
-	:Setup: Add a layered file with several folders to a new document, switch to the Texture workspace, and select a drawable.
-	:Crop: The whole window.
-	:Save as: ``images/artwork/workflow.png``
-	:Caption: A model made from artwork, in the Texture workspace.
+	A model made from artwork, in the Texture workspace.
 
 Which Editors Are Involved
 ==========================

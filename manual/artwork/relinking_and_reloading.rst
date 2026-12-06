@@ -89,14 +89,9 @@ The tile keeps its art and its drawables continue to show it.  To resolve the bi
 * :guilabel:`Relink Manually…` - Shows the layers of all files to choose from.
 * :guilabel:`Leave for Now` - Does nothing.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/artwork/review_menu.png
 
-	:Show: The review menu open on a layer row of the Sources editor: the entry Accept with a layer name and a percentage, Relink Manually…, and Leave for Now, under a layer row with an amber link and the status text Needs review.
-	:Setup: Add a layered file, rename a layer in the art program so that its key changes (a PSD without layer IDs works), reload, and click the review button of the flagged layer.
-	:Crop: The Sources area and the open menu.
-	:Save as: ``images/artwork/review_menu.png``
-	:Caption: Reviewing a binding.
+	Reviewing a binding.
 
 The :guilabel:`Needs Review` filter of the Sources editor lists only these rows.
 
@@ -105,7 +100,7 @@ Relinking
 
 Relinking binds a tile to a layer by hand.  In the Sources editor, choose a layer from the relink button of the tile, or drag a layer onto a tile or a tile onto a layer.  The art of the layer is loaded at the same time.
 
-If the artwork file cannot be read, the layer is loaded from the layer images embedded in the CMO3 that the puppet came from or from the art stored in the puppet.  If neither has it, only the binding changes and the art stays the same.  A notice says which of these happened.
+If the artwork file cannot be read, the layer is loaded from the layer images embedded in the CMO3 that the puppet came from or from the art stored in the puppet.  If neither has it, only the binding changes and the art stays the same.  A notice will display which one of these happened.
 
 The mesh is handled as described in `Meshes on Reload`_.
 
@@ -167,7 +162,7 @@ Undo and History
 
 Every artwork operation is a single undo step.  Undoing a reload brings back the old art.  See :doc:`/editors/history`.
 
-If the puppet is changed while an operation is being prepared, the operation is discarded.
+If the puppet is changed while the an artwork operation is in progress then the entire operation will be aborted and changes from the artwork operation will be discarded.
 
 .. seealso::
 

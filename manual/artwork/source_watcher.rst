@@ -4,21 +4,16 @@ Watching Artwork Files
 
 Umamo can watch the artwork files of the open puppet and either reload them automatically when they are saved or notify you that they changed.  See :doc:`/artwork/relinking_and_reloading` for what a reload does.
 
-Files are watched at the paths recorded in the puppet.  A file without a path, which can happen on Android, is not watched.
+Files are watched at the paths recorded in the puppet.  A file without a path, which can happen on Android and iOS, is not watched.
 
 Watch Modes
 ===========
 
 The mode is set with :guilabel:`Watch Artwork Files` in the :guilabel:`Import` category of :menuselection:`Edit --> Settings…`.  See :doc:`/interface/settings`.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/artwork/watch_mode_setting.webp
 
-	:Show: The Import category of the Settings window, with the Watch Artwork Files list open and its three choices: Reload Automatically, Notify Only, and Off.
-	:Setup: Open Settings and go to Import.
-	:Crop: The Settings window.
-	:Save as: ``images/artwork/watch_mode_setting.png``
-	:Caption: The Watch Artwork Files setting.
+	The Watch Artwork Files setting.
 
 Reload Automatically
 --------------------
@@ -30,7 +25,7 @@ The reload waits until you are not in the middle of something, such as a transfo
 Notify Only
 -----------
 
-A notice is shown in the status bar and the reload button of the Sources editor gets an alert mark.  Nothing is reloaded until you press the button.  Use this mode to decide for yourself when new art comes in.
+A notice is shown in the status bar and the reload button of the Sources editor gets an alert mark.  Nothing is reloaded until you press the button.  Use this mode to decide for yourself when new art is updated.
 
 Off
 ---
@@ -62,7 +57,7 @@ The Header Indicator
 
 The reload button in the header of the Sources editor shows an alert mark while any watched file is pending.  Pressing it reloads all of the files.
 
-The Sources editor is in the Texture workspace but not in the Modelling workspace.  The status bar notice is shown in every workspace, but only for a few seconds.  See :doc:`/editors/sources` and :doc:`/interface/workspaces`.
+The Sources editor is shown by default in the Texture workspace from the default workspace layout and can be added to other workspaces.  See :doc:`/editors/sources` and :doc:`/interface/workspaces`.
 
 .. seealso::
 

@@ -6,14 +6,9 @@ Importing a layered file or a flat image creates a drawable with a mesh for each
 
 Artwork is always **added to the open puppet**.  It never replaces it.  To start a rig from artwork, import into a new puppet.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/artwork/import_result.png
 
-	:Show: The 2D Viewport just after a layered file was added to a new document: the model drawn from its layers, the Outliner beside it with the parts and drawables, and the operation strip in the corner of the viewport, open, with the title Import Artwork and its rows.
-	:Setup: Start a new document, add a layered file of a character with a few folders, and press F9 to open the strip.
-	:Crop: The whole window.
-	:Save as: ``images/artwork/import_result.png``
-	:Caption: A layered file added to a new document.
+	A layered file added to a new document.
 
 Ways to Import
 ==============
@@ -34,7 +29,7 @@ The same command is available from the first button in the header of the Sources
 Drag and Drop
 -------------
 
-Drag one or more artwork files onto the window to import them one after the other.  If the first file dropped is not artwork, it is opened instead.
+Drag one or more artwork files onto the window to import them one after the other.  Note, the application handler will choose what to do with dropped files based on the first file it receives.  If you include other files in the drop that are not artwork files Umamo may try to treat the files as a puppet file instead.
 
 What Import Creates
 ===================

@@ -46,7 +46,7 @@ Rip
 	:class: refbox
 
 	:Mode: Edit Mode
-	:Menu: Command palette
+	:Command palette: :guilabel:`Rip`
 	:Shortcut: :kbd:`V`
 
 The Viewport Context Menu

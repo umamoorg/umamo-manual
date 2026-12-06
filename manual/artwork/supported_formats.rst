@@ -17,10 +17,10 @@ For the other formats that Umamo reads and writes, such as the Cubism formats, s
 	  - Complete for the supported color modes.
 	* - CLIP (``.clip``)
 	  - Clip Studio Paint
-	  - Implemented, but not fully tested and has known blending issues.
+	  - Complete for the supported color modes.
 	* - KRA (``.kra``)
 	  - Krita
-	  - Complete for paint layers and groups.
+	  - Complete for the supported color modes.
 	* - PNG, BMP, JPEG, WebP, TIFF
 	  - Any program
 	  - Read as a single layer.
@@ -113,7 +113,7 @@ Each layer is given a **key** when it is imported, which is used to find the sam
 	  - The name of the file
 	  - No
 
-Photoshop writes layer IDs.  Other programs that write PSD files, such as Clip Studio Paint, Krita, and GIMP, may not.  The Sources editor shows ``Bound`` for a layer with a stable key and ``Bound by name`` otherwise.  See :doc:`/editors/sources`.
+Photoshop writes layer IDs.  Other programs that write PSD files, such as old versions of Clip Studio Paint, Krita, and GIMP, may not.  The Sources editor shows ``Bound`` for a layer with a stable key and ``Bound by name`` otherwise.  See :doc:`/editors/sources`.
 
 When a layer with a name-based key is renamed or reordered, its binding is marked for review.  Umamo can usually find the layer again by its name, folder, position, size, and pixels.  See :doc:`/artwork/relinking_and_reloading`.
 
@@ -146,7 +146,7 @@ Feature Support
 	* - Blend modes
 	  - Yes
 	  - Yes
-	  - Yes, with issues
+	  - Yes
 	  - —
 	* - Clipping to the layer below
 	  - Yes

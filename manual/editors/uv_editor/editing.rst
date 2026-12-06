@@ -37,7 +37,7 @@ Mirror UVs Horizontally
 	:class: refbox
 
 	:Mode: Edit Mode
-	:Menu: Command palette
+	:Command palette: :guilabel:`Mirror UVs Horizontally`
 
 Flips the selection left to right.  It is :guilabel:`Mirror X` in the context menu.
 
@@ -48,7 +48,7 @@ Mirror UVs Vertically
 	:class: refbox
 
 	:Mode: Edit Mode
-	:Menu: Command palette
+	:Command palette: :guilabel:`Mirror UVs Vertically`
 
 Flips the selection top to bottom.  It is :guilabel:`Mirror Y` in the context menu.
 

@@ -52,7 +52,7 @@ Clear Selection
 .. admonition:: Reference
 	:class: refbox
 
-	:Menu: Command palette
+	:Command palette: :guilabel:`Clear Selection`
 
 Mesh Select Modes
 =================
@@ -67,7 +67,7 @@ Select Linked under Cursor
 	:class: refbox
 
 	:Mode: Edit Mode, Pose Mode
-	:Menu: Command palette
+	:Command palette: :guilabel:`Select Linked under Cursor`
 	:Shortcut: :kbd:`L`
 
 Select Linked
@@ -90,7 +90,7 @@ Switch Editing Object
 	:class: refbox
 
 	:Mode: Edit Mode, Pose Mode
-	:Menu: Command palette
+	:Command palette: :guilabel:`Switch Editing Object`
 	:Shortcut: :kbd:`Alt-Q`
 
 Current Limitations

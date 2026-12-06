@@ -25,7 +25,7 @@ Toggle Edit Mode
 .. admonition:: Reference
 	:class: refbox
 
-	:Menu: Command palette
+	:Command palette: :guilabel:`Toggle Edit Mode`
 	:Shortcut: :kbd:`Tab`
 
 Toggle Pose Mode
@@ -34,7 +34,7 @@ Toggle Pose Mode
 .. admonition:: Reference
 	:class: refbox
 
-	:Menu: Command palette
+	:Command palette: :guilabel:`Toggle Pose Mode`
 	:Shortcut: :kbd:`Ctrl-Tab`
 
 When a Mode Refuses to Open

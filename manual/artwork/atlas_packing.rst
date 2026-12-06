@@ -4,16 +4,11 @@ Atlas Packing
 
 The **atlas** is the set of textures that the model is drawn from, with many pieces of art arranged side by side on each one.  Packing arranges the art on the pages of the atlas.  It happens automatically when artwork is imported and can be redone at any time with different settings.
 
-The atlas pages are what a Cubism runtime draws the model from and what a MOC3 export writes.  Poorly packed pages make a model larger and slower, and art that is too close together can cause fringes at the edges.
+The atlas pages are what a runtime draws the model from and what a MOC3 export writes.  Poorly packed pages make a model larger and slower, and art that is too close together can cause fringes at the edges.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/artwork/atlas_repack.png
 
-	:Show: An atlas page in the UV Editor, with the pieces of art packed on it and a visible gutter between them, and the Repack Atlas strip open beside it with its nine rows.
-	:Setup: Add a layered file with many layers, run Repack Atlas from the command palette, and open the strip with F9.
-	:Crop: The UV Editor area.
-	:Save as: ``images/artwork/atlas_repack.png``
-	:Caption: Repacking the atlas.
+	Repacking the atlas.
 
 Atlas Pages and Tiles
 =====================
@@ -44,20 +39,20 @@ Repack Atlas
 .. admonition:: Reference
 	:class: refbox
 
-	:Menu: Command palette
+	:Command palette: :guilabel:`Repack Atlas`
 
-Arranges every tile again from scratch on new pages and updates the texture coordinates of the meshes to match.  The model looks the same afterwards.
+Arranges every tile again from scratch on new pages and updates the texture coordinates of the meshes to match.  The puppet model layout will not be changed and will look the same afterwards.
 
 Use it when art added over time has left gaps, after changing the gutter or page size, after placing art by hand, or before exporting.
 
 It is not available for a model imported from a MOC3, which has no tiles, or for a puppet whose texture coordinates address the source artwork instead of the pages.  See :doc:`/files/cubism_interchange`.
 
-If the model is changed while the repack is running, the repack is canceled and nothing is applied.
+If the puppet model is changed while the repack is running, the repack is cancelled and nothing is applied.
 
 Pack Options
 ------------
 
-After the repack, its options can be changed in the :guilabel:`Repack Atlas` operation strip.  Click its title or press :kbd:`F9` to open it.  Changing an option repacks again, so you can try different settings and see the result in the UV Editor.  See :doc:`/interface/operation_strip`.
+After the repack, its options can be changed in the :guilabel:`Repack Atlas` operation strip.  To view the options click on the strip's title or press :kbd:`F9`.  Changing an option repacks again, so you can try different settings and see the result in the UV Editor.  See :doc:`/interface/operation_strip`.
 
 .. list-table::
 	:header-rows: 1
