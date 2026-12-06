@@ -11,7 +11,7 @@ Every shortcut of the preset is in one of the tables below, grouped by what it d
 
 * :kbd:`Ctrl` is the primary modifier: the Ctrl key on Windows and Linux, and the Cmd key on macOS.  The one exception is Toggle Pose Mode, :kbd:`Ctrl-Tab`, which uses the Control key itself on every system.
 * Keys are named by their place on a US QWERTY keyboard.  :kbd:`Equals`, :kbd:`Minus`, :kbd:`Comma`, and :kbd:`Period` are spelled out, the keys of the numeric keypad start with :kbd:`Numpad`, and :kbd:`Left` and :kbd:`Right` are the arrow keys.
-* A shortcut acts on the area under the pointer, and only when the command applies.  The Mode column says in which editing mode that is.  *Any* means Object Mode, Edit Mode, and Pose Mode.  See :doc:`/modeling/modes`.
+* A shortcut acts on the area under the pointer, and only when the command applies.  The Mode column says in which editing mode that is.  *Any* means Object Mode, Edit Mode, and Pose Mode.  See :doc:`/modelling/modes`.
 * Keys that are not in the keymap are not in the tables: :kbd:`Escape` and :kbd:`Enter`, :kbd:`X` and :kbd:`Z` during a transform, and the number keys in a pie menu.  See :doc:`/interface/keymap`.  The mouse is in :doc:`/editors/viewport_2d/navigation`.
 
 A command that has no shortcut can still be run from its menu row or from the command palette.  See :doc:`/interface/command_palette`.

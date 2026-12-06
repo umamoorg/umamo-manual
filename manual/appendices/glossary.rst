@@ -55,28 +55,28 @@ Interface Terms
 		A short message that Umamo shows near the pointer or in the status bar, to say that something happened or that a command was refused.  See :doc:`/interface/status_bar` and :doc:`/troubleshooting/common_messages`.
 
 	Object Mode
-		The editing mode for the model as a whole: you select, move, and key whole objects.  See :doc:`/modeling/modes`.
+		The editing mode for the model as a whole: you select, move, and key whole objects.  See :doc:`/modelling/modes`.
 
 	Edit Mode
-		The editing mode for the inside of an object, at rest: the vertices of a mesh, or the points of a warp deformer's lattice.  :kbd:`Tab` toggles it.  See :doc:`/modeling/modes`.
+		The editing mode for the inside of an object, at rest: the vertices of a mesh, or the points of a warp deformer's lattice.  :kbd:`Tab` toggles it.  See :doc:`/modelling/modes`.
 
 	Pose Mode
 		The editing mode for shaping a warp deformer's lattice at the pose the parameters are at now, so that the shape can be keyed.  It borrows the name of Blender's mode, but it shapes lattices and not bones.  :kbd:`Ctrl-Tab` toggles it.  See :doc:`/rigging/posing_warps`.
 
 	Select Mode
-		Which kind of element a click, a box, or a brush picks in Edit Mode and Pose Mode: vertices, edges, or faces for a mesh, and points, grid lines, or cells for a lattice.  :kbd:`1`, :kbd:`2`, and :kbd:`3` choose.  See :doc:`/modeling/selecting`.
+		Which kind of element a click, a box, or a brush picks in Edit Mode and Pose Mode: vertices, edges, or faces for a mesh, and points, grid lines, or cells for a lattice.  :kbd:`1`, :kbd:`2`, and :kbd:`3` choose.  See :doc:`/modelling/selecting`.
 
 	Pivot Point
-		The point that a rotation turns about and a scale grows from: the median point, the individual origins, the active element, or the 2D cursor.  See :doc:`/modeling/transforming`.
+		The point that a rotation turns about and a scale grows from: the median point, the individual origins, the active element, or the 2D cursor.  See :doc:`/modelling/transforming`.
 
 	Proportional Editing
-		Moving the elements near the selection by a little, in proportion to how close they are.  The falloff curve and the size set how far and how.  See :doc:`/modeling/proportional_editing`.
+		Moving the elements near the selection by a little, in proportion to how close they are.  The falloff curve and the size set how far and how.  See :doc:`/modelling/proportional_editing`.
 
 	Snap
-		A command that puts the selection or the cursor at an exact place, such as the grid or the cursor, once, at the moment that you run it.  Umamo has no magnet that holds a drag to a target.  See :doc:`/modeling/snapping`.
+		A command that puts the selection or the cursor at an exact place, such as the grid or the cursor, once, at the moment that you run it.  Umamo has no magnet that holds a drag to a target.  See :doc:`/modelling/snapping`.
 
 	2D Cursor
-		A point on the canvas that the snaps move things to and from, and that can be the pivot.  Blender calls it the 3D cursor.  See :doc:`/modeling/snapping`.
+		A point on the canvas that the snaps move things to and from, and that can be the pivot.  Blender calls it the 3D cursor.  See :doc:`/modelling/snapping`.
 
 Model Terms
 ===========
@@ -97,47 +97,47 @@ Model Terms
 		The two axes that every position is measured from, and the origin where they cross.  The Document tab places the origin from the bottom-left corner of the canvas.  See :doc:`/editors/properties/document_tab`.
 
 	Part
-		A folder in the model.  It holds drawables and other parts, to stack them and to show or hide them together.  Cubism uses the same word.  See :doc:`/modeling/parts_and_drawables`.
+		A folder in the model.  It holds drawables and other parts, to stack them and to show or hide them together.  Cubism uses the same word.  See :doc:`/modelling/parts_and_drawables`.
 
 	Group Mode
-		How a part treats what is inside it: :guilabel:`Pass Through`, :guilabel:`Grouped`, or :guilabel:`Isolated`.  See :doc:`/modeling/parts_and_drawables`.
+		How a part treats what is inside it: :guilabel:`Pass Through`, :guilabel:`Grouped`, or :guilabel:`Isolated`.  See :doc:`/modelling/parts_and_drawables`.
 
 	Drawable
-		A piece of art with a mesh and the settings of how it is stacked, blended, and masked.  There is one for each layer of an artwork file.  Cubism calls it an ArtMesh.  See :doc:`/modeling/parts_and_drawables`.
+		A piece of art with a mesh and the settings of how it is stacked, blended, and masked.  There is one for each layer of an artwork file.  Cubism calls it an ArtMesh.  See :doc:`/modelling/parts_and_drawables`.
 
 	Organization Tree
-		The tree of parts and drawables.  It sets the stacking, what is shown and hidden together, and the layout of the Outliner.  The other tree is the :term:`Deformer Chain`.  See :doc:`/modeling/parts_and_drawables`.
+		The tree of parts and drawables.  It sets the stacking, what is shown and hidden together, and the layout of the Outliner.  The other tree is the :term:`Deformer Chain`.  See :doc:`/modelling/parts_and_drawables`.
 
 	Mesh
-		The net of triangles that the art of a drawable is stretched over.  See :doc:`/modeling/meshes`.
+		The net of triangles that the art of a drawable is stretched over.  See :doc:`/modelling/meshes`.
 
 	Vertex
-		A point of a mesh.  It has a position and a :term:`UV`, and a motion at every key if the mesh is keyed.  See :doc:`/modeling/meshes`.
+		A point of a mesh.  It has a position and a :term:`UV`, and a motion at every key if the mesh is keyed.  See :doc:`/modelling/meshes`.
 
 	UV
 		The place on the texture that a vertex takes its color from.  The UV Editor shows and edits them.  See :doc:`/editors/uv_editor/index`.
 
 	Draw Order
-		A number from 0 to 1000 that says where a drawable, or a part, stacks.  Higher is in front.  It can be keyed.  See :doc:`/modeling/parts_and_drawables`.
+		A number from 0 to 1000 that says where a drawable, or a part, stacks.  Higher is in front.  It can be keyed.  See :doc:`/modelling/parts_and_drawables`.
 
 	Blend Mode
-		How the colors of a drawable mix with the colors behind it.  :guilabel:`Normal` draws it over them.  See :doc:`/modeling/blending_and_masking`.
+		How the colors of a drawable mix with the colors behind it.  :guilabel:`Normal` draws it over them.  See :doc:`/modelling/blending_and_masking`.
 
 	Alpha Mode
-		How the see-through parts of a drawable combine with what is behind it.  It is a Cubism 5.3 feature.  See :doc:`/modeling/blending_and_masking`.
+		How the see-through parts of a drawable combine with what is behind it.  It is a Cubism 5.3 feature.  See :doc:`/modelling/blending_and_masking`.
 
 	Multiply Color
 	Screen Color
-		Two colors that tint a drawable without changing its art.  Both can be keyed, from Cubism 4.2.  See :doc:`/modeling/blending_and_masking`.
+		Two colors that tint a drawable without changing its art.  Both can be keyed, from Cubism 4.2.  See :doc:`/modelling/blending_and_masking`.
 
 	Mask
-		A cut that shows a drawable only where other drawables have art.  :guilabel:`Masked By` lists them, and :guilabel:`Invert Mask` reverses it.  Cubism calls it clipping.  See :doc:`/modeling/blending_and_masking`.
+		A cut that shows a drawable only where other drawables have art.  :guilabel:`Masked By` lists them, and :guilabel:`Invert Mask` reverses it.  Cubism calls it clipping.  See :doc:`/modelling/blending_and_masking`.
 
 	Composite
-		The picture that an :guilabel:`Isolated` part is drawn as: everything inside is drawn together, and then put on the model with the part's own opacity, blend mode, colors, and masks.  Cubism 5.3 calls it offscreen drawing.  See :doc:`/modeling/blending_and_masking`.
+		The picture that an :guilabel:`Isolated` part is drawn as: everything inside is drawn together, and then put on the model with the part's own opacity, blend mode, colors, and masks.  Cubism 5.3 calls it offscreen drawing.  See :doc:`/modelling/blending_and_masking`.
 
 	Guide Image
-		A part that is marked as a reference, such as a sketch.  It shows in the editor, and a MOC3 export leaves it out unless you ask for it.  See :doc:`/modeling/parts_and_drawables`.
+		A part that is marked as a reference, such as a sketch.  It shows in the editor, and a MOC3 export leaves it out unless you ask for it.  See :doc:`/modelling/parts_and_drawables`.
 
 	Runtime Target
 		The Cubism runtime version that the model is made for.  It hides the controls of features that version cannot play, and it decides the version of a MOC3 export.  It removes nothing from the document.  See :doc:`/files/runtime_targets`.
@@ -160,7 +160,7 @@ Rigging Terms
 		The values that all the parameters have at this moment.  The viewport shows the model at the pose.  See :doc:`/rigging/posing_warps`.
 
 	Rest
-		The pose in which every parameter is at its default.  Edit Mode edits the rest.  See :doc:`/modeling/modes`.
+		The pose in which every parameter is at its default.  Edit Mode edits the rest.  See :doc:`/modelling/modes`.
 
 	Key
 	Keyframe
