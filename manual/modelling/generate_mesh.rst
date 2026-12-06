@@ -20,14 +20,9 @@ The command works on the selected drawables **and on every drawable that shares 
 
 It is available when the document has art on an atlas and the mode is not Pose Mode.  The status bar says ``Generating meshes…`` while it works, and the whole run is one undo step, called ``Generate Mesh from Art`` in History.  If nothing selected can be meshed, the notice is ``Select a drawable with a mesh to generate one from its art.``
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/modelling/generate_mesh.webp
 
-	:Show: A drawable in the 2D Viewport before and after Generate Mesh from Art, as two pictures side by side, with the wireframe on: a plain quad on the left and a mesh that follows the outline of a strand of hair on the right.
-	:Setup: Add a layered file whose Initial Mesh setting is Quad, select a hair layer, turn the Wireframe overlay on, and press Shift-M.
-	:Crop: The drawable, at the same zoom in both pictures.
-	:Save as: ``images/modelling/generate_mesh.webp``
-	:Caption: A plain quad and the mesh that Generate Mesh from Art makes.
+	A plain quad and the mesh that Generate Mesh from Art makes.
 
 Presets
 =======

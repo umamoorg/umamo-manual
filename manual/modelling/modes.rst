@@ -29,14 +29,9 @@ Object, Edit, and Pose Mode
 
 The :guilabel:`Select Mode` buttons, with the keys :kbd:`1`, :kbd:`2`, and :kbd:`3`, belong to Edit Mode and Pose Mode only.  See :doc:`/modelling/selecting`.
 
-.. admonition:: Screenshot needed
-	:class: screenshot-needed
+.. figure:: /images/modelling/mode_list.png
 
-	:Show: The mode list of the 2D Viewport's header open, with its three entries, and the Select Mode buttons beside it.
-	:Setup: Open a model, enter Edit Mode, and open the list.
-	:Crop: The header of the viewport, with the list.
-	:Save as: ``images/modelling/mode_list.png``
-	:Caption: The mode list in the header of the 2D Viewport.
+	The mode list in the header of the 2D Viewport.
 
 Object Mode
 -----------
