@@ -1,1 +1,21 @@
 /* Site-wide style tweaks for the manual go here. */
+
+/*
+ * sphinxcontrib-video defaults to align-left, and Sphinx floats
+ * figure.align-left, so a video shrinks to its content and the text after it
+ * wraps alongside. Keep video figures as full-width blocks instead.
+ */
+figure.sphinx-contrib-video-container {
+	clear: both;
+	display: block;
+	float: none;
+	margin-left: 0;
+	margin-right: 0;
+}
+
+figure.sphinx-contrib-video-container > video {
+	display: block;
+	height: auto;
+	margin: 0 auto;
+	max-width: 100%;
+}

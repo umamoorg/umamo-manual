@@ -118,7 +118,9 @@ Press :kbd:`Escape` while you drag to cancel.  The context menu does the same as
 
 .. video:: /images/interface/interface.mp4
 	:caption: Demonstration of splitting, joining, and docking.
-	:width: 100%
+	:autoplay:
+	:loop:
+	:muted:
 
 Resizing with Splitters
 =======================

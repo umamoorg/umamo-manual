@@ -194,8 +194,8 @@ Current Limitations
 
 .. seealso::
 
-	* :doc:`/modeling/modes`
-	* :doc:`/modeling/transforming`
+	* :doc:`/modelling/modes`
+	* :doc:`/modelling/transforming`
 	* :doc:`/rigging/posing_warps`
 	* :doc:`/editors/properties/data_tab`
 	* :doc:`/editors/outliner`

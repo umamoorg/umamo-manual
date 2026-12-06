@@ -69,7 +69,7 @@ Terminology Map
 	  - A mesh is edited in the 2D Viewport while in edit mode.  Press :kbd:`Tab` to enter Edit Mode from Object Mode.
 	* - Automatic Mesh Generation
 	  - :guilabel:`Generate Mesh from Art`
-	  - Accessible from the :guilabel:`Command Palette` and :kbd:`Shift-M`.  See :doc:`/modeling/generate_mesh`.
+	  - Accessible from the :guilabel:`Command Palette` and :kbd:`Shift-M`.  See :doc:`/modelling/generate_mesh`.
 	* - Updating a model after the artwork changed
 	  - Reload, relink, and match
 	  - The Sources editor.  Umamo can also watch the artwork files to reload automatically.  See :doc:`/artwork/relinking_and_reloading`.

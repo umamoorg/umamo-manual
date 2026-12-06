@@ -42,6 +42,6 @@ The project's notes list editing glue among the things that are set aside for la
 
 .. seealso::
 
-	* :doc:`/modeling/meshes`
-	* :doc:`/modeling/generate_mesh`
+	* :doc:`/modelling/meshes`
+	* :doc:`/modelling/generate_mesh`
 	* :doc:`/files/cubism_interchange`

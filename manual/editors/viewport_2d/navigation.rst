@@ -2,20 +2,18 @@
 Navigation
 **********
 
-Navigating is changing what part of the canvas the viewport shows, and how large.  It never changes the model.  The mouse does it in the viewport itself, and a set of view commands does it from the keyboard, the palette, and the context menu.  The UV Editor navigates in the same way.
+Navigation changes which part of the canvas the viewport shows and at what zoom.  It never changes the model and is not recorded in the undo history.  The UV Editor navigates in the same way.
 
 Mouse
 =====
 
-* **Wheel.**  Zooms in and out, toward the pointer, so the point under the pointer stays where it is.  Each notch zooms by the :guilabel:`Zoom Step`.  With :kbd:`Shift` held, each notch takes the larger :guilabel:`Coarse Zoom Step`.
-* **Middle button.**  Drag with the middle button to pan.
-
-The mouse navigates the area that the pointer is over, and navigation is not an undo step.  Zooming with some touchpads is known to be jumpy.  The commands below zoom in steady steps.
+* **Wheel** - Zooms in and out around the pointer.  Each notch zooms by the :guilabel:`Zoom Step` or by the larger :guilabel:`Coarse Zoom Step` with :kbd:`Shift` held.
+* **Middle button** - Drag to pan.
 
 View Commands
 =============
 
-These commands act on the area under the pointer, which can be a 2D Viewport or a UV Editor.  See :doc:`/interface/window_system`.
+These commands act on the 2D Viewport or UV Editor under the pointer.
 
 Fit View
 --------
@@ -23,10 +21,10 @@ Fit View
 .. admonition:: Reference
 	:class: refbox
 
-	:Menu: Command palette
+	:Command palette: :guilabel:`Fit View`
 	:Shortcut: :kbd:`Ctrl-0`
 
-Frames the whole model in the area, centered.  In a UV Editor it frames the page or artwork that it shows, and widens to take in any mesh that reaches past it.
+Frames the whole model, centered.  In a UV Editor it frames the texture page or artwork, along with any mesh that extends past it.
 
 Frame All
 ---------
@@ -34,10 +32,10 @@ Frame All
 .. admonition:: Reference
 	:class: refbox
 
-	:Menu: Command palette
+	:Command palette: :guilabel:`Frame All`
 	:Shortcut: :kbd:`Home`
 
-Frames everything that the editor under the pointer has.  Over a viewport or a UV Editor it is the same as :guilabel:`Fit View`.  Over the Keyform Sheet it frames all of its keys.  See :doc:`/editors/keyform_sheet`.
+The same as :guilabel:`Fit View` in a viewport or UV Editor.  In the Keyform Sheet it frames all of the keys.  See :doc:`/editors/keyform_sheet`.
 
 Frame Selected
 --------------
@@ -48,7 +46,7 @@ Frame Selected
 	:Menu: Context menu
 	:Shortcut: :kbd:`NumpadDecimal`
 
-Frames the selection.  In a 2D Viewport it frames what is selected, and in a UV Editor it frames the selected texture coordinates.  It does nothing when nothing is selected.
+Frames the selected objects or the selected texture coordinates in a UV Editor.
 
 Actual Size (100%)
 ------------------
@@ -56,10 +54,10 @@ Actual Size (100%)
 .. admonition:: Reference
 	:class: refbox
 
-	:Menu: Command palette
+	:Command palette: :guilabel:`Actual Size (100%)`
 	:Shortcut: :kbd:`Ctrl-1`
 
-Sets the zoom to 100%, where one pixel of the canvas is one pixel of the screen, with the view centered.
+Centers the view and sets the zoom to 100%, where one canvas pixel is one screen pixel.
 
 Zoom In
 -------
@@ -67,10 +65,10 @@ Zoom In
 .. admonition:: Reference
 	:class: refbox
 
-	:Menu: Command palette
+	:Command palette: :guilabel:`Zoom In`
 	:Shortcut: :kbd:`Ctrl-Equals`
 
-Zooms in one step about the center of the area.  :guilabel:`Zoom In (Large Step)` takes the coarse step, on :kbd:`Ctrl-Shift-Equals`.
+Zooms in one step around the center of the area.  :guilabel:`Zoom In (Large Step)` on :kbd:`Ctrl-Shift-Equals` uses the coarse step.
 
 Zoom Out
 --------
@@ -78,10 +76,10 @@ Zoom Out
 .. admonition:: Reference
 	:class: refbox
 
-	:Menu: Command palette
+	:Command palette: :guilabel:`Zoom Out`
 	:Shortcut: :kbd:`Ctrl-Minus`
 
-Zooms out one step about the center of the area.  :guilabel:`Zoom Out (Large Step)` takes the coarse step, on :kbd:`Ctrl-Shift-Minus`.
+Zooms out one step around the center of the area.  :guilabel:`Zoom Out (Large Step)` on :kbd:`Ctrl-Shift-Minus` uses the coarse step.
 
 Zoom Region
 -----------
@@ -89,44 +87,45 @@ Zoom Region
 .. admonition:: Reference
 	:class: refbox
 
-	:Menu: Command palette
+	:Command palette: :guilabel:`Zoom Region`
 	:Shortcut: :kbd:`Shift-B`
 
-Arms the tool.  Then drag a box in the area, and the view zooms so that the box fills it.  :kbd:`Escape` puts the tool away without zooming.
+Drag a box in the area to zoom the view so that the box fills it.  Press :kbd:`Escape` to cancel.
 
 Zoom Step Settings
 ==================
 
-The size of a step is set in :menuselection:`Edit --> Settings…`, in the :guilabel:`Viewport` category:
+The zoom steps are set in :menuselection:`Edit --> Settings…` under the :guilabel:`Viewport` category.  See :doc:`/interface/settings`.
 
 :guilabel:`Zoom Step (%)`
 	The step of one wheel notch, from 0.1 to 100 percent.  The default is 1.
 
 :guilabel:`Coarse Zoom Step (%)`
-	The step with :kbd:`Shift` held, and of the Large Step commands.  The default is 5.
+	The step used with :kbd:`Shift` held and by the Large Step commands.  The default is 5.
 
-See :doc:`/interface/settings`.
+Per-Area Views
+==============
 
-Per-Area Cameras and the Zoom Readout
-=====================================
+Every area has its own view, so two 2D Viewports can show different parts of the model at different zooms.  An area fits the model the first time it is shown.
 
-Every area has a view of its own, so two 2D Viewports can look at two parts of the model, one close and one far.  The first time that an area shows the model, it fits it.  After that the area keeps its view.
+An area that is switched between a 2D Viewport and a UV Editor keeps a separate view for each.  The views are saved into the puppet file.
 
-An area that you switch between a 2D Viewport and a UV Editor keeps a view for each, because the model's canvas and a texture page do not share coordinates.  The views are saved in the document, so it reopens with the same views.  See :doc:`/files/uma`.
-
-The percentage at the bottom left of the area is the zoom of its view.  Hide it, with the other chips, by turning off :guilabel:`General Information` in the overlays.  See :doc:`/editors/viewport_2d/overlays`.
+The percentage at the bottom left of the area is its current zoom.  It can be hidden by turning off :guilabel:`General Information` in the overlays.  See :doc:`/editors/viewport_2d/overlays`.
 
 Navigation During a Transform
 =============================
 
-While a transform, a select tool, or Zoom Region is in progress in an area, that area does not pan or zoom, and the wheel and the middle button do something else there.  In an Edit Mode transform with proportional editing, the wheel changes the size of its influence.  In the Circle Select tool, it changes the size of the brush, and the middle button erases from the selection instead of panning.  Finish or cancel the operation to navigate again.
+An area cannot be panned or zoomed while a transform, a select tool, or Zoom Region is active in it.  Some tools use the wheel and middle button for something else:
 
-Another area is not affected.  You can pan and zoom a second viewport while a transform runs in the first.
+* **Proportional editing** - The wheel changes the size of the influence.
+* **Circle Select** - The wheel changes the size of the brush and the middle button removes from the selection.
+
+Other areas can still be navigated while the operation is running.
 
 Pen and Touch
 =============
 
-The view is panned with the middle button and zoomed with the wheel, which a pen or a finger does not have.  Pinch and two-finger gestures are not built yet.  Use the view commands from the menu or the palette instead.  See :doc:`/interface/pen_and_touch`.
+Pinch and two-finger gestures are not supported yet.  Use the view commands instead.  See :doc:`/interface/pen_and_touch`.
 
 .. seealso::
 

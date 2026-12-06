@@ -93,7 +93,7 @@ Pose Mode shapes the lattices of warp deformers, and nothing else.  A rotation d
 
 .. seealso::
 
-	* :doc:`/modeling/modes`
+	* :doc:`/modelling/modes`
 	* :doc:`/rigging/keyforms`
 	* :doc:`/rigging/deformers`
 	* :doc:`/editors/keyform_sheet`
