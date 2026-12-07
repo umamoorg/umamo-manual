@@ -4,6 +4,7 @@ SOURCEDIR    = manual
 BUILDDIR     = build
 LOCALEDIR    = locale
 SPHINXOPTS   ?=
+PORT         ?= 8000
 
 # -----------------------------------------------------------------------------
 # OS Detection & Environment Setup
@@ -26,15 +27,17 @@ endif
 ifeq ($(wildcard $(VENV_PYTHON)),)
     BIN_PREFIX =
     ACTIVE_ENV = global
+    SITE_PYTHON ?= $(PYTHON)
 else
     ACTIVE_ENV = venv
+    SITE_PYTHON ?= $(VENV_PYTHON)
 endif
 
 SPHINXBUILD ?= $(BIN_PREFIX)sphinx-build$(EXE)
 SPHINXAUTO  ?= $(BIN_PREFIX)sphinx-autobuild$(EXE)
 SPHINXINTL  ?= $(BIN_PREFIX)sphinx-intl$(EXE)
 
-.PHONY: help venv livehtml check gettext update-po clean Makefile
+.PHONY: help venv livehtml check site serve-site gettext update-po clean Makefile
 
 help:
 	@$(SPHINXBUILD) -M help "$(SOURCEDIR)" "$(BUILDDIR)" $(SPHINXOPTS) $(O)
@@ -43,6 +46,8 @@ help:
 	@echo "  venv          Create $(VENV) and install requirements-dev.txt"
 	@echo "  livehtml      Serve the manual and rebuild when a file changes"
 	@echo "  check         Build with warnings as errors and nitpicky references"
+	@echo "  site          Build the published site, every version and language, into $(BUILDDIR)/site"
+	@echo "  serve-site    Serve $(BUILDDIR)/site on http://127.0.0.1:$(PORT), as GitHub Pages would"
 	@echo "  gettext       Extract translatable strings to $(BUILDDIR)/gettext"
 	@echo "  update-po     Create or update the catalogs for one language: make update-po LANG_CODE=fr"
 	@echo "  clean         Remove $(BUILDDIR)"
@@ -57,6 +62,12 @@ livehtml:
 
 check:
 	$(SPHINXBUILD) -b html -W --keep-going -n "$(SOURCEDIR)" "$(BUILDDIR)/html" $(SPHINXOPTS) $(O)
+
+site:
+	$(SITE_PYTHON) publish/build_site.py
+
+serve-site:
+	$(SITE_PYTHON) publish/serve.py --port $(PORT)
 
 gettext:
 	$(SPHINXBUILD) -b gettext "$(SOURCEDIR)" "$(BUILDDIR)/gettext" $(SPHINXOPTS) $(O)

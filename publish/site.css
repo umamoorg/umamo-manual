@@ -1,0 +1,36 @@
+/*
+ * The version and language menus of the published manual, which
+ * publish/build_site.py writes into the sidebar above the search box.  The
+ * colors come from Furo's variables, so the menus follow the light and dark
+ * themes.
+ */
+.umamo-switch {
+	align-items: center;
+	display: grid;
+	flex-shrink: 0;
+	gap: 0.375rem 0.5rem;
+	grid-template-columns: auto minmax(0, 1fr);
+	padding: 0 var(--sidebar-item-spacing-horizontal);
+}
+
+/* Each label holds its menu; its text and the menu sit in the grid's columns. */
+.umamo-switch-item {
+	display: contents;
+}
+
+.umamo-switch-label {
+	color: var(--color-foreground-secondary);
+	font-size: var(--sidebar-item-font-size);
+}
+
+.umamo-switch select {
+	background: var(--color-sidebar-search-background);
+	border: 1px solid var(--color-sidebar-search-border);
+	border-radius: 0.25rem;
+	color: var(--color-foreground-primary);
+	font: inherit;
+	font-size: var(--sidebar-item-font-size);
+	min-width: 0;
+	padding: 0.25rem 0.375rem;
+	width: 100%;
+}

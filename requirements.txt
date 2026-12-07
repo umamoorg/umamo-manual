@@ -1,4 +1,4 @@
-# Build dependencies for the manual.  This is the file Read the Docs installs.
+# Build dependencies for the manual.  The Pages workflow installs this file.
 sphinx~=9.2
 furo~=2025.12
 myst-parser~=5.1
