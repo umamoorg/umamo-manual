@@ -58,7 +58,7 @@ html_title = f"Umamo Manual {version}"
 # Where the manual is published (see .github/workflows/pages.yml).  Sphinx
 # uses it for the canonical link on every page.  publish/build_site.py sets it
 # again for each language and version, such as /en/0.5/.
-html_baseurl = "https://docs.umamo.org/en/stable/"
+html_baseurl = "https://docs.umamo.org/en/latest/"
 html_static_path = ["_static"]
 html_css_files = ["css/custom.css"]
 

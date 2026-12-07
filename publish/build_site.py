@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Build the published manual: every version, in every language, as one site.
 
-The site is laid out as /<language>/<version>/, for example /en/stable/ and
-/en/0.5/.  The working tree is built as "stable".  Each older minor version X.Y
+The site is laid out as /<language>/<version>/, for example /en/latest/ and
+/en/0.5/.  The working tree is built as "latest".  Each older minor version X.Y
 is built from its newest vX.Y* tag, so a tag is all it takes to keep a version
 online.  A language is published for a version once that version's locale/
 folder has at least one translated string.
@@ -50,9 +50,13 @@ PUBLISH_DIR = ROOT / "publish"
 OUT_DIR = ROOT / "build" / "site"
 WORK_DIR = ROOT / "build" / "site-work"
 
-STABLE = "stable"
+LATEST = "latest"
+# Version folders that were renamed, and their new names.  404.html sends an
+# address in an old folder to the same page in the new one.  /stable/ was live
+# for a day before it was renamed to /latest/.
+RENAMED_VERSIONS = {"stable": LATEST}
 ASSETS = "_umamo"
-BANNER_TOKEN = "@@UMAMO_STABLE@@"
+BANNER_TOKEN = "@@UMAMO_LATEST@@"
 SEARCH_FORM = '<form class="sidebar-search-container"'
 CANONICAL = re.compile(r'<link rel="canonical" href="([^"]*)"\s*/?>')
 
@@ -66,7 +70,7 @@ class Language:
 
 @dataclass
 class ManualVersion:
-    slug: str  # the folder in the site's URLs: "stable" or "0.5"
+    slug: str  # the folder in the site's URLs: "latest" or "0.5"
     number: str  # "0.6"
     ref: str | None  # the tag it is built from, or None for the working tree
     source: Path  # the folder that holds manual/ and locale/
@@ -74,12 +78,12 @@ class ManualVersion:
     pages: set[str] = field(default_factory=set)
 
     @property
-    def is_stable(self) -> bool:
+    def is_latest(self) -> bool:
         return self.ref is None
 
     @property
     def label(self) -> str:
-        return f"{self.number} (stable)" if self.is_stable else self.number
+        return f"{self.number} (latest)" if self.is_latest else self.number
 
     def speaks(self, slug: str) -> bool:
         return any(language.slug == slug for language in self.languages)
@@ -155,7 +159,7 @@ def check_full_clone() -> None:
         )
 
 
-def stable_minor() -> tuple[int, int]:
+def latest_minor() -> tuple[int, int]:
     conf = (ROOT / "manual" / "conf.py").read_text(encoding="utf-8")
     minor = parse_minor(conf_version(conf))
     if minor is None:
@@ -163,7 +167,7 @@ def stable_minor() -> tuple[int, int]:
     return minor
 
 
-def find_old_versions(stable: tuple[int, int]) -> list[tuple[tuple[int, int], str]]:
+def find_old_versions(latest: tuple[int, int]) -> list[tuple[tuple[int, int], str]]:
     """Return (minor, tag) for each older minor version, newest first.
 
     Each minor version is built from its newest tag, by version and then by
@@ -184,12 +188,12 @@ def find_old_versions(stable: tuple[int, int]) -> list[tuple[tuple[int, int], st
         if version.is_prerelease:
             continue
         minor = minor_of(version)
-        if minor == stable or minor < oldest:
+        if minor == latest or minor < oldest:
             continue
-        if minor > stable:
+        if minor > latest:
             warn(
                 f"skipping {tag}: it is newer than the working tree, which is "
-                f"version {format_minor(stable)} in manual/conf.py."
+                f"version {format_minor(latest)} in manual/conf.py."
             )
             continue
         if not git_succeeds("cat-file", "-e", f"{tag}:manual/conf.py"):
@@ -273,14 +277,14 @@ def find_languages(source: Path) -> list[Language]:
 # -- Building -----------------------------------------------------------------
 
 
-def banner(version: ManualVersion, stable: ManualVersion) -> str:
+def banner(version: ManualVersion, latest: ManualVersion) -> str:
     return (
         f"This manual is for Umamo {version.number}, an older version.  "
-        f'<a href="{BANNER_TOKEN}">See the manual for Umamo {stable.number}</a>.'
+        f'<a href="{BANNER_TOKEN}">See the manual for Umamo {latest.number}</a>.'
     )
 
 
-def build(version: ManualVersion, language: Language, stable: ManualVersion) -> None:
+def build(version: ManualVersion, language: Language, latest: ManualVersion) -> None:
     out = OUT_DIR / language.slug / version.slug
     doctrees = WORK_DIR / "doctrees" / language.slug / version.slug
     command = [
@@ -289,17 +293,17 @@ def build(version: ManualVersion, language: Language, stable: ManualVersion) -> 
         "-D", f"language={language.code}",
         "-D", f"html_baseurl={SITE_URL}{language.slug}/{version.slug}/",
     ]
-    if not version.is_stable:
+    if not version.is_latest:
         command += [
             "-D", f"html_theme_options.source_branch={version.ref}",
-            "-D", f"html_theme_options.announcement={banner(version, stable)}",
+            "-D", f"html_theme_options.announcement={banner(version, latest)}",
         ]
-    if version.is_stable and language == ENGLISH:
+    if version.is_latest and language == ENGLISH:
         # The same strict build as `make check`: a warning stops the deploy.
         command += ["-W", "--keep-going", "-n"]
     command += [str(version.source / "manual"), str(out)]
 
-    origin = "the working tree" if version.is_stable else version.ref
+    origin = "the working tree" if version.is_latest else version.ref
     info(f"building {language.slug}/{version.slug}/ from {origin}")
     if subprocess.run(command, cwd=ROOT, check=False).returncode != 0:
         fail(f"the build of {language.slug}/{version.slug}/ failed.")
@@ -386,11 +390,11 @@ def replace_once(text: str, old: str, new: str, path: Path) -> str:
 
 
 def postprocess(
-    version: ManualVersion, language: Language, versions: list[ManualVersion], stable: ManualVersion
+    version: ManualVersion, language: Language, versions: list[ManualVersion], latest: ManualVersion
 ) -> None:
     folder = OUT_DIR / language.slug / version.slug
     (folder / ".buildinfo").unlink(missing_ok=True)
-    hide_edit_link = not version.is_stable or language != ENGLISH
+    hide_edit_link = not version.is_latest or language != ENGLISH
 
     for path in sorted(folder.rglob("*.html")):
         page = path.relative_to(folder).as_posix()
@@ -411,18 +415,19 @@ def postprocess(
         text = replace_once(
             text, SEARCH_FORM, menus(here, page, version, language, versions) + SEARCH_FORM, path
         )
-        if not version.is_stable:
-            stable_link = relative(here, address(stable, language, page))
-            text = replace_once(text, BANNER_TOKEN, html.escape(stable_link), path)
+        if not version.is_latest:
+            latest_link = relative(here, address(latest, language, page))
+            text = replace_once(text, BANNER_TOKEN, html.escape(latest_link), path)
 
         # Sphinx links each page to its own address.  A page that is also in
-        # stable, in the same language, points search engines there instead.
+        # the latest version, in the same language, points search engines
+        # there instead.
         found = CANONICAL.findall(text)
         if found != [SITE_URL + here]:
             fail(f"{path} has the canonical link(s) {found}, not {SITE_URL + here}.")
         canonical = SITE_URL + here
-        if not version.is_stable and page in stable.pages and stable.speaks(language.slug):
-            canonical = f"{SITE_URL}{language.slug}/{STABLE}/{page}"
+        if not version.is_latest and page in latest.pages and latest.speaks(language.slug):
+            canonical = f"{SITE_URL}{language.slug}/{LATEST}/{page}"
         text = CANONICAL.sub(f'<link rel="canonical" href="{canonical}">', text, count=1)
 
         path.write_text(text, encoding="utf-8")
@@ -441,7 +446,7 @@ def language_home(versions: list[ManualVersion], slug: str) -> str:
     return next(version.slug for version in versions if version.speaks(slug))
 
 
-def write_entry_pages(versions: list[ManualVersion], stable: ManualVersion) -> None:
+def write_entry_pages(versions: list[ManualVersion], latest: ManualVersion) -> None:
     base = urlsplit(SITE_URL).path or "/"
     slugs = list(dict.fromkeys(lang.slug for version in versions for lang in version.languages))
     languages = {lang.slug: lang for version in versions for lang in version.languages}
@@ -450,7 +455,7 @@ def write_entry_pages(versions: list[ManualVersion], stable: ManualVersion) -> N
     targets = {slug: f"{slug}/{language_home(versions, slug)}/" for slug in slugs}
     (OUT_DIR / "index.html").write_text(
         index.substitute(
-            canonical=f"{SITE_URL}{ENGLISH.slug}/{STABLE}/",
+            canonical=f"{SITE_URL}{ENGLISH.slug}/{LATEST}/",
             fallback=targets[ENGLISH.slug],
             targets=script_json(targets),
         ),
@@ -471,7 +476,8 @@ def write_entry_pages(versions: list[ManualVersion], stable: ManualVersion) -> N
 
     site = {
         "base": base,
-        "stableNumber": stable.number,
+        "latestNumber": latest.number,
+        "renamed": RENAMED_VERSIONS,
         "languages": slugs,
         "versions": [
             {
@@ -484,7 +490,7 @@ def write_entry_pages(versions: list[ManualVersion], stable: ManualVersion) -> N
     }
     not_found = Template((PUBLISH_DIR / "404.html").read_text(encoding="utf-8"))
     (OUT_DIR / "404.html").write_text(
-        not_found.substitute(site=script_json(site), home=f"{base}{ENGLISH.slug}/{STABLE}/"),
+        not_found.substitute(site=script_json(site), home=f"{base}{ENGLISH.slug}/{LATEST}/"),
         encoding="utf-8",
     )
 
@@ -498,7 +504,7 @@ def copy_assets() -> None:
 
 def summary(versions: list[ManualVersion]) -> None:
     for version in versions:
-        if version.is_stable:
+        if version.is_latest:
             commit = git("rev-parse", "--short", "HEAD").strip()
             origin = f"the working tree at {commit}"
             if git("status", "--porcelain").strip():
@@ -514,20 +520,20 @@ def summary(versions: list[ManualVersion]) -> None:
 
 def main() -> None:
     check_full_clone()
-    stable_number = stable_minor()
+    latest_number = latest_minor()
     for folder in (OUT_DIR, WORK_DIR):
         shutil.rmtree(folder, ignore_errors=True)
 
     versions = [
         ManualVersion(
-            slug=STABLE,
-            number=format_minor(stable_number),
+            slug=LATEST,
+            number=format_minor(latest_number),
             ref=None,
             source=ROOT,
             languages=find_languages(ROOT),
         )
     ]
-    for minor, tag in find_old_versions(stable_number):
+    for minor, tag in find_old_versions(latest_number):
         source = extract(tag)
         versions.append(
             ManualVersion(
@@ -538,17 +544,17 @@ def main() -> None:
                 languages=find_languages(source),
             )
         )
-    stable = versions[0]
+    latest = versions[0]
 
     for version in versions:
         for language in version.languages:
-            build(version, language, stable)
+            build(version, language, latest)
     for version in versions:
         version.pages = collect_pages(OUT_DIR / ENGLISH.slug / version.slug)
     for version in versions:
         for language in version.languages:
-            postprocess(version, language, versions, stable)
-    write_entry_pages(versions, stable)
+            postprocess(version, language, versions, latest)
+    write_entry_pages(versions, latest)
     copy_assets()
     summary(versions)
 

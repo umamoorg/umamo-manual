@@ -69,7 +69,7 @@ docs.umamo.org holds every version of the manual in every language with menus to
 
 	make site
 
-The result is in ``build/site``.  The current source is built as ``/en/stable/``, and each older version is built from its newest Git tag, such as ``/en/0.5/`` from the tag ``v0.5.0``.  A language is built once it has a translation.  This needs a full clone of the repository, because a shallow clone has no tags.  The English build of the current source is as strict as ``make check``.
+The result is in ``build/site``.  The current source is built as ``/en/latest/``, and each older version is built from its newest Git tag, such as ``/en/0.5/`` from the tag ``v0.5.0``.  A language is built once it has a translation.  This needs a full clone of the repository, because a shallow clone has no tags.  The English build of the current source is as strict as ``make check``.
 
 To look at the site, serve it with:
 

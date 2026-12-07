@@ -2,7 +2,7 @@
 # https://docs.umamo.org/.
 #
 # `make site` builds every version in every language (see
-# publish/build_site.py): master as /en/stable/, and each older version from its
+# publish/build_site.py): master as /en/latest/, and each older version from its
 # newest tag, such as /en/0.5/ from v0.5.0.  Its English build of master is as
 # strict as `make check`.
 #

@@ -3,7 +3,10 @@
      publish/build_site.py fills in the placeholders.  The script sends the
      reader on when it can tell where the page went:
 
-     * /<language>/<stable's number>/... goes to /<language>/stable/...
+     * /<language>/<number of the latest version>/... goes to
+       /<language>/latest/...
+     * a version folder that was renamed, such as /<language>/stable/..., goes
+       to the same page in its new folder
      * a version that lacks the language goes to the same version in English
      * a version that is no longer published goes to the newest version that
        has the page
@@ -32,6 +35,10 @@
 
 		var rest = path.slice(base.length);
 		var parts = rest.split("/");
+
+		function renamed(slug) {
+			return Object.prototype.hasOwnProperty.call(site.renamed, slug) ? site.renamed[slug] : null;
+		}
 
 		function find(slug) {
 			for (var i = 0; i < site.versions.length; i++) {
@@ -91,8 +98,12 @@
 				var slug = parts[1] || "";
 				var page = parts.slice(2).join("/");
 
-				if (slug === site.stableNumber) {
-					return first + "/stable/" + page;
+				if (slug === site.latestNumber) {
+					return first + "/latest/" + page;
+				}
+
+				if (renamed(slug)) {
+					return first + "/" + renamed(slug) + "/" + page;
 				}
 
 				var version = find(slug);
@@ -109,8 +120,12 @@
 				return newest(first, page, site.versions);
 			}
 
-			if (first === site.stableNumber) {
-				return "en/stable/" + parts.slice(1).join("/");
+			if (first === site.latestNumber) {
+				return "en/latest/" + parts.slice(1).join("/");
+			}
+
+			if (renamed(first)) {
+				return "en/" + renamed(first) + "/" + parts.slice(1).join("/");
 			}
 
 			if (find(first)) {

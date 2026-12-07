@@ -97,7 +97,7 @@ To see your translation, build the manual in that language:
 
 Sphinx compiles the ``.po`` files when it builds.  Only the ``.po`` files belong in the repository.  The ``.pot`` templates and the compiled ``.mo`` files are made by the build, and Git ignores them.
 
-Once your translation is merged, it is published at ``docs.umamo.org/<language>/stable/``, such as ``/fr/stable/`` for French, and the language menu of each page lists it.  A language is published as soon as one of its strings is translated.  Anything not translated yet is shown in English.
+Once your translation is merged, it is published at ``docs.umamo.org/<language>/latest/``, such as ``/fr/latest/`` for French, and the language menu of each page lists it.  A language is published as soon as one of its strings is translated.  Anything not translated yet is shown in English.
 
 .. seealso::
 
