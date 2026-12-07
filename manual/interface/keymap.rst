@@ -15,7 +15,7 @@ A binding connects a **shortcut** to a **command**.  A shortcut is a key and the
 * **Shortcuts act where the pointer is.**  See `Context`_.
 * **A text field ignores shortcuts.**  When typing into a text field, such as the search box of the Outliner, the vast majority of shortcuts will be ignored.
 
-The shortcut of a command is shown at the right end of its menu row, in the command palette, and in the hints on the status bar.
+The first shortcut of a command is shown at the right end of its menu row, in the command palette, and in the hints on the status bar.
 
 Presets
 =======
@@ -25,7 +25,7 @@ A preset is a complete keymap to start from.  Choose one in Quick Setup or in th
 Default
 -------
 
-A compact set, similar to Blender.  Tools have a key of their own: :kbd:`G` grabs, :kbd:`R` rotates, :kbd:`S` scales, :kbd:`Tab` toggles Edit Mode, and :kbd:`Ctrl-Tab` toggles Pose Mode.  :kbd:`A` selects all, :kbd:`H` hides, and :kbd:`1`, :kbd:`2`, and :kbd:`3` change the select mode.  The command palette is on :kbd:`Ctrl-P` and :kbd:`Space`, and zooming is on :kbd:`Ctrl-Equals` and :kbd:`Ctrl-Minus`.
+A compact set, similar to Blender.  Tools have a key of their own: :kbd:`G` grabs, :kbd:`R` rotates, :kbd:`S` scales, :kbd:`Tab` toggles Edit Mode, and :kbd:`Ctrl-Tab` toggles Pose Mode.  :kbd:`A` selects all, :kbd:`H` hides, :kbd:`Shift-H` hides everything that is not selected, :kbd:`Alt-H` unhides everything, and :kbd:`1`, :kbd:`2`, and :kbd:`3` change the select mode.  The command palette is on :kbd:`Ctrl-P` and :kbd:`Space`, and zooming is on :kbd:`Ctrl-Equals` and :kbd:`Ctrl-Minus`.
 
 This manual describes the default preset.  :doc:`/appendices/default_shortcuts` lists every binding of the three.
 
@@ -64,6 +64,10 @@ The three differ like this:
 	  - :kbd:`G`, :kbd:`R`, :kbd:`S`
 	  - —
 	  - :kbd:`G`, :kbd:`R`, :kbd:`S`
+	* - Hide Unselected, Unhide All
+	  - :kbd:`Shift-H`, :kbd:`Alt-H`
+	  - —
+	  - :kbd:`Shift-H`, :kbd:`Alt-H`
 	* - Fit View
 	  - :kbd:`Ctrl-0`
 	  - :kbd:`Ctrl-0`
@@ -77,16 +81,32 @@ The three differ like this:
 	  - :kbd:`Ctrl-Equals`, :kbd:`Ctrl-Minus`
 	  - :kbd:`Equals`, :kbd:`Minus`
 
-Editing Bindings
-================
+Editing Shortcuts
+=================
 
-:guilabel:`Keybindings` in Settings lists every command that has a name, with its shortcut at the right.
+:guilabel:`Keybindings` in Settings lists every command that a shortcut can run.  The :guilabel:`Preset`, the :guilabel:`Reset to Preset` button and a search field are anchored to the top of the window when scrolling.  Under the top area are commands grouped into cards by category and that can have their section cards folded by clicking on its title.  Every command can have multiple bindings so some will have multiple rows for each of its shortcuts.  Any commands without a bound shortcut will read :guilabel:`Unbound`.
 
-.. figure:: /images/interface/keybind_window.png
+.. figure:: /images/interface/keybind_window.webp
 
 	The Keybindings category of Settings.
 
-To change a shortcut:
+The categories are :guilabel:`File`, :guilabel:`Artwork`, :guilabel:`Edit`, :guilabel:`Modes`, :guilabel:`Select`, :guilabel:`Transform`, :guilabel:`Snap`, :guilabel:`Mesh`, :guilabel:`Deformers`, :guilabel:`Keyforms`, :guilabel:`Relations`, :guilabel:`Object`, :guilabel:`UV`, :guilabel:`View`, :guilabel:`Overlays`, :guilabel:`Workspace`, :guilabel:`Help`, and :guilabel:`Other`.
+
+Finding a Command
+-----------------
+
+To search the list to the command type in the search field, which reads ``Search by name or shortcut…``, to show only the commands whose name or shortcut matches.  Note, if the search matches a category then the entire section card remain visible.
+
+To search by shortcut input click on the keyboard icon that rests on the right side of the search field.  The search field will light up in purple waiting for input.  Press the shortcut combination to filter by it.
+
+If there are no matches there will be a message explaining why:
+
+* ``No matching commands`` - No name or shortcut matches what you typed.
+* ``Nothing is bound to Ctrl+K.`` - The shortcut that you pressed is not bound.
+* ``Ctrl+K runs a built-in command that is not listed here.`` - The shortcut that you pressed runs a command that cannot be rebound.
+
+Changing a Shortcut
+-------------------
 
 #. Click the shortcut of the command.  It reads ``Press a shortcut…``.
 #. Press the keys you want.
@@ -94,14 +114,32 @@ To change a shortcut:
 
 Press :kbd:`Escape` on its own to give up without a change.  A modifier key on its own is not a shortcut, so Umamo waits for the key that goes with it.
 
-The small button at the right of a row clears the shortcut, and it reads :guilabel:`Unbound` afterwards.  The row shows one shortcut for a command, the first it has.  Changing it replaces that one, and a command's other shortcuts stay.
+For a command that reads :guilabel:`Unbound`, click :guilabel:`Unbound` and press the keys.
+
+Several Shortcuts for One Command
+---------------------------------
+
+A command can have as many shortcuts as you like.  Each bound shortcut has a row of its own under the command with these buttons beside it:
+
+* :guilabel:`Remove Shortcut` - Removes that shortcut.
+* :guilabel:`Add Shortcut` - On the first row of a command.  A new row will appear waiting for a shortcut to be pressed.
+* :guilabel:`Move Up` - On every row after the first.  Moves that shortcut one place earlier.
+
+The row order matters for what shortcut is displayed in the menus, command palette, and status bar.  They show the first shortcut assigned to a command so you should move the one you want to see to the top of the list.
+
+.. figure:: /images/interface/keybind_shortcuts.webp
+
+	A command with two shortcuts.
+
+Resetting
+---------
 
 :guilabel:`Reset to Preset` removes every change you made and goes back to the preset as it comes.  It keeps the preset you chose.
 
 Where Overrides Are Stored
 ==========================
 
-The preset is saved in your settings file as ``input.keybinding.preset``, and your changes as ``input.keybinding.overrides``.  Overrides are a list of shortcuts, each with the command it runs.  A shortcut with an empty command is unbound: it hides a shortcut of the preset.
+The preset is saved in your settings file as ``input.keybinding.preset``, and your changes as ``input.keybinding.overrides``.  Overrides are a list of commands, each with its shortcuts in order.  The list of a command replaces every shortcut that the preset gives it.  A command with an empty list is unbound and a command that is not listed follows the preset.
 
 .. code-block:: json
 
@@ -110,8 +148,8 @@ The preset is saved in your settings file as ``input.keybinding.preset``, and yo
 			"keybinding": {
 				"preset": "default",
 				"overrides": {
-					"primary+shift+KeyS": "file.saveAs",
-					"Tab": ""
+					"file.saveAs": ["primary+shift+KeyS", "F12"],
+					"mode.toggleEdit": []
 				}
 			}
 		}
@@ -125,7 +163,7 @@ Keys That Cannot Be Rebound
 There are some keymap conventions that are global operating system conventions and can not be rebound.  There are also some keys that are hard coded for now, but intend to be rebindable in the future.
 
 * :kbd:`Escape` and :kbd:`Enter` answer dialogs, cancel and confirm a transform in progress, and close menus and windows.  Default operating system conventions.  See :doc:`/interface/window_system`.
-* :kbd:`X` and :kbd:`Z` lock the axis during a grab or a scale.  These and others like them will be rebindable in the future.
+* :kbd:`X` and :kbd:`Z` lock the axis during a grab or a scale.  During a rotate in Pose Mode they choose the axis to rotate about in depth, and :kbd:`T` changes the surface.  These and others like them will be rebindable in the future.  See :doc:`/rigging/depth_rotation`.
 * :kbd:`1` to :kbd:`8` pick from an open pie menu.  See :doc:`/interface/pie_menus`.
 * Every key goes to a shortcut that is being captured, to a text field that is being typed in, and to an open menu.
 
