@@ -14,7 +14,7 @@ The overlay controls are at the end of the header of a 2D Viewport or UV Editor:
 
 Hover over an entry in the list for a description.
 
-.. figure:: /images/areas/viewport_overlays.png
+.. figure:: /images/areas/viewport_overlays.webp
 
 	The Viewport Overlays list.
 
@@ -62,7 +62,7 @@ Tints the selected drawables, with a different tint for the active one.  The col
 Deformers
 ---------
 
-Shows the lattice of every warp deformer and makes them selectable in the viewport.  The lattices of selected deformers are always shown.  Off by default.
+Shows the lattice of every warp deformer and makes them selectable in the viewport.  The lattices of selected deformers are always shown.  The lattice of a deformer that is hidden in the Outliner is not drawn.  Off by default.
 
 :guilabel:`Opacity` sets how strongly the lattices are drawn.  At 0 they are not drawn and cannot be selected.
 
@@ -81,6 +81,24 @@ Cull Hidden
 
 Hides the parts of the wireframe that are covered by drawables in front of them.  The mesh being edited is never culled.  On by default.
 
+Lattice
+=======
+
+Only in the 2D Viewport.  These are for a warp lattice whose points have depth which are set by the Depth Rotation or To Shape commands.  See :doc:`/rigging/depth_rotation`.
+
+Dim Back-Facing
+---------------
+
+Dims the cells of a warp lattice that face away from you.  On by default.
+
+:guilabel:`Back-Facing Opacity` sets how strongly the back sides are drawn.  The default is 0.3.  At 0 they are hidden and cannot be selected.
+
+.. video:: /images/shared/depth_rotation.mp4
+	:caption: The back of a lattice, dimmed.
+	:autoplay:
+	:loop:
+	:muted:
+
 Toggle Commands
 ===============
 
@@ -95,6 +113,7 @@ Each overlay also has a command in the command palette that toggles it for the a
 * :guilabel:`Toggle Deformers Overlay`
 * :guilabel:`Toggle Wireframe Overlay`
 * :guilabel:`Toggle Wireframe Cull Hidden`
+* :guilabel:`Toggle Dim Back-Facing`
 
 Application Defaults and Colors
 ===============================
@@ -106,7 +125,7 @@ The overlay colors are set in the :guilabel:`Colors` category.  See :doc:`/inter
 UV Editor Differences
 =====================
 
-The UV Editor does not have :guilabel:`X/Z Axis`, :guilabel:`Selection Tint`, :guilabel:`Deformers`, :guilabel:`Wireframe`, or :guilabel:`Cull Hidden`.  Its grid is in texels and the :guilabel:`Opacity` field under :guilabel:`Geometry` applies to the outlines of the islands.  See :doc:`/areas/uv_editor/index`.
+The UV Editor does not have :guilabel:`X/Z Axis`, :guilabel:`Selection Tint`, :guilabel:`Deformers`, :guilabel:`Wireframe`, :guilabel:`Cull Hidden`, or :guilabel:`Dim Back-Facing`.  Its grid is in texels and the :guilabel:`Opacity` field under :guilabel:`Geometry` applies to the outlines of the islands.  See :doc:`/areas/uv_editor/index`.
 
 .. seealso::
 
@@ -114,3 +133,4 @@ The UV Editor does not have :guilabel:`X/Z Axis`, :guilabel:`Selection Tint`, :g
 	* :doc:`/areas/uv_editor/index`
 	* :doc:`/interface/settings`
 	* :doc:`/modelling/snapping`
+	* :doc:`/rigging/depth_rotation`

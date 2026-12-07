@@ -28,7 +28,7 @@ Interface Terms
 		The sections that float at the right edge of the 2D Viewport and the UV Editor, in the tabs :guilabel:`Item`, :guilabel:`Tool`, and :guilabel:`View`.  See :doc:`/areas/viewport_2d/sidebar`.
 
 	HUD
-		The small readouts drawn over a viewport: the name of the active object, the zoom, and a badge while a transform is in progress.  See :doc:`/areas/viewport_2d/index`.
+		The small readouts drawn over a viewport: the name of the active object, the zoom, a badge while a transform is in progress, and the depth inset during a depth rotation.  See :doc:`/areas/viewport_2d/index`.
 
 	Operation Strip
 		The small strip that opens at the corner of a viewport after an operation, with the values of that operation.  Changing one runs the operation again from where it started.  :kbd:`F9` brings it back.  Blender's Adjust Last Operation panel is the same idea.  See :doc:`/interface/operation_strip`.
@@ -43,7 +43,7 @@ Interface Terms
 		A key together with the modifier keys that are held with it, such as :kbd:`Ctrl-Shift-S`.  The primary modifier is :kbd:`Ctrl` on Windows and Linux and :kbd:`Cmd` on macOS.  See :doc:`/interface/keymap`.
 
 	Keymap
-		The list of which shortcut runs which command.  Umamo has three presets, Default, Cubism, and Blender, and your own changes are laid over whichever you choose.  See :doc:`/interface/keymap` and :doc:`/appendices/default_shortcuts`.
+		The list of which shortcut runs which command.  A command can have more than one shortcut.  Umamo has three presets, Default, Cubism, and Blender, and your own changes are laid over whichever you choose.  See :doc:`/interface/keymap` and :doc:`/appendices/default_shortcuts`.
 
 	Pie Menu
 		A round menu that opens around the pointer when you press its shortcut, so that each choice is a short flick away.  The number keys :kbd:`1` to :kbd:`8` pick a slice.  See :doc:`/interface/pie_menus`.
@@ -73,7 +73,7 @@ Interface Terms
 		Moving the elements near the selection by a little, in proportion to how close they are.  The falloff curve and the size set how far and how.  See :doc:`/modelling/proportional_editing`.
 
 	Snap
-		A command that puts the selection or the cursor at an exact place, such as the grid or the cursor, once, at the moment that you run it.  Umamo has no magnet that holds a drag to a target.  See :doc:`/modelling/snapping`.
+		A command that puts the selection or the cursor at an exact place, such as the grid or the cursor, once, at the moment that you run it.  Umamo has no magnet that holds a transform to a target.  See :doc:`/modelling/snapping`.
 
 	2D Cursor
 		A point on the canvas that the snaps move things to and from, and that can be the pivot.  Blender calls it the 3D cursor.  See :doc:`/modelling/snapping`.
@@ -151,6 +151,16 @@ Rigging Terms
 	Parameter
 		A control with a name and a range, whose value moves the model through its keys.  Cubism uses the same word.  See :doc:`/rigging/parameters` and :doc:`/areas/parameters`.
 
+	Repeat
+	Repeating Parameter
+		A parameter whose value wraps round at the ends of its range, for motion that goes round.  The Parameters area shows it as a dial by default.  See :doc:`/rigging/parameters`.
+
+	Dial
+		The round control of a parameter in the Parameters area, with the ends of the range meeting at the top.  See :doc:`/areas/parameters`.
+
+	Note
+		A line of text of your own on a parameter.  A CMO3 keeps it as the description of the parameter.  See :doc:`/rigging/parameters`.
+
 	Parameter Group
 		A folder in the Parameters area that holds parameters.  It only organizes them.  See :doc:`/rigging/parameters`.
 
@@ -202,6 +212,15 @@ Rigging Terms
 	Lattice
 		The grid of control points of a warp deformer.  A lattice of N rows and M columns has (N + 1) by (M + 1) points.  See :doc:`/rigging/deformers`.
 
+	Lattice Depth
+		How far behind the art plane a point of a lattice is, in pixels.  It is keyed with the lattice, and only an UMA file stores it.  See :doc:`/rigging/depth_rotation`.
+
+	Depth Rotation
+		A rotation of lattice points in Pose Mode about the X or the Z axis, which moves them in depth.  See :doc:`/rigging/depth_rotation`.
+
+	To Shape
+		The commands that wrap lattice points round a cylinder or a sphere in Pose Mode.  See :doc:`/rigging/depth_rotation`.
+
 	Deformer Chain
 		The tree of deformers, in which a drawable or a deformer has one parent deformer.  It sets how things move, and the :term:`Organization Tree` sets how they stack.  See :doc:`/rigging/deformers`.
 
@@ -210,9 +229,6 @@ Rigging Terms
 
 	Parameter Template
 		The set of parameters that a puppet starts with when its first artwork is imported.  The Humanoid template has 39.  See :doc:`/rigging/parameters`.
-
-	Parameter Repeat
-		A Cubism 5.3 flag that makes a parameter wrap around at its ends.  Umamo keeps it and cannot set or play it.  See :doc:`/rigging/parameters`.
 
 	Glue
 		A weld between the vertices of two drawables along a seam, with an intensity that can be keyed.  Umamo plays imported glue and cannot create it.  See :doc:`/rigging/glue`.

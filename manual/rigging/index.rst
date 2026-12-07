@@ -11,6 +11,7 @@ Rigging is the work of making a model move.  It adds parameters to control the m
 	parameters
 	keyforms
 	posing_warps
+	depth_rotation
 	blend_shapes
 	glue
 	physics
@@ -43,7 +44,7 @@ Umamo can open and play a rig that was made in the Cubism Editor, and it can cre
 	  - Created in Umamo
 	  - Kept from an import
 	* - Parameters and their groups
-	  - Yes.  They can be added, renamed, linked, grouped, reordered, and deleted, and their ranges can be set.
+	  - Yes.  They can be added, renamed, linked, grouped, reordered, and deleted.  Their ranges can be set, they can be made to repeat, and each can hold a note.
 	  - Yes
 	* - Warp deformers
 	  - Yes.  They can be created, shaped, resized, moved, nested, duplicated, and deleted.
@@ -52,7 +53,7 @@ Umamo can open and play a rig that was made in the Cubism Editor, and it can cre
 	  - No.  The base angle, opacity, colors, and flips can be edited.
 	  - Yes
 	* - Keys of a warp's lattice
-	  - Yes, in Pose Mode.
+	  - Yes, in Pose Mode.  The lattice can also be turned in depth and wrapped round a cylinder or a sphere.
 	  - Yes
 	* - Keys of opacity, colors, and draw order
 	  - Yes

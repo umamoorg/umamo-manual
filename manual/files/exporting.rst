@@ -35,7 +35,7 @@ Some things are the same for every export:
 
 * An export is not a save.  The puppet is not marked as saved, its title does not change, and the UMA file is not touched.
 * The file picker suggests the name of the puppet's UMA file without its extension.  If there is none, it suggests the name of the file that the puppet came from, or ``Untitled``.  The picker adds the extension.
-* The status bar shows ``Exporting puppet…`` or ``Exporting image…`` while the file is written, and ``Exported`` with the name of the file when it is done.  You can keep working in the meantime.
+* The status bar shows ``Exporting name…`` with a progress bar while a CMO3 or a MOC3 is written, or ``Exporting image…`` for an image, and ``Exported`` with the name of the file when it is done.  You can keep working in the meantime.
 * Only one model export runs at a time.  Starting another CMO3 or MOC3 export shows the notice ``An export is already in progress.``  Anything that replaces the open puppet or quits Umamo, such as New and Open, waits for a running model export to finish and shows ``Waiting on export to finish…`` in the status bar.
 * A CMO3 and an image are written to a temporary file first and moved into place when they are complete, so a failed export leaves the old file as it was.  The files of a MOC3 are written straight into place.
 * The native file picker asks before it replaces the file that you picked.  A MOC3 export also writes other files beside it and has a warning of its own for those.  See `Overwrite Warning`_.

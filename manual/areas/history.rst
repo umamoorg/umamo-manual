@@ -77,9 +77,9 @@ The label of a step is the name of its operation, the same name that the operati
 	* - Drawables
 	  - Toggle Drawable Visibility, Rename Drawable, Toggle Drawable Selectability, Move Drawable, Delete Drawable, Duplicate Drawable, Set Blend Mode, Set Alpha Mode, Toggle Back-Face Culling, Toggle Invert Mask, Set Parent Deformer, Set Masks, Set Multiply Color, Set Screen Color, Set Opacity, Set Draw Order
 	* - Deformers
-	  - Rename Deformer, Toggle Deformer Selectability, Move Deformer, Delete Deformer, Create Warp Deformer, Set Deformer Opacity, Set Deformer Multiply Color, Set Deformer Screen Color, Set Flip X, Set Flip Y, Set Part, Set Base Angle, Toggle Bilinear Warp
+	  - Toggle Deformer Visibility, Rename Deformer, Toggle Deformer Selectability, Move Deformer, Delete Deformer, Create Warp Deformer, Set Deformer Opacity, Set Deformer Multiply Color, Set Deformer Screen Color, Set Flip X, Set Flip Y, Set Part, Set Base Angle, Toggle Bilinear Warp
 	* - Parameters
-	  - Adjust Parameter, Edit Parameter Range, Link Parameters, Unlink Parameters, Move Parameter, Add Parameter, Rename Parameter, Delete Parameter, Create Group, Rename Group, Delete Group
+	  - Adjust Parameter, Edit Parameter Range, Toggle Parameter Repeat, Edit Parameter Note, Link Parameters, Unlink Parameters, Move Parameter, Add Parameter, Rename Parameter, Delete Parameter, Create Group, Rename Group, Delete Group
 	* - Keys
 	  - Insert Key, Move Key, Remove Key
 	* - Mesh editing
@@ -87,9 +87,9 @@ The label of a step is the name of its operation, the same name that the operati
 	* - Lattices
 	  - Move Lattice Points, Scale Lattice Points, Rotate Lattice Points, Slide Lattice Point, Lattice Resolution, Subdivide Lattice
 	* - Pose Mode
-	  - Pose: Move Lattice Points, Pose: Scale Lattice Points, Pose: Rotate Lattice Points, Pose: Slide Lattice Point, Clear Pose Edits
+	  - Pose: Move Lattice Points, Pose: Scale Lattice Points, Pose: Rotate Lattice Points, Pose: Slide Lattice Point, Pose: Lattice Points to Shape, Clear Pose Edits
 	* - Objects
-	  - Move Objects, Scale Objects, Rotate Objects, Duplicate Objects
+	  - Move Objects, Scale Objects, Rotate Objects, Duplicate Objects, Hide Unselected, Unhide All, Copy Relation to Selected
 	* - UVs
 	  - Move UVs, Scale UVs, Rotate UVs, Mirror UVs
 	* - The puppet

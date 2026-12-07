@@ -7,12 +7,12 @@ The sidebar is a set of sections at the right edge of a 2D Viewport or UV Editor
 Opening and Resizing
 ====================
 
-The sidebar is closed by default.
+The sidebar is open by default.
 
 * Click the **pull tab** at the top of the right edge of the area or press :kbd:`N` to open and close it.
 * Drag the **inner edge** to resize it between 160 and 480 pixels.  Dragging it narrower than the minimum closes it.
 
-The open state, width, current tab, and folded sections are saved per area into the puppet file.  :guilabel:`Show Sidebar by Default` in Settings sets whether new areas show it.  See :doc:`/interface/settings`.
+The open state, width, current tab, and folded sections are saved per area into the puppet file.  :guilabel:`Sidebar`, under :guilabel:`Show by Default` in Settings, sets whether new areas show it.  See :doc:`/interface/settings`.
 
 .. figure:: /images/areas/viewport_sidebar.png
 
@@ -29,7 +29,7 @@ Item Tab
 The :guilabel:`Transform` section shows values for the selection:
 
 * **Object Mode** - The position and size of the active object.  These are the same fields as in the Properties area.  See :doc:`/areas/properties/object_tab`.
-* **Edit Mode** and **Pose Mode** - The X and Z position of the selected vertex or lattice point, or the median of several.  Positions are in pixels from the world axes.  Typing a value moves the selection.
+* **Edit Mode** and **Pose Mode** - The X and Z position of the selected vertex or lattice point, or the median of several.  Positions are in pixels from the world axes.  Typing a value moves the selection.  For lattice points there is also a :guilabel:`Depth` field: how far behind the art the points are, in pixels, or the mean of several.  A negative depth is in front of the art.  See :doc:`/rigging/depth_rotation`.
 
 Tool Tab
 --------

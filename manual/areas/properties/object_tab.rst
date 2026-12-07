@@ -100,7 +100,25 @@ The field is a search box.  Click it, type part of a name, and use :kbd:`Up` and
 * The **x** at the end of the field clears the relation.
 * The **dropper** beside it picks the item from the screen.  Click it, and then click the item you want.  A label near the pointer names what a click would take, such as ``Deformer: Body Warp``.
 
-A **part** can be taken from a drawable in the 2D Viewport, which gives the part that holds it, or from a row of the Outliner.  A **deformer** is taken from a row of the Outliner.  A pick can take an item that cannot be selected in the viewport.  :kbd:`Escape` or a right-click ends the pick without taking anything.  While a pick is on, a click on something that the field does not accept is ignored and the selection stays as it is, so the Properties area does not change under you.
+A **part** can be taken from a drawable in a 2D Viewport, which gives the part that holds it, or from a row of the Outliner.  A **deformer** can be taken from its lattice in a 2D Viewport, from a drawable, which gives the deformer that the drawable is attached to, or from a row of the Outliner.  A pick can take an item that cannot be selected in the viewport.  :kbd:`Escape`, a right-click, or any other command ends the pick without taking anything.  While a pick is on, a click on something that the field does not accept is ignored and the selection stays as it is, so the Properties area does not change under you.
+
+Relation Context Menu
+---------------------
+
+Right-click a relation field to open its menu.  For :guilabel:`Parent Part` and :guilabel:`Parent Deformer` it has:
+
+* :guilabel:`Select` - Selects the object that the field names.  The Properties area follows the selection to it, and the Outliner shows its row.
+* :guilabel:`Clear` - Clears the relation, as the **x** does.
+* :guilabel:`Pick` - Starts a pick, as the dropper does.
+* :guilabel:`Copy to Selected` - Gives the other selected objects the same relation.  From an empty field it clears theirs.  An object that cannot take the relation is skipped, and a notice says how many were.
+
+A row of the :guilabel:`Masked By` list has :guilabel:`Select`, :guilabel:`Remove`, which takes the row off the list, and :guilabel:`Copy to Selected`, which adds the same mask to the other selected objects.  See :doc:`/areas/properties/data_tab`.
+
+Under these are the usual entries of a text field, where :guilabel:`Copy` copies the name in the field.  The relation entries are only in this menu.  They are not in the command palette and cannot be assigned a shortcut.
+
+.. figure:: /images/areas/properties_relation_menu.png
+
+	The context menu of a relation field.
 
 Edit-Mode Behavior
 ==================

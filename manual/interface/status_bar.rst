@@ -29,6 +29,8 @@ While a transform is in progress, such as a grab, the hints are replaced by the 
 
 ``LMB / Enter: Confirm | RMB / Esc: Cancel``
 
+A rotate in Pose Mode adds ``X / Z: Rotate in Depth`` and ``T: Surface``, and ``Ctrl+Wheel: Depth`` once an axis is chosen.  See :doc:`/rigging/depth_rotation`.
+
 Selected Item
 =============
 
@@ -57,11 +59,11 @@ The notices are listed in :doc:`/troubleshooting/common_messages`.
 Progress
 ========
 
-A task that takes a while shows in the middle of the bar, while it runs: opening a puppet file, adding artwork, reloading artwork, meshing the art, generating meshes, and packing the atlas.  The bar shows the name of the task, such as ``Opening name…``, a small progress bar, and a count such as ``3 / 12`` when the task knows how many steps it has.  When it does not, the bar just shows that work is going on.
+A task that takes a while shows in the middle of the bar, while it runs: opening a puppet file, adding artwork, reloading artwork, meshing the art, generating meshes, packing the atlas, and exporting a CMO3 or a MOC3.  The bar shows the name of the task, such as ``Opening name…`` or ``Exporting name…``, a small progress bar, and a count such as ``3 / 12`` when the task knows how many steps it has.  When it does not, the bar just shows that work is going on.
 
 When more than one task runs, the bar shows the newest and then ``+1 more``.  A task outranks a notice, so a notice that arrives while one runs waits, and is shown in full once the task is done.
 
-You can keep working while a task runs.  The window does not freeze.  Some commands wait for a task to end instead of starting, and tell you so in a notice.  See :doc:`/files/uma`.
+You can keep working while a task runs.  The window does not freeze.  While a file is being opened, saved, imported, or exported the pointer turns onto an hourglass to show that Umamo is busy.  Some commands wait for a task to end instead of starting and tell you so in a notice.  See :doc:`/files/uma`.
 
 Modal Dialogs and Alerts
 ========================

@@ -72,7 +72,7 @@ The :guilabel:`Show source artwork` setting of the puppet is separate.  It decid
 Pinned Selections That No Longer Exist
 ======================================
 
-If the chosen page no longer exists, such as after a repack that needed fewer pages, the area falls back to :guilabel:`Follow Selection`.  The choice is kept and is used again if the page comes back.
+If the chosen page no longer exists, such as after a repack that needed fewer pages, the area falls back to :guilabel:`Follow Selection`.  The choice is remembered and is used again if the page comes back.
 
 :guilabel:`Source Layer` falls back to the page when the drawable has no layer and to :guilabel:`Follow Selection` when the puppet has no source artwork.
 

@@ -158,7 +158,7 @@ A field that cannot be edited now, such as a position in Pose Mode, is dimmed an
 Relations and Lists of Relations
 --------------------------------
 
-A field that binds the item to another one, such as :guilabel:`Parent Deformer`, is a search box: click it, type part of a name, and press :kbd:`Enter` to take the match that is highlighted.  The arrow keys move the highlight.  It has a button that clears the relation, and a dropper that picks the item from the viewport or the Outliner.  See :doc:`/areas/properties/object_tab`.
+A field that binds the item to another one, such as :guilabel:`Parent Deformer`, is a search box: click it, type part of a name, and press :kbd:`Enter` to take the match that is highlighted.  The arrow keys move the highlight.  It has a button that clears the relation, and a dropper that picks the item from a 2D Viewport or the Outliner.  Its context menu can select what it names and copy the relation to the other selected objects.  See :doc:`/areas/properties/object_tab`.
 
 Runtime Target Gating
 =====================

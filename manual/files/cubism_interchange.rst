@@ -52,7 +52,7 @@ Import CMO3
 
 What comes in:
 
-* The parameters, with their groups, their order in the Parameters area, and their linked pairs.
+* The parameters, with their groups, their order in the Parameters area, and their linked pairs.  A parameter that repeats comes in as repeating and its description comes in as its note.  See :doc:`/rigging/parameters`.
 * The parts, the warp and rotation deformers, and the drawables with their meshes, keyforms, masks, and draw order.
 * Blend shapes and glue.
 * The canvas and the texture atlas, as the file stored them.
@@ -151,6 +151,8 @@ Changing format or session loses anything that the new format or session does no
 * **MOC3 to CMO3.**  The CMO3 has no original layers, only slices of the atlas pages, and names come from the ``.cdi3.json`` file.
 * **CMO3 to MOC3.**  A MOC3 has no layers and no editor settings.  Hidden objects and guide parts are left out unless you turn them on.  A feature newer than the Runtime Target is stripped.  A MOC3 stores one keyform grid for each object, so a channel keyed over a narrower span is written as a constant.  An ID longer than 64 bytes is shortened, and a mesh with more than 65,536 vertices is left out.
 * **Anything to CMO3.**  Some edits cannot be stored in a CMO3, such as a fractional draw order or a fractional canvas size.
+* **Lattice depth.**  Neither a CMO3 nor a MOC3 holds the depth of lattice points.  The lattice is written as it is seen from the front and it is flat when the file is imported again.  See :doc:`/rigging/depth_rotation`.
+* **Parameter notes.**  A CMO3 keeps the note of a parameter as its description.  A MOC3 has no place for it.
 
 Each of these is listed in the export report when it happens.  Read it before you rely on the file.
 

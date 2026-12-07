@@ -210,10 +210,10 @@ These are in the :guilabel:`Import` category of :menuselection:`Edit --> Setting
 :guilabel:`Watched Artwork Files`
 	Whether a changed file is reloaded automatically, only reported, or left alone.  See :doc:`/artwork/source_watcher`.
 
-:guilabel:`When deleting art in the sources, also mark the layer as ignored`
+:guilabel:`Also Mark Layer as Ignored`, under :guilabel:`Deleting Art`
 	Stops deleted art from coming back on the next reload.
 
-:guilabel:`In the Sources area, measure layer positions from the world axes`
+:guilabel:`Measure From World Axes`, under :guilabel:`Layer Positions`
 	Shows layer positions relative to the world axes, such as ``512 × 640 at 12.5 x, 30.0 z``.
 
 .. seealso::

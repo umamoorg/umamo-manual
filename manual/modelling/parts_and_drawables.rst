@@ -82,16 +82,16 @@ A deformation can fold part of a mesh over so that its back faces the viewer.  B
 Parent Deformer
 ---------------
 
-The deformer that moves the drawable.  Set it with the :guilabel:`Parent Deformer` field of the Object tab, by searching for a name or by picking the deformer in the Outliner.  :guilabel:`Create Warp Deformer` wraps the selection in a new deformer instead.  A drawable cannot be dragged onto a deformer in the Outliner.
+The deformer that moves the drawable.  Set it with the :guilabel:`Parent Deformer` field of the Object tab, by searching for a name or by picking the deformer in a 2D Viewport or the Outliner.  :guilabel:`Create Warp Deformer` wraps the selection in a new deformer instead.  A drawable cannot be dragged onto a deformer in the Outliner.
 
 When the parent deformer is changed, the drawable keeps its rest position because :guilabel:`Keep in Place` in the operation strip is on by default.  Turn it off and the drawable keeps its values and follows the new parent.  See :doc:`/areas/outliner` and :doc:`/rigging/deformers`.
 
 Visibility and Selectability
 ============================
 
-Each part and drawable can be shown or hidden, and each object can be made unselectable in the viewport.  Both are set with the **eye** and **pointer** columns of the Outliner.  See :doc:`/areas/outliner`.
+Each part, drawable, and deformer can be shown or hidden, and each object can be made unselectable in the viewport.  Both are set with the **eye** and **pointer** columns of the Outliner.  See :doc:`/areas/outliner`.
 
-Hiding a part hides everything inside it regardless of their own visibility.  Hiding a drawable hides only that drawable.  Visibility is only a display setting: a hidden drawable is still part of the model and still moves with its deformers.  Deformers cannot be hidden.
+Hiding a part hides everything inside it regardless of their own visibility.  Hiding a drawable hides only that drawable.  Visibility is only a display setting: a hidden drawable is still part of the model and still moves with its deformers.  Hiding a deformer hides its lattice only.  See :doc:`/rigging/deformers`.
 
 An object that is not selectable is skipped when clicking and box selecting in the viewport.  It can still be selected in the Outliner.
 
@@ -105,9 +105,33 @@ Toggle Visibility
 	:Menu: Context menu
 	:Shortcut: :kbd:`H`
 
-Shows or hides the selection.  The active object is toggled and the rest of the selection is set to match it.  Nothing happens if the active object is a deformer.
+Shows or hides the selection.  The active object is toggled and the rest of the selection is set to match it.
 
 The shortcut works in every mode, but the context menu only has the entry in Object Mode.
+
+Hide Unselected
+---------------
+
+.. admonition:: Reference
+	:class: refbox
+
+	:Mode: Object Mode
+	:Menu: Context menu
+	:Shortcut: :kbd:`Shift-H`
+
+Hides every part and drawable outside the selection.  A branch with nothing selected in it is hidden at its topmost part.  Deformers are left shown.  It is one undo step and it does nothing when nothing is selected.
+
+Unhide All
+----------
+
+.. admonition:: Reference
+	:class: refbox
+
+	:Mode: Object Mode
+	:Menu: Context menu
+	:Shortcut: :kbd:`Alt-H`
+
+Shows every part, drawable, and deformer again, as one undo step.  The selection stays as it is.
 
 Duplicate and Delete
 ====================

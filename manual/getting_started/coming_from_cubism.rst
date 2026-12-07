@@ -89,7 +89,7 @@ Umamo has three sets of shortcuts to start from.  You choose one in Quick Setup 
 
 **We highly recommend learning the default keymap as it is used throughout the manual.**  However, the :guilabel:`Cubism` preset is for people who do not want to learn a new set.  There are fewer keys bound by default.  It keeps:
 
-* :kbd:`Ctrl-N`, :kbd:`Ctrl-O`, :kbd:`Ctrl-S`, and :kbd:`Ctrl-Shift-S` for New, Open, Save, and Save As, and :kbd:`Ctrl-Shift-O` for Import Artwork.
+* :kbd:`Ctrl-N`, :kbd:`Ctrl-O`, :kbd:`Ctrl-S`, and :kbd:`Ctrl-Shift-S` for New, Open, Save, and Save As, :kbd:`Ctrl-Shift-O` for Import Artwork, and :kbd:`Ctrl-Q` for Exit.
 * :kbd:`Ctrl-Z` to undo, and :kbd:`Ctrl-Shift-Z` and :kbd:`Ctrl-Y` to redo.
 * :kbd:`Ctrl-P` to open the :guilabel:`Command Palette`.
 * :kbd:`Ctrl-0` to fit the view, :kbd:`Ctrl-1` for actual size, and :kbd:`Ctrl-Equals` and :kbd:`Ctrl-Minus` to zoom.  :kbd:`Ctrl-Shift-0` frames the selection.

@@ -79,7 +79,7 @@ These are shown in the status bar unless they say otherwise.
 	  - You asked to save while a save was running.  Nothing was done.
 	* - Waiting on save to finish…
 	  - You asked to quit or to replace the file while a save was running.  Umamo goes on once it is written.
-	* - Exporting puppet…  Exporting image…
+	* - Exporting *name*…  Exporting image…
 	  - An export is being written.  You can keep working.
 	* - Exported *name*.
 	  - The file is written.  If there was anything it could not carry, the export report follows.
@@ -118,6 +118,12 @@ Most of these appear by the pointer, because they explain why a gesture did noth
 	  - The puppet file has no deformers.  Create a warp deformer first.  See :doc:`/rigging/posing_warps`.
 	* - Point at a keyable property to insert a key.  Select a parameter to key on.
 	  - Insert Key needs a property under the pointer, and a parameter to key it on.  See :doc:`/rigging/keyforms`.
+	* - Surface: Unchanged  Surface: Flat  Surface: Cylinder  Surface: Sphere
+	  - :kbd:`T` changed the surface during a rotate in Pose Mode.  See :doc:`/rigging/depth_rotation`.
+	* - Nothing to shape: select lattice points that spread out from the pivot.
+	  - To Shape needs lattice points that are away from the pivot, and more than one of them.
+	* - *N* selected object(s) were skipped: They can not take this relation.
+	  - :guilabel:`Copy to Selected` could not give the relation to some of the selected objects, such as a parent deformer to a part.  See :doc:`/areas/properties/object_tab`.
 	* - Parameter deleted.  *N* object(s) now look different at the default pose.
 	  - A parameter was deleted, and what it drove collapsed to its look at the default.  Undo if that was not what you meant.
 	* - Merge needs two or more selected vertices (vertex mode).  Connect needs exactly two selected vertices (vertex mode).

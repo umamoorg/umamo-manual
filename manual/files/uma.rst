@@ -15,7 +15,7 @@ The UMA File
 
 An UMA file holds:
 
-* The puppet: The parameters and their groups, parts, warp and rotation deformers, drawables with their meshes and keyforms, blend shapes, and glue.  The Runtime Target is part of the puppet.
+* The puppet: The parameters with their groups and notes, parts, warp and rotation deformers, drawables with their meshes and keyforms, blend shapes, and glue.  The Runtime Target is part of the puppet.  The depth of lattice points is kept here and in no other format.  See :doc:`/rigging/depth_rotation`.
 * The texture atlas: Every piece of source art as a tile, with its pixels and its place on the atlas pages.
 * The list of artwork files that the puppet was made from, with the layers that each file held when Umamo last read it.  The artwork files themselves are not stored, so they must stay where they are for Reload and Rebind to find them.  See :doc:`/artwork/reloading_and_rebinding`.
 * A small thumbnail of the model in the pose it was saved in, at most 256 by 256 pixels.  Umamo writes one on every save, but a puppet file does not need it to open.
@@ -159,7 +159,7 @@ Each area remembers the following, kept separately for the 2D Viewport and the U
 * Whether the toolbar and the sidebar are open, the sidebar's width and tab, and which of its sections are folded.
 * The Outliner's open branches, its filters, and which columns are shown.
 * The Sources area's open rows and filters.
-* The Parameters area's folded groups, open range editors, and the filter for the selected parameters.
+* The Parameters area's folded groups, open range editors, the control chosen for a parameter, and the filter for the selected parameters.
 * The Keyform Sheet's folded rows, filters, and visible slice.
 * The tab of the Properties area and the sections that are folded.
 * The UV Editor's choice of texture.
@@ -170,6 +170,7 @@ For the puppet as a whole:
 * The selection, the selected parameters, the mode, and the select mode.
 * The 2D cursor and the UV cursor.
 * The pivot point and the proportional editing settings.
+* The pivot depth and the surface of a rotate in depth.
 
 What an UMA Does Not Carry
 ==========================
@@ -223,11 +224,6 @@ The Windows installer, the Debian and Fedora packages, and the MacOS application
 
 On MacOS, a file that you open while Umamo is running replaces the open puppet, after asking about unsaved changes in the same way as Open Recent.
 
-.. admonition:: Known issue
-	:class: warning
-
-	On MacOS attempting to open the application a second time with another file will show an error that the file type is not supported.  We're aware of the issue and working on it.
-
 .. admonition:: Opening more than one window on MacOS
 	:class: tip
 
@@ -256,7 +252,7 @@ UMA is a new format and it is still changing while Umamo is in development.
 
 .. warning::
 
-	Version 0.5.0 changed how mesh positions are stored.  UMA files saved by version 0.4.0 that hold meshes cannot be read by version 0.5.0.  Keep a copy of the original artwork or Cubism files that those puppet files were made from.
+	Version 0.5.0 changed how mesh positions are stored.  UMA files saved by version 0.4.0 that hold meshes cannot be read by version 0.5.0 or later.  Keep a copy of the original artwork or Cubism files that those puppet files were made from.
 
 .. seealso::
 

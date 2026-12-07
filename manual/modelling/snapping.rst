@@ -11,7 +11,7 @@ Snapping in Umamo is done with commands.  A snap happens once when it is chosen:
 
 There are eight snaps in the 2D Viewport and seven in the UV Editor.  They are in the Snap pie on :kbd:`Shift-S`, the snap menu in the header of the area, and the command palette.
 
-.. figure:: /images/modelling/snap_pie.png
+.. figure:: /images/shared/snap_pie.png
 
 	The Snap pie in the 2D Viewport.
 
@@ -27,12 +27,12 @@ Four snaps move the 2D cursor and four move the selection.
 	  - Description
 	* - :guilabel:`Cursor to World Origin`
 	  - Moves the cursor to the world origin, where the X and Z axes cross.
+	* - :guilabel:`Cursor to Grid`
+	  - Moves the cursor to the nearest line of the grid.
 	* - :guilabel:`Cursor to Selected`
 	  - Moves the cursor to the median of the selection.
 	* - :guilabel:`Cursor to Active`
 	  - Moves the cursor to the active element or the active object.
-	* - :guilabel:`Cursor to Grid`
-	  - Moves the cursor to the nearest line of the grid.
 	* - :guilabel:`Selection to Grid`
 	  - Moves each selected point to the nearest line of the grid.  Each point is snapped separately, so the shape of the selection can change.
 	* - :guilabel:`Selection to Cursor`
