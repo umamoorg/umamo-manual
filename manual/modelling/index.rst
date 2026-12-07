@@ -38,16 +38,16 @@ Where Modelling Happens
 
 Most modelling is done in the default Modelling workspace, which is the workspace that Umamo opens with.  See :doc:`/interface/workspaces`.
 
-:doc:`2D Viewport </editors/viewport_2d/index>`
+:doc:`2D Viewport </areas/viewport_2d/index>`
 	Where the model is selected, moved, and shaped.  The mode sets what is edited: whole objects in Object Mode, meshes and lattices in Edit Mode, and lattices at a pose in Pose Mode.  See :doc:`/modelling/modes`.
 
-:doc:`Outliner </editors/outliner>`
+:doc:`Outliner </areas/outliner>`
 	Lists the parts, drawables, and deformers as a tree.  Objects are selected, renamed, hidden, deleted, and reparented here.
 
-:doc:`Properties </editors/properties/index>`
+:doc:`Properties </areas/properties/index>`
 	Has the settings of the selected object, such as its draw order, blend mode, and masks, and its exact position and size.
 
-:doc:`UV Editor </editors/uv_editor/index>`
+:doc:`UV Editor </areas/uv_editor/index>`
 	Where the texture coordinates of a mesh are edited and art is placed on the atlas.  It shares the selection, select mode, and snapping with the viewport.
 
 A typical order of work:
@@ -61,6 +61,6 @@ Any step can be revisited later.  Regenerating a mesh keeps the rig that is on i
 
 .. seealso::
 
-	* :doc:`/editors/viewport_2d/index`
-	* :doc:`/editors/outliner`
+	* :doc:`/areas/viewport_2d/index`
+	* :doc:`/areas/outliner`
 	* :doc:`/rigging/index`

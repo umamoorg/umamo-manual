@@ -15,7 +15,7 @@ Welcome to the manual for Umamo, an open-source, cross-platform modelling editor
 	about/index
 	getting_started/index
 	interface/index
-	editors/index
+	areas/index
 	artwork/index
 	modelling/index
 	rigging/index

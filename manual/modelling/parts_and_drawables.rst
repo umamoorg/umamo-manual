@@ -14,7 +14,7 @@ Every drawable belongs to two separate trees:
 
 Moving a drawable to another part changes its stacking and visibility, but does not move it.  Changing its parent deformer changes how it moves, but not where it is stacked.
 
-The Outliner shows both trees: the deformer chain is under the :guilabel:`Armature` and the organization tree is under the parts.  In the Properties editor, the :guilabel:`Parent Part` and :guilabel:`Parent Deformer` fields of the Object tab set each one.  See :doc:`/editors/outliner` and :doc:`/editors/properties/object_tab`.
+The Outliner shows both trees: the deformer chain is under the :guilabel:`Armature` and the organization tree is under the parts.  In the Properties area, the :guilabel:`Parent Part` and :guilabel:`Parent Deformer` fields of the Object tab set each one.  See :doc:`/areas/outliner` and :doc:`/areas/properties/object_tab`.
 
 .. figure:: /images/modelling/two_hierarchies.png
 
@@ -23,7 +23,7 @@ The Outliner shows both trees: the deformer chain is under the :guilabel:`Armatu
 Parts
 =====
 
-A part is a folder.  Importing artwork creates one for each folder in the file.  Like a drawable, a part has a name and can be hidden or made unselectable.  The settings below are in the Data tab of the Properties editor.  See :doc:`/editors/properties/data_tab`.
+A part is a folder.  Importing artwork creates one for each folder in the file.  Like a drawable, a part has a name and can be hidden or made unselectable.  The settings below are in the Data tab of the Properties area.  See :doc:`/areas/properties/data_tab`.
 
 Group Mode
 ----------
@@ -46,10 +46,10 @@ Draw Order
 
 Where the part stacks, as a whole number from 0 to 1000.  The default is 500 and higher is in front.  It only applies when the group mode is :guilabel:`Grouped` or :guilabel:`Isolated`.  The draw order can be keyed on parameters.
 
-Guide Image
------------
+Guide Part
+----------
 
-A part marked as a **guide image** is a reference, such as the sketch that the character was drawn from.  It is shown in Umamo, but a MOC3 export omits it by default along with everything inside it.  Its row in the Outliner is dimmed.
+A **guide part** is a part that is only a reference, such as the sketch that the character was drawn from.  It is shown in Umamo, but a MOC3 export omits it by default along with everything inside it.  Its row in the Outliner is dimmed.
 
 Delete versus Delete Hierarchy
 ------------------------------
@@ -65,12 +65,12 @@ Both are in the row menu of a part in the Outliner.  Neither asks for confirmati
 Drawables
 =========
 
-A drawable is one piece of art with its mesh.  Its settings are in the Data tab of the Properties editor.  The settings for stacking are described here and the settings for blending and masking are in :doc:`/modelling/blending_and_masking`.  See :doc:`/editors/properties/data_tab`.
+A drawable is one piece of art with its mesh.  Its settings are in the Data tab of the Properties area.  The settings for stacking are described here and the settings for blending and masking are in :doc:`/modelling/blending_and_masking`.  See :doc:`/areas/properties/data_tab`.
 
 Draw Order
 ----------
 
-Where the mesh stacks, from 0 to 1000.  The default is 500 and higher is in front.  The draw order can be keyed on parameters.  Unlike the draw order of a part it can have a fraction, because it is blended between keys.
+Where the drawable stacks, from 0 to 1000.  The default is 500 and higher is in front.  The draw order can be keyed on parameters.  Unlike the draw order of a part it can have a fraction, because it is blended between keys.
 
 When two drawables have the same draw order, the one higher in the Outliner is in front.  Inside a part that is :guilabel:`Grouped` or :guilabel:`Isolated`, a drawable only stacks among the contents of that part.
 
@@ -82,16 +82,16 @@ A deformation can fold part of a mesh over so that its back faces the viewer.  B
 Parent Deformer
 ---------------
 
-The deformer that moves the drawable.  Set it with the :guilabel:`Parent Deformer` field of the Object tab, by searching for a name or by picking the deformer in the Outliner.  :guilabel:`Create Warp Deformer` wraps the selection in a new deformer instead.  A drawable cannot be dragged onto a deformer in the Outliner.
+The deformer that moves the drawable.  Set it with the :guilabel:`Parent Deformer` field of the Object tab, by searching for a name or by picking the deformer in a 2D Viewport or the Outliner.  :guilabel:`Create Warp Deformer` wraps the selection in a new deformer instead.  A drawable cannot be dragged onto a deformer in the Outliner.
 
-When the parent deformer is changed, the drawable keeps its rest position because :guilabel:`Keep in Place` in the operation strip is on by default.  Turn it off and the drawable keeps its values and follows the new parent.  See :doc:`/editors/outliner` and :doc:`/rigging/deformers`.
+When the parent deformer is changed, the drawable keeps its rest position because :guilabel:`Keep in Place` in the operation strip is on by default.  Turn it off and the drawable keeps its values and follows the new parent.  See :doc:`/areas/outliner` and :doc:`/rigging/deformers`.
 
 Visibility and Selectability
 ============================
 
-Each part and drawable can be shown or hidden, and each object can be made unselectable in the viewport.  Both are set with the **eye** and **pointer** columns of the Outliner.  See :doc:`/editors/outliner`.
+Each part, drawable, and deformer can be shown or hidden, and each object can be made unselectable in the viewport.  Both are set with the **eye** and **pointer** columns of the Outliner.  See :doc:`/areas/outliner`.
 
-Hiding a part hides everything inside it regardless of their own visibility.  Hiding a drawable hides only that drawable.  Visibility is only a display setting: a hidden drawable is still part of the model and still moves with its deformers.  Deformers cannot be hidden.
+Hiding a part hides everything inside it regardless of their own visibility.  Hiding a drawable hides only that drawable.  Visibility is only a display setting: a hidden drawable is still part of the model and still moves with its deformers.  Hiding a deformer hides its lattice only.  See :doc:`/rigging/deformers`.
 
 An object that is not selectable is skipped when clicking and box selecting in the viewport.  It can still be selected in the Outliner.
 
@@ -105,20 +105,44 @@ Toggle Visibility
 	:Menu: Context menu
 	:Shortcut: :kbd:`H`
 
-Shows or hides the selection.  The active object is toggled and the rest of the selection is set to match it.  Nothing happens if the active object is a deformer.
+Shows or hides the selection.  The active object is toggled and the rest of the selection is set to match it.
 
 The shortcut works in every mode, but the context menu only has the entry in Object Mode.
+
+Hide Unselected
+---------------
+
+.. admonition:: Reference
+	:class: refbox
+
+	:Mode: Object Mode
+	:Menu: Context menu
+	:Shortcut: :kbd:`Shift-H`
+
+Hides every part and drawable outside the selection.  A branch with nothing selected in it is hidden at its topmost part.  Deformers are left shown.  It is one undo step and it does nothing when nothing is selected.
+
+Unhide All
+----------
+
+.. admonition:: Reference
+	:class: refbox
+
+	:Mode: Object Mode
+	:Menu: Context menu
+	:Shortcut: :kbd:`Alt-H`
+
+Shows every part, drawable, and deformer again, as one undo step.  The selection stays as it is.
 
 Duplicate and Delete
 ====================
 
 :guilabel:`Duplicate` on :kbd:`Shift-D` in Object Mode copies each selected drawable that has a mesh and each selected warp deformer.  A copy is named for the original with a number added, such as ``.001``, and is placed directly after the original in the same part and under the same deformer.  It shares the art of the original.  Parts are not copied.  To copy the contents of a part, select them with :guilabel:`Select Hierarchy` in the Outliner and then duplicate.  See :doc:`/modelling/meshes`.
 
-To delete a drawable, use :guilabel:`Delete` in its row menu in the Outliner.  Deleting a drawable does not remove the art from its copies.  See :doc:`/editors/outliner`.
+To delete a drawable, use :guilabel:`Delete` in its row menu in the Outliner.  Deleting a drawable does not remove the art from its copies.  See :doc:`/areas/outliner`.
 
 .. seealso::
 
-	* :doc:`/editors/outliner`
-	* :doc:`/editors/properties/data_tab`
+	* :doc:`/areas/outliner`
+	* :doc:`/areas/properties/data_tab`
 	* :doc:`/modelling/blending_and_masking`
 	* :doc:`/rigging/deformers`

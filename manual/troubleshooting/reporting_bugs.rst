@@ -48,7 +48,7 @@ Each session has a file of its own, named for the time it started, such as ``ses
 
 A log file is capped at 2 MB, after which only errors are written, and at 3 MB, after which nothing is.  A line in the file says when that happens.
 
-The :doc:`Logs editor </editors/logs>` shows the same lines while Umamo runs, and can copy them or export them to a file.  It does not keep the reports of the causes of errors, so attach the file from the folder and not the copy.
+The :doc:`Logs area </areas/logs>` shows the same lines while Umamo runs, and can copy them or export them to a file.  It does not keep the reports of the causes of errors, so attach the file from the folder and not the copy.
 
 .. warning::
 
@@ -83,7 +83,7 @@ What to Include
 ===============
 
 * **A short title** that says what went wrong, such as ``Export MOC3 stops with an alert when a part has no drawables``.
-* **What you did**, step by step, from a puppet file that is open.  Say which menu rows, editors, and settings you used.
+* **What you did**, step by step, from a puppet file that is open.  Say which menu rows, areas, and settings you used.
 * **What you expected**, and **what happened instead**.  An exact message is better than a description of it.  The text of an alert can be selected and copied.
 * **Your version**, your operating system, and whether you use an installer, a portable archive, or the ``.jar``.
 * **The log file** of the session in which it happened.
@@ -121,6 +121,6 @@ See :doc:`/appendices/legal` for the whole statement.
 
 .. seealso::
 
-	* :doc:`/editors/logs`
+	* :doc:`/areas/logs`
 	* :doc:`/getting_started/configuration`
 	* :doc:`/appendices/legal`

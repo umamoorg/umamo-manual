@@ -17,7 +17,7 @@ Support Table
 	* - UMA (``.uma``)
 	  - Yes, with :menuselection:`File --> Open…`
 	  - Yes, with :menuselection:`File --> Save`
-	  - Umamo's native document.  See :doc:`/files/uma`.
+	  - Umamo's native puppet file.  See :doc:`/files/uma`.
 	* - CMO3 (``.cmo3``)
 	  - Yes, with :menuselection:`File --> Import --> CMO3…`
 	  - Yes, with :menuselection:`File --> Export --> CMO3…`
@@ -51,7 +51,7 @@ Support Table
 	  - —
 	  - A flat image is read as artwork with one layer.
 
-Artwork is added to the open document with :menuselection:`File --> Import --> Artwork…`.  See :doc:`/artwork/supported_formats` for how each artwork format is read.
+Artwork is added to the open puppet with :menuselection:`File --> Import --> Artwork…`.  See :doc:`/artwork/supported_formats` for how each artwork format is read.
 
 Each file picker operation is filtered to only show the files that it supports:
 

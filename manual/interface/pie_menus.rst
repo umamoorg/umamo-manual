@@ -9,7 +9,7 @@ Using a Pie
 
 Press the key of a pie.  The ring opens centered on the pointer, with its name in the middle and up to eight choices around it.  If the pointer is near the edge of the window, the ring moves in so that it fits.
 
-.. figure:: /images/interface/pie_menu.png
+.. figure:: /images/shared/snap_pie.png
 
 	The Snap pie, with its eight choices and their numbers.
 
@@ -22,7 +22,7 @@ Then pick one:
 
 A choice that does not apply right now is dimmed, and cannot be picked.
 
-The choices are placed in a fixed order: west, east, south, north, then the diagonals northwest, northeast, southwest, and southeast.  A pie of four, then, reads as a plain compass.
+The choices are placed clockwise from the west: west, northwest, north, northeast, east, southeast, south, and southwest.  The numbers run in the same order, so a number is in the same place on every pie.  A pie with fewer than eight choices fills the same places from the west and leaves the rest of the ring open.
 
 Because a pie is a ring of commands, each choice is the same command as the one in the command palette, and it can be bound to a key of its own.  See :doc:`/interface/command_palette`.
 
@@ -50,15 +50,15 @@ The point that rotations and scales turn about.  The 2D Viewport's header has th
 	  - :kbd:`1`
 	  - :guilabel:`Median Point`
 	  - The middle of the selection.
-	* - East
+	* - Northwest
 	  - :kbd:`2`
 	  - :guilabel:`Individual Origins`
 	  - The center of each selected item on its own.
-	* - South
+	* - North
 	  - :kbd:`3`
 	  - :guilabel:`Active Element`
 	  - The active element.
-	* - North
+	* - Northeast
 	  - :kbd:`4`
 	  - :guilabel:`2D Cursor`
 	  - The 2D cursor.
@@ -84,25 +84,25 @@ Moves the selection or the 2D cursor in one step.  It opens over the 2D Viewport
 	* - West
 	  - :kbd:`1`
 	  - :guilabel:`Cursor to World Origin`
-	* - East
-	  - :kbd:`2`
-	  - :guilabel:`Cursor to Selected`
-	* - South
-	  - :kbd:`3`
-	  - :guilabel:`Cursor to Active`
-	* - North
-	  - :kbd:`4`
-	  - :guilabel:`Cursor to Grid`
 	* - Northwest
+	  - :kbd:`2`
+	  - :guilabel:`Cursor to Grid`
+	* - North
+	  - :kbd:`3`
+	  - :guilabel:`Cursor to Selected`
+	* - Northeast
+	  - :kbd:`4`
+	  - :guilabel:`Cursor to Active`
+	* - East
 	  - :kbd:`5`
 	  - :guilabel:`Selection to Grid`
-	* - Northeast
+	* - Southeast
 	  - :kbd:`6`
 	  - :guilabel:`Selection to Cursor`
-	* - Southwest
+	* - South
 	  - :kbd:`7`
 	  - :guilabel:`Selection to Cursor (Keep Offset)`
-	* - Southeast
+	* - Southwest
 	  - :kbd:`8`
 	  - :guilabel:`Selection to Active`
 
@@ -127,26 +127,26 @@ The same shortcut, over the UV Editor.  It works on UV coordinates in Edit Mode,
 	* - West
 	  - :kbd:`1`
 	  - :guilabel:`Selection to Pixels`
-	* - East
+	* - Northwest
 	  - :kbd:`2`
 	  - :guilabel:`Selection to Cursor`
-	* - South
+	* - North
 	  - :kbd:`3`
 	  - :guilabel:`Selection to Cursor (Keep Offset)`
-	* - North
+	* - Northeast
 	  - :kbd:`4`
 	  - :guilabel:`Selection to Grid`
-	* - Northwest
+	* - East
 	  - :kbd:`5`
 	  - :guilabel:`Cursor to Pixels`
-	* - Northeast
+	* - Southeast
 	  - :kbd:`6`
 	  - :guilabel:`Cursor to Selected`
-	* - Southwest
+	* - South
 	  - :kbd:`7`
 	  - :guilabel:`Cursor to Grid`
 
-See :doc:`/editors/uv_editor/editing`.
+See :doc:`/areas/uv_editor/editing`.
 
 Merge
 -----
@@ -170,11 +170,11 @@ Merge Vertices asks where the vertices should come together.
 	  - :kbd:`1`
 	  - :guilabel:`Merge at Center`
 	  - At the middle of them.
-	* - East
+	* - Northwest
 	  - :kbd:`2`
 	  - :guilabel:`Merge at First`
 	  - On the first one selected.
-	* - South
+	* - North
 	  - :kbd:`3`
 	  - :guilabel:`Merge at Last`
 	  - On the last one selected.
@@ -203,15 +203,15 @@ Chooses which values of the posed warps to key.  It opens over a 2D Viewport onl
 	  - :kbd:`1`
 	  - :guilabel:`Lattice`
 	  - The shape of the lattice.
-	* - East
+	* - Northwest
 	  - :kbd:`2`
 	  - :guilabel:`Opacity`
 	  - The opacity.
-	* - South
+	* - North
 	  - :kbd:`3`
 	  - :guilabel:`Colors`
 	  - The multiply and screen colors.
-	* - North
+	* - Northeast
 	  - :kbd:`4`
 	  - :guilabel:`All`
 	  - All of them.
@@ -225,7 +225,7 @@ Every choice of a pie is a command, so it can be reached without the pie:
 
 * The right-click menu of the 2D Viewport has rows for the Snap, Merge, and Insert Key pies, which open their choices as a list, in the modes where those apply.
 * The command palette lists each choice by name, such as :guilabel:`Cursor to World Origin` or :guilabel:`Merge at Center`.
-* The Transform Pivot Point and Snap menus in the 2D Viewport's header, and the Snap menu in the UV Editor's, list the same choices.
+* The Transform Pivot Point and Snap menus in the 2D Viewport's header, and the Snap menu in the UV Editor's, list the same choices in the same order.
 * You can give any choice a shortcut of its own in :guilabel:`Keybindings`.  See :doc:`/interface/keymap`.
 
 The shortcuts above are those of the default keymap.  The other presets bind some of them differently.

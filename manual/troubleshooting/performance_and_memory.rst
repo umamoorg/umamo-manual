@@ -31,7 +31,7 @@ To set your own limits instead, use the ``-Xms`` and ``-Xmx`` options:
 
 	java -Xms512m -Xmx2g -jar umamo-<target>-<version>.jar
 
-The log records the limit that every session got.  Near the top is a line such as ``started from the jar umamo-linux-x64-0.5.0.jar; the heap may grow to 8192 MiB``.  See :doc:`/troubleshooting/reporting_bugs`.
+The log records the limit that every session got.  Near the top is a line such as ``started from the jar umamo-linux-x64-0.6.0.jar; the heap may grow to 8192 MiB``.  See :doc:`/troubleshooting/reporting_bugs`.
 
 How much memory do you need?  The web site gives 16 GB as the minimum and 32 GB or more as the recommended amount.  8 GB has been tested, but heavy models with many layers and large atlases can run out of memory.  A model with three 8192 by 8192 pixel atlas pages needs about 1.3 GB just to export.  The puppet that is open, the viewport, and everything else need memory on top of that.  See :doc:`/getting_started/system_requirements`.
 
@@ -71,19 +71,19 @@ Viewport Cost
 The viewport is drawn by the graphics card, and the model is drawn at twice the resolution of the screen and scaled down, so that its edges are smooth.  You can turn off the default Supersampling toggle to preserve performance, especially on a computer with a weak graphics card, or with only software rendering, such as Windows Subsystem for Linux.
 
 
-:guilabel:`Supersampling (2x Render Quality)`
+:guilabel:`2x Render Quality`, under :guilabel:`Supersampling`
 	In :menuselection:`Edit --> Settings…`, in the :guilabel:`Viewport` category.  It is on by default.  With it off, the viewport is drawn at its own size, which is cheaper and a little rougher.
 
-:guilabel:`Keep supersampling while resizing panels`
-	Only when supersampling is on.  Turn it off to draw at the plain size while you drag a splitter, so that resizing stays smooth, and the smooth edges return when you stop.
+:guilabel:`Continue While Resizing`
+	Only when supersampling is on.  Turn it off to draw at the plain size while you resize the window or drag a splitter, so that resizing stays smooth, and the smooth edges return when you stop.
 
 See :doc:`/interface/settings`.
 
 Other things that help:
 
-* Turn off the overlays that you do not need.  The wireframe, the lattices of deformers, and the grid are all drawn on top of the model.  See :doc:`/editors/viewport_2d/overlays`.
+* Turn off the overlays that you do not need.  The wireframe, the lattices of deformers, and the grid are all drawn on top of the model.  See :doc:`/areas/viewport_2d/overlays`.
 * Close areas that you do not use.  Each 2D Viewport or UV Editor area draws its own view.
-* Lower :guilabel:`History Steps` in the :guilabel:`Interface` category of Settings.  Umamo keeps that many undo steps in memory, 200 by default and between 1 and 1000.  A lower number keeps fewer.  It never removes the current step or the steps that you can redo.  See :doc:`/editors/history`.
+* Lower :guilabel:`History Steps` in the :guilabel:`Interface` category of Settings.  Umamo keeps that many undo steps in memory, 200 by default and between 1 and 1000.  A lower number keeps fewer.  It never removes the current step or the steps that you can redo.  See :doc:`/areas/history`.
 
 Large Puppets
 =============

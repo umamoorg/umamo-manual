@@ -11,6 +11,7 @@ Rigging is the work of making a model move.  It adds parameters to control the m
 	parameters
 	keyforms
 	posing_warps
+	depth_rotation
 	blend_shapes
 	glue
 	physics
@@ -18,11 +19,11 @@ Rigging is the work of making a model move.  It adds parameters to control the m
 The Rigging Workflow
 ====================
 
-#. **Add the parameters** - The first artwork imported into a puppet adds the 39 standard parameters of the Humanoid template, unless :guilabel:`Parameter Template` is set to :guilabel:`None`.  Add others and set their names and ranges in the Parameters editor.  See :doc:`/rigging/parameters`.
+#. **Add the parameters** - The first artwork imported into a puppet adds the 39 standard parameters of the Humanoid template, unless :guilabel:`Parameter Template` is set to :guilabel:`None`.  Add others and set their names and ranges in the Parameters area.  See :doc:`/rigging/parameters`.
 #. **Wrap the art in warps** - Select the drawables that move together and use :guilabel:`Create Warp Deformer`.  Warps can be nested, such as a small warp for an eye inside a larger one for the face.  Fit each lattice to its art in Edit Mode.  See :doc:`/rigging/deformers`.
 #. **Pose, shape, and key** - Target a parameter, move it to the value to key, shape the lattice in Pose Mode, and press :kbd:`I`.  Repeat at the other values.  See :doc:`/rigging/posing_warps` and :doc:`/rigging/keyforms`.
-#. **Key the other properties** - Opacity, colors, and draw order are keyed from the Properties editor in the same way.  See :doc:`/rigging/keyforms`.
-#. **Check the motion** - Move the parameters and review the keys in the Keyform Sheet.  Move or remove keys that are in the wrong place.  See :doc:`/editors/keyform_sheet`.
+#. **Key the other properties** - Opacity, colors, and draw order are keyed from the Properties area in the same way.  See :doc:`/rigging/keyforms`.
+#. **Check the motion** - Move the parameters and review the keys in the Keyform Sheet.  Move or remove keys that are in the wrong place.  See :doc:`/areas/keyform_sheet`.
 #. **Export** - Export the model as a CMO3 or a MOC3.  See :doc:`/files/exporting`.
 
 Any step can be revisited later.  Regenerating the mesh of a drawable keeps its rig, so later changes to the art or the mesh do not undo this work.  See :doc:`/modelling/generate_mesh`.
@@ -43,7 +44,7 @@ Umamo can open and play a rig that was made in the Cubism Editor, and it can cre
 	  - Created in Umamo
 	  - Kept from an import
 	* - Parameters and their groups
-	  - Yes.  They can be added, renamed, linked, grouped, reordered, and deleted, and their ranges can be set.
+	  - Yes.  They can be added, renamed, linked, grouped, reordered, and deleted.  Their ranges can be set, they can be made to repeat, and each can hold a note.
 	  - Yes
 	* - Warp deformers
 	  - Yes.  They can be created, shaped, resized, moved, nested, duplicated, and deleted.
@@ -52,7 +53,7 @@ Umamo can open and play a rig that was made in the Cubism Editor, and it can cre
 	  - No.  The base angle, opacity, colors, and flips can be edited.
 	  - Yes
 	* - Keys of a warp's lattice
-	  - Yes, in Pose Mode.
+	  - Yes, in Pose Mode.  The lattice can also be turned in depth and wrapped round a cylinder or a sphere.
 	  - Yes
 	* - Keys of opacity, colors, and draw order
 	  - Yes

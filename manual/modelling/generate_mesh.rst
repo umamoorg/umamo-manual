@@ -14,7 +14,7 @@ Generate Mesh from Art
 	:Menu: Context menu
 	:Shortcut: :kbd:`Shift-M`
 
-Replaces the mesh of each selected drawable with a new one made from its art.  It is also available from the :guilabel:`Generate Mesh from Art` button in the Data tab of the Properties editor and from the command palette.  See :doc:`/editors/properties/data_tab`.
+Replaces the mesh of each selected drawable with a new one made from its art.  It is also available from the :guilabel:`Generate Mesh from Art` button in the Data tab of the Properties area and from the command palette.  See :doc:`/areas/properties/data_tab`.
 
 The command also applies to every drawable that shares art with the selection.  A copy made with Duplicate draws from the same place on the atlas as the original, so both get the new mesh.
 
@@ -192,20 +192,20 @@ Initial Mesh on Import
 
 Every drawable gets a mesh when its artwork is imported, so these commands do not have to be run first.  :guilabel:`Initial Mesh` in the :guilabel:`Import` category of Settings sets which kind:
 
-* :guilabel:`Generated from Art` - Each drawable gets a mesh that follows its art, using the :guilabel:`Mesh Generation Preset`.  This is the default.  A layer that cannot be meshed from its art gets a quad instead.
-* :guilabel:`Quad` - Each drawable gets a rectangle with the :guilabel:`Birth Mesh Margin`, which is 2 by default.
+* :guilabel:`Generate Mesh from Art` - Each drawable gets a mesh that follows its art, using the :guilabel:`Mesh Generation Preset`.  This is the default.  A layer that cannot be meshed from its art gets a quad instead.
+* :guilabel:`Quad` - Each drawable gets a rectangle with the :guilabel:`Mesh Margin`, which is 2 by default.
 
 See :doc:`/artwork/importing`.
 
 Results and Skipped Meshes
 ==========================
 
-When a run finishes, a notice reports how many meshes were generated.  Some drawables can be skipped or meshed differently than asked, and the log has a line for each of them.  See :doc:`/editors/logs`.
+When a run finishes, a notice reports how many meshes were generated.  Some drawables can be skipped or meshed differently than asked, and the log has a line for each of them.  See :doc:`/areas/logs`.
 
 * **Skipped** - The drawable could not be meshed, for example because nothing in its layer reaches the alpha threshold.
 * **Built coarser** - The art needed more vertices than the :guilabel:`Vertex Budget`, so the interior and then the outline were thinned.
 * **Redone with a higher budget or with holes filled** - The art did not fit the budget even when thinned, so a higher budget was tried, up to 4096, and then filling the holes.
-* **Pinned art has no room to grow** - The new mesh extends past the art, and the art is pinned on its page with no room around it.  Unpin it in the UV Editor or lower the margin.  See :doc:`/editors/uv_editor/placement`.
+* **Pinned art has no room to grow** - The new mesh extends past the art, and the art is pinned on its page with no room around it.  Unpin it in the UV Editor or lower the margin.  See :doc:`/areas/uv_editor/placement`.
 * **Too many vertices** - The art needs more than 4096 vertices even with its holes filled.  Raise the :guilabel:`Alpha Threshold` or lower the :guilabel:`Minimum Outline Points`.
 * **Glued** - Most of the vertices of the mesh are glued to other meshes, so the mesh is left as it is.
 * **No room on the atlas** - The atlas pages have no room for the larger meshes, so nothing is generated.  A mesh reserves the area that it covers, so smaller margins need less room.  See :doc:`/artwork/atlas_packing`.

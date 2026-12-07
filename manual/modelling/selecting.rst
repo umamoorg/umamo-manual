@@ -15,9 +15,9 @@ In Object Mode whole objects are selected: drawables by their art and warp defor
 * :kbd:`Alt`-click - Opens a list of the objects that overlap under the pointer to choose from.  See `Overlapping Objects`_.
 * **Drag** - Selects the objects inside the box.  :kbd:`Shift` adds to the selection.
 
-The active object is the one that the Properties editor shows and that is named at the top left of the viewport.  Commands such as Toggle Visibility take their state from it.
+The active object is the one that the Properties area shows and that is named at the top left of the viewport.  Commands such as Toggle Visibility take their state from it.
 
-Objects that are hidden, not selectable, or inside a hidden part are skipped.  The selection is shared with the Outliner.  Parts can only be selected in the Outliner.  See :doc:`/editors/outliner`.
+Objects that are hidden, not selectable, or inside a hidden part are skipped.  The selection is shared with the Outliner.  Parts can only be selected in the Outliner.  See :doc:`/areas/outliner`.
 
 Changing the selection is an undo step.  :kbd:`Escape` clears the selection in Object Mode.
 
@@ -80,7 +80,7 @@ Select All
 .. admonition:: Reference
 	:class: refbox
 
-	:Menu: Context menu
+	:Menu: :menuselection:`Select --> Select All`
 	:Shortcut: :kbd:`A`
 
 Selects everything.
@@ -91,7 +91,7 @@ Invert Selection
 .. admonition:: Reference
 	:class: refbox
 
-	:Menu: Context menu
+	:Menu: :menuselection:`Select --> Invert Selection`
 	:Shortcut: :kbd:`Ctrl-I`
 
 Selects what is not selected and deselects what is.
@@ -105,6 +105,30 @@ Clear Selection
 	:Command palette: :guilabel:`Clear Selection`
 
 Deselects everything.  It has no default shortcut.  Clicking on empty canvas clears the selection in every mode, and :kbd:`Escape` clears it in Object Mode.
+
+Select All of Type
+------------------
+
+.. admonition:: Reference
+	:class: refbox
+
+	:Mode: Object Mode
+	:Menu: :menuselection:`Select --> Select All of Type`
+
+Replaces the selection with every selectable object of one kind: :guilabel:`Parts`, :guilabel:`Drawables`, :guilabel:`Warp Deformers`, or :guilabel:`Rotation Deformers`.  The active object stays active if it is of that kind.
+
+Invert Selection of Type
+------------------------
+
+.. admonition:: Reference
+	:class: refbox
+
+	:Mode: Object Mode
+	:Menu: :menuselection:`Select --> Invert Selection of Type`
+
+Inverts the selection among the objects of one kind.  Selected objects of the other kinds stay selected.
+
+The entries of the Select menu are also in the :guilabel:`Select` submenu of the 2D Viewport's context menu.  In the command palette each kind has a command of its own, such as :guilabel:`Select All Warp Deformers` or :guilabel:`Invert Part Selection`.  They have no default shortcut.
 
 Mesh Select Modes
 =================
@@ -164,7 +188,7 @@ Select Linked
 
 Extends the selection to the whole piece that each selected element belongs to.  For example, select one vertex of a sleeve and press :kbd:`Ctrl-L` to select the whole sleeve.
 
-In the UV Editor a piece is a UV island.  See :doc:`/editors/uv_editor/editing`.
+In the UV Editor a piece is a UV island.  See :doc:`/areas/uv_editor/editing`.
 
 Overlapping Objects
 ===================
@@ -197,6 +221,6 @@ Current Limitations
 .. seealso::
 
 	* :doc:`/modelling/modes`
-	* :doc:`/editors/outliner`
-	* :doc:`/editors/viewport_2d/overlays`
-	* :doc:`/editors/uv_editor/editing`
+	* :doc:`/areas/outliner`
+	* :doc:`/areas/viewport_2d/overlays`
+	* :doc:`/areas/uv_editor/editing`

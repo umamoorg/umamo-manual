@@ -35,7 +35,7 @@ Some things are the same for every export:
 
 * An export is not a save.  The puppet is not marked as saved, its title does not change, and the UMA file is not touched.
 * The file picker suggests the name of the puppet's UMA file without its extension.  If there is none, it suggests the name of the file that the puppet came from, or ``Untitled``.  The picker adds the extension.
-* The status bar shows ``Exporting puppet…`` or ``Exporting image…`` while the file is written, and ``Exported`` with the name of the file when it is done.  You can keep working in the meantime.
+* The status bar shows ``Exporting name…`` with a progress bar while a CMO3 or a MOC3 is written, or ``Exporting image…`` for an image, and ``Exported`` with the name of the file when it is done.  You can keep working in the meantime.
 * Only one model export runs at a time.  Starting another CMO3 or MOC3 export shows the notice ``An export is already in progress.``  Anything that replaces the open puppet or quits Umamo, such as New and Open, waits for a running model export to finish and shows ``Waiting on export to finish…`` in the status bar.
 * A CMO3 and an image are written to a temporary file first and moved into place when they are complete, so a failed export leaves the old file as it was.  The files of a MOC3 are written straight into place.
 * The native file picker asks before it replaces the file that you picked.  A MOC3 export also writes other files beside it and has a warning of its own for those.  See `Overwrite Warning`_.
@@ -50,7 +50,7 @@ Export CMO3
 
 Export CMO3 asks where to put the file, writes the ``.cmo3`` file, and then shows the export report if there is anything to report.  It has no options.
 
-How the file is built depends on where the document came from.  See :doc:`/files/cubism_interchange`.
+How the file is built depends on where the puppet came from.  See :doc:`/files/cubism_interchange`.
 
 Export MOC3
 ===========
@@ -81,9 +81,9 @@ Export Options
 	* - :guilabel:`Export hidden drawables`
 	  - Off
 	  - Export drawables that are hidden.  Turn this on to export drawables that are hidden by parameters.
-	* - :guilabel:`Export sketch parts`
+	* - :guilabel:`Export guide parts`
 	  - Off
-	  - Parts marked as guide images are left out, because they are only used for drawing and are not part of the model.  Turn it on to write them.
+	  - Guide parts are left out, because they are only used for drawing and are not part of the model.  Turn it on to write them.
 	* - :guilabel:`Physics settings (physics3.json)`
 	  - On
 	  - Write out the physics settings.
@@ -136,7 +136,7 @@ Choose :guilabel:`Overwrite` to replace them or :guilabel:`Cancel` to write noth
 Version and Stripping
 ---------------------
 
-The Runtime Target of the document decides which MOC3 format version is written.  The files of an older version have no file sections for newer features, so Umamo strips any feature that the version does not support from the exported file.  For example, a Cubism 4.0 target strips blend shapes, colors, and part composites.  The open document retains those features and the export report will list what was removed.  See :doc:`/files/runtime_targets`.
+The Runtime Target of the puppet decides which MOC3 format version is written.  The files of an older version have no file sections for newer features, so Umamo strips any feature that the version does not support from the exported file.  For example, a Cubism 4.0 target strips blend shapes, colors, and part composites.  The open document retains those features and the export report will list what was removed.  See :doc:`/files/runtime_targets`.
 
 Export Image
 ============
@@ -186,20 +186,20 @@ Background
 	A flat color, set in the :guilabel:`Color` field as a hexadecimal value.  It may include an alpha value so that the background can be translucent.  The color is kept while you switch to another background.
 
 :guilabel:`Viewport Grid`
-	The grid and the world axes, as the viewport shows them.  See :doc:`/editors/viewport_2d/overlays`.
+	The grid and the world axes, as the viewport shows them.  See :doc:`/areas/viewport_2d/overlays`.
 
 Umamo remembers these choices for every puppet until you quit.
 
 Export Reports and Failures
 ===========================
 
-When a CMO3 or MOC3 has been written and it could not export something from the document an alert will open with the export report.  The report will list any issues that occurred during the export so that you can act on them.  See :doc:`/files/export_notices`.
+When a CMO3 or MOC3 has been written and it could not export something from the puppet an alert will open with the export report.  The report will list any issues that occurred during the export so that you can act on them.  See :doc:`/files/export_notices`.
 
 An export that fails shows ``Could not export`` with the name of the file and the reason.
 
 * If there was not enough memory, the alert says that Umamo ran out of memory.  See :doc:`/troubleshooting/performance_and_memory`.
 * An image export can also fail with ``The viewport renderer could not draw the image.``, or with ``There was not enough memory for a`` followed by a size in pixels.  In that case use a smaller scale.
-* ``Something unexpected stopped it; the details are in the log.``  Open the log in :doc:`/editors/logs` and include it if you report the problem.  See :doc:`/troubleshooting/reporting_bugs`.
+* ``Something unexpected stopped it; the details are in the log.``  Open the log in :doc:`/areas/logs` and include it if you report the problem.  See :doc:`/troubleshooting/reporting_bugs`.
 
 .. seealso::
 

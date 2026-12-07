@@ -9,7 +9,7 @@ An Umamo model starts as artwork.  Importing a layered file creates a drawable w
 
 	supported_formats
 	importing
-	relinking_and_reloading
+	reloading_and_rebinding
 	source_watcher
 	atlas_packing
 
@@ -19,7 +19,7 @@ The Source-Art Workflow
 #. **Import the artwork** - Use :menuselection:`File --> Import --> Artwork…` on a new puppet.  Each layer becomes a drawable and each folder becomes a part.  See :doc:`/artwork/importing`.
 #. **Rig the model** - Edit the meshes, build deformers, and key the parameters.  See :doc:`/rigging/index`.
 #. **Keep painting** - When the artwork file is saved again, Umamo either reloads it automatically or notifies you.  See :doc:`/artwork/source_watcher`.
-#. **Reload and relink** - Changed layers are updated in place, new layers are added, and layers that cannot be matched are marked for review.  Rig work is never discarded by a reload.  See :doc:`/artwork/relinking_and_reloading`.
+#. **Reload and rebind** - Changed layers are updated in place, new layers are added, and layers that cannot be matched are marked for review.  Rig work is never discarded by a reload.  See :doc:`/artwork/reloading_and_rebinding`.
 #. **Pack the atlas** - The art is arranged on texture pages on import and again whenever you repack.  See :doc:`/artwork/atlas_packing`.
 #. **Export** - See :doc:`/files/exporting`.
 
@@ -29,16 +29,16 @@ The artwork files themselves are not stored in the puppet file.  It stores their
 
 	A model made from artwork, in the Texture workspace.
 
-Which Editors Are Involved
-==========================
+Which Areas Are Involved
+========================
 
-:doc:`/editors/sources`
-	Lists the files, layers, tiles, and drawables.  This is where artwork is imported, reloaded, matched, and relinked.
+:doc:`/areas/sources`
+	Lists the files, layers, tiles, and drawables.  This is where artwork is imported, reloaded, matched, and rebound.
 
-:doc:`/editors/uv_editor/index`
+:doc:`/areas/uv_editor/index`
 	Shows the atlas pages and source layers.  Art can be placed and pinned on a page here.
 
-:doc:`/editors/properties/document_tab`
+:doc:`/areas/properties/puppet_tab`
 	Has the :guilabel:`Show source artwork` setting, which chooses whether the viewports draw the model from the source layers or from the atlas pages.
 
 :doc:`/interface/operation_strip`
@@ -68,6 +68,6 @@ Whether artwork can be added depends on where the puppet came from:
 
 .. seealso::
 
-	* :doc:`/editors/sources`
-	* :doc:`/editors/uv_editor/index`
+	* :doc:`/areas/sources`
+	* :doc:`/areas/uv_editor/index`
 	* :doc:`/modelling/generate_mesh`

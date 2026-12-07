@@ -14,7 +14,7 @@ Notices in the status bar
 
 .. figure:: /images/troubleshooting/debugmessagebottomwindow.png
 
-	The status bar at the bottom of the Umamo Editor window with the notice.
+	The status bar at the bottom of the Umamo window with the notice.
 
 Notices next to the pointer
 	A small label that follows the pointer for about three seconds.  It explains why a gesture did nothing, such as ``Merge needs two or more selected vertices (vertex mode).``  You do not need to dismiss it.
@@ -33,7 +33,7 @@ Questions
 
 	A dialog box asking for user input to confirm actions.
 
-A message such as ``Something unexpected stopped it; the details are in the log.`` means that there is more detail in the log.  Open the Logs editor, or the log file.  See :doc:`/troubleshooting/reporting_bugs`.
+A message such as ``Something unexpected stopped it; the details are in the log.`` means that there is more detail in the log.  Open the Logs area, or the log file.  See :doc:`/troubleshooting/reporting_bugs`.
 
 
 Opening Files
@@ -79,7 +79,7 @@ These are shown in the status bar unless they say otherwise.
 	  - You asked to save while a save was running.  Nothing was done.
 	* - Waiting on save to finish…
 	  - You asked to quit or to replace the file while a save was running.  Umamo goes on once it is written.
-	* - Exporting puppet…  Exporting image…
+	* - Exporting *name*…  Exporting image…
 	  - An export is being written.  You can keep working.
 	* - Exported *name*.
 	  - The file is written.  If there was anything it could not carry, the export report follows.
@@ -113,11 +113,17 @@ Most of these appear by the pointer, because they explain why a gesture did noth
 	* - Only drawables and warp deformers can be transformed.  Parts and rotation deformers are not yet supported.
 	  - You tried to grab, rotate, or scale something else.  Select a drawable or a warp deformer.
 	* - Can't transform while mesh is deformed.  Reset all parameters first.
-	  - The parameters are away from their defaults, so the art is deformed.  Reset them in the Parameters editor and try again.
+	  - The parameters are away from their defaults, so the art is deformed.  Reset them in the Parameters area and try again.
 	* - Pose mode needs a deformer to pose.
 	  - The puppet file has no deformers.  Create a warp deformer first.  See :doc:`/rigging/posing_warps`.
-	* - Point at a keyable property to insert a keyframe.  Select a parameter to key on.
-	  - Insert Keyframe needs a property under the pointer, and a parameter to key it on.  See :doc:`/rigging/keyforms`.
+	* - Point at a keyable property to insert a key.  Select a parameter to key on.
+	  - Insert Key needs a property under the pointer, and a parameter to key it on.  See :doc:`/rigging/keyforms`.
+	* - Surface: Unchanged  Surface: Flat  Surface: Cylinder  Surface: Sphere
+	  - :kbd:`T` changed the surface during a rotate in Pose Mode.  See :doc:`/rigging/depth_rotation`.
+	* - Nothing to shape: select lattice points that spread out from the pivot.
+	  - To Shape needs lattice points that are away from the pivot, and more than one of them.
+	* - *N* selected object(s) were skipped: They can not take this relation.
+	  - :guilabel:`Copy to Selected` could not give the relation to some of the selected objects, such as a parent deformer to a part.  See :doc:`/areas/properties/object_tab`.
 	* - Parameter deleted.  *N* object(s) now look different at the default pose.
 	  - A parameter was deleted, and what it drove collapsed to its look at the default.  Undo if that was not what you meant.
 	* - Merge needs two or more selected vertices (vertex mode).  Connect needs exactly two selected vertices (vertex mode).
@@ -143,15 +149,15 @@ Most of these appear by the pointer, because they explain why a gesture did noth
 	* - Proportional editing on.  Proportional editing off.  Proportional editing: Connected only.  Proportional editing: All within radius.
 	  - Confirmations of a toggle.  See :doc:`/modelling/proportional_editing`.
 	* - The selection has no editable UVs.  Nothing is selected to mirror.
-	  - A UV Editor command needs a selection that has UVs.  See :doc:`/editors/uv_editor/editing`.
+	  - A UV Editor command needs a selection that has UVs.  See :doc:`/areas/uv_editor/editing`.
 	* - Nothing to edit here.  None of the meshes you are editing are on the page or layer being shown.
-	  - The UV Editor shows another page or layer than the meshes you are editing.  See :doc:`/editors/uv_editor/texture_selector`.
-	* - The puppet's UVs address the source artwork and not the atlas so there is no placement to move.  Nothing selected is packed on an atlas page or there is no source artwork.  Show an atlas page in the UV editor to move placements.  Nothing selected is packed on this page.  The atlas cannot be recomposed from its source artwork, so placements cannot move.
-	  - Moving art on its page needs an atlas page on show, and art that is packed on it.  See :doc:`/editors/uv_editor/placement`.
+	  - The UV Editor shows another page or layer than the meshes you are editing.  See :doc:`/areas/uv_editor/texture_selector`.
+	* - The puppet's UVs address the source artwork and not the atlas so there is no placement to move.  Nothing selected is packed on an atlas page or there is no source artwork.  Show an atlas page in the UV Editor area to move placements.  Nothing selected is packed on this page.  The atlas cannot be recomposed from its source artwork, so placements cannot move.
+	  - Moving art on its page needs an atlas page on show, and art that is packed on it.  See :doc:`/areas/uv_editor/placement`.
 	* - Placement overlaps another tile.  Repack the atlas to clear the collision.  Placement extends past the page edge.  The overhang is cropped.
 	  - The tile was moved to a place where it overlaps another, or leaves the page.  Move it, or repack.
 	* - Selected tile is pinned.  Unpin it to transform it.
-	  - A pinned tile does not move.  See :doc:`/editors/uv_editor/placement`.
+	  - A pinned tile does not move.  See :doc:`/areas/uv_editor/placement`.
 	* - Some drawables have no source artwork and are still displaying from the atlas.  All drawables do not have source artwork layers and are displaying from the atlas.
 	  - You asked to display source artwork, and some or all of the drawables have none.
 	* - Action unavailable.
@@ -160,7 +166,7 @@ Most of these appear by the pointer, because they explain why a gesture did noth
 Artwork and Sources
 ===================
 
-Importing, reloading, relinking, and matching artwork, generating meshes, and repacking the atlas report in the status bar.  Some of them, such as the ones about skipped meshes, have a longer list in the log.  See :doc:`/artwork/importing`, :doc:`/artwork/relinking_and_reloading`, and :doc:`/editors/sources`.
+Importing, reloading, rebinding, and matching artwork, generating meshes, and repacking the atlas report in the status bar.  Some of them, such as the ones about skipped meshes, have a longer list in the log.  See :doc:`/artwork/importing`, :doc:`/artwork/reloading_and_rebinding`, and :doc:`/areas/sources`.
 
 Adding Artwork
 --------------
@@ -183,7 +189,7 @@ Adding Artwork
 	* - The artwork has no layers with pixels to add.
 	  - Every layer of the file is empty, or has no pixels.
 
-Reloading, Relinking, and Matching
+Reloading, Rebinding, and Matching
 ----------------------------------
 
 .. list-table::
@@ -194,9 +200,9 @@ Reloading, Relinking, and Matching
 	* - Artwork reloaded: *N* updated, *N* added, *N* matched.
 	  - A reload finished.  When some layers need your decision, the message adds ``N need review``.
 	* - Artwork reloaded: *N* updated, *N* added, *N* matched, *N* need review.
-	  - Some layers went missing or were renamed.  They are marked for review in the Sources editor, and are not dropped.
+	  - Some layers went missing or were renamed.  They are marked for review in the Sources area, and are not dropped.
 	* - …some layers now reach past the edges of their meshes.
-	  - Reloaded, relinked, matched, or replaced art grew beyond the mesh over it.  Run Generate Mesh from Art on those drawables.  See :doc:`/modelling/generate_mesh`.
+	  - Reloaded, rebound, matched, or replaced art grew beyond the mesh over it.  Run Generate Mesh from Art on those drawables.  See :doc:`/modelling/generate_mesh`.
 	* - The artwork file(s) have not changed.  No artwork file could be read; nothing was reloaded.
 	  - Nothing to reload, or the files are missing.  Check where they are.
 	* - *N* artwork file(s) changed on disk.  Press Reload to take the changes.
@@ -204,16 +210,16 @@ Reloading, Relinking, and Matching
 	* - *N* artwork file(s) changed since they were last read.  Press Reload to take the changes.
 	  - The same, found when the puppet file was opened.
 	* - *name* is no longer where the puppet read it.
-	  - The file was moved or deleted.  Relink or replace it.
-	* - Art relinked and reloaded.  Art relinked; its artwork could not be read, so the art did not change.  Art relinked; its artwork could not be read, so the puppet's copy of the layer was used.
-	  - The result of a relink.  The last two mean that the file was not read.
+	  - The file was moved or deleted.  Rebind or replace it.
+	* - Art rebound and reloaded.  Art rebound; its artwork could not be read, so the art did not change.  Art rebound; its artwork could not be read, so the puppet's copy of the layer was used.
+	  - The result of a rebind.  The last two mean that the file was not read.
 	* - *N* layer(s) matched, *N* left for review.
 	  - The result of Match Automatically.
 	* - No artwork could be read, from its file or from this puppet; nothing was matched.
 	  - There was nothing to match with.  Check the files.
 	* - No binding matched confidently enough; the suggestions are on the rows that need review.
-	  - The suggestions are on the rows that need review in the Sources editor.
-	* - Nothing left to match against: every candidate layer is already bound.  Adjust Match Threshold on the reload's strip, or relink manually.
+	  - The suggestions are on the rows that need review in the Sources area.
+	* - Nothing left to match against: every candidate layer is already bound.  Adjust Match Threshold on the reload's strip, or rebind manually.
 	  - Every layer already has art.
 	* - Artwork replaced: *N* layer(s) reloaded by key, *N* matched, *N* left for review.
 	  - The result of Replace Artwork.

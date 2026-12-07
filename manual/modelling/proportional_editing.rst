@@ -4,7 +4,7 @@ Proportional Editing
 
 Proportional editing moves, rotates, or scales the vertices near the selection along with it, with less effect the farther away they are.  For example, moving one vertex of a cheek also moves the vertices around it, so the change blends into the rest of the mesh.
 
-It works with Grab, Rotate, and Scale in Edit Mode and Pose Mode, on vertices and on lattice points.  It is not available in Object Mode.  The UV Editor has it too.  See :doc:`/editors/uv_editor/editing`.
+It works with Grab, Rotate, and Scale in Edit Mode and Pose Mode, on vertices and on lattice points.  It is not available in Object Mode.  The UV Editor has it too.  See :doc:`/areas/uv_editor/editing`.
 
 .. video:: /images/modelling/proportional.mp4
 	:caption: Proportional editing during a grab.
@@ -72,7 +72,7 @@ The **size** is how far the influence reaches from the selection.  It is a dista
 * :guilabel:`Proportional Size` - The field in the dropdown in the header.
 * **Operation strip** - Changes the size after the transform.  See `Adjusting After the Fact`_.
 
-The UV Editor has its own size, which is measured in texels.  See :doc:`/editors/uv_editor/editing`.
+The UV Editor has its own size, which is measured in texels.  See :doc:`/areas/uv_editor/editing`.
 
 Connected Only
 ==============
@@ -95,4 +95,4 @@ Proportional editing does not apply to :guilabel:`Duplicate`, :guilabel:`Rip`, o
 
 	* :doc:`/modelling/transforming`
 	* :doc:`/interface/operation_strip`
-	* :doc:`/editors/uv_editor/editing`
+	* :doc:`/areas/uv_editor/editing`

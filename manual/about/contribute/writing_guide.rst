@@ -38,7 +38,7 @@ Page Outlines
 
 Every page starts as an outline: a title, a ``todo`` that says what the page covers, and the empty headings it will be written under.  Fill in the sections under the headings and delete the ``todo`` when the page is done.
 
-Use the name the Umamo window shows for anything on screen, such as a menu row, a button, or a section of the Properties editor.  The strings are in ``module/ui/src/commonMain/composeResources/values/strings.xml`` in the Umamo repository.
+Use the name the Umamo window shows for anything on screen, such as a menu row, a button, or a section of the Properties area.  The strings are in ``module/ui/src/commonMain/composeResources/values/strings.xml`` in the Umamo repository.
 
 Roles for Keys, Menus, and Labels
 =================================
@@ -107,7 +107,7 @@ End each page with a ``seealso`` block that links to the related pages.  Link wi
 
 	.. seealso::
 
-		* :doc:`/editors/outliner`
+		* :doc:`/areas/outliner`
 
 Screenshots
 ===========

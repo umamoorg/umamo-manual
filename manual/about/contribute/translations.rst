@@ -7,7 +7,7 @@ There are two things to translate: Umamo's interface, and this manual.  Human tr
 Languages Today
 ===============
 
-Umamo's interface is available in four languages.
+Umamo's interface is available in seven languages.
 
 .. list-table::
 	:header-rows: 1
@@ -20,13 +20,22 @@ Umamo's interface is available in four languages.
 	  - Everything.  It is the default.
 	* - Japanese
 	  - 日本語
-	  - Almost everything.
+	  - Everything.
 	* - Korean
 	  - 한국어
-	  - A little over half.
+	  - Everything.
 	* - French
 	  - Français
-	  - About two thirds.
+	  - Everything.
+	* - Simplified Chinese
+	  - 简体中文
+	  - A little over half.
+	* - Traditional Chinese
+	  - 繁體中文
+	  - Nothing yet.  It is in the list, and the interface stays in English.
+	* - Indonesian
+	  - Bahasa Indonesia
+	  - Everything.
 
 These figures are for Umamo |release|.  Translators are thanked on the :doc:`Credits </appendices/credits>` page.
 
@@ -65,7 +74,7 @@ To add a language that Umamo does not have yet:
 
 #. Copy ``values/strings.xml`` into a new folder named ``values-`` followed by the language code, such as ``values-es`` for Spanish.  Translate the strings as described above.
 #. Add the language to the list in ``UI_LANGUAGE_ENDONYMS``, in ``module/ui/src/commonMain/kotlin/org/umamo/ui/l10n/AppLocale.kt``.  The entry is the language code and the name of the language in that language, as in ``"fr" to "Français"``.  The name is shown as it is written there, whatever language Umamo is using, so that someone who cannot read the current language can still find their own.
-#. Start Umamo from the source, choose the language in :menuselection:`Edit --> Settings…`, and look through the interface.  Translated text is often longer or shorter than the English, so check that it still fits in the panels and buttons.  The README in the source code repository explains how to build and run Umamo.
+#. Start Umamo from the source, choose the language in :menuselection:`Edit --> Settings…`, and look through the interface.  Translated text is often longer or shorter than the English, so check that it still fits in the areas and buttons.  The README in the source code repository explains how to build and run Umamo.
 
 Translating This Manual
 =======================

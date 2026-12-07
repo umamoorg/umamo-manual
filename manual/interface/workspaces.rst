@@ -12,9 +12,9 @@ Modelling
 
 The workspace that Umamo opens in.  It is made for building and keying a rig:
 
-* The **Parameters** editor is on the left, in a narrow column.
+* The **Parameters** area is on the left, in a narrow column.
 * The **2D Viewport** is in the middle, above the **Keyform Sheet**.
-* The **Outliner** is on the right, above the **Properties** editor.
+* The **Outliner** is on the right, above the **Properties** area.
 
 Texture
 -------
@@ -23,7 +23,7 @@ The workspace for the texture atlas and the artwork that feeds it:
 
 * Two **UV Editors**, one above the other, are on the left.  Each one chooses for itself which atlas page or source layer to show.
 * The **2D Viewport** is in the middle.
-* The **Sources** editor, the **Outliner**, and the **Properties** editor are in a column on the right, from top to bottom.
+* The **Sources** area, the **Outliner**, and the **Properties** area are in a column on the right, from top to bottom.
 
 .. figure:: /images/interface/default_workspace.png
 
@@ -76,6 +76,15 @@ The Workspace menu has the commands that work on workspaces.  They are in the co
 	* - :guilabel:`Reset Workspace`
 	  - —
 	  - See `Reset Workspace`_.
+	* - :guilabel:`Rename`
+	  - —
+	  - Renames the current workspace, as a double-click on its tab does.
+	* - :guilabel:`Duplicate`
+	  - —
+	  - Copies the current workspace into a new tab.
+	* - :guilabel:`Delete`
+	  - —
+	  - Removes the current workspace.  Greyed out when it is the only one.
 	* - :guilabel:`Import Workspace…`
 	  - —
 	  - See `Exporting and Importing Workspaces`_.
@@ -86,7 +95,7 @@ The Workspace menu has the commands that work on workspaces.  They are in the co
 	  - —
 	  - See `Exporting and Importing Workspaces`_.
 
-The shortcuts are those of the default keymap.  See :doc:`/interface/keymap`.
+The command palette lists the three tab commands as :guilabel:`Rename Workspace`, :guilabel:`Duplicate Workspace`, and :guilabel:`Delete Workspace`.  They have no default shortcut, but you can give them one.  The shortcuts are those of the default keymap.  See :doc:`/interface/keymap`.
 
 Reset Workspace
 ===============
@@ -125,9 +134,9 @@ An export saves the layout as it is on screen, including a change that you made 
 What a Workspace Remembers
 ==========================
 
-A workspace remembers how its areas are divided: The splits, the size of each area, and which editor each area shows.  It also remembers its name, and the position of its tab.  Umamo saves all of that in your settings as you change it, so the next start has the same tabs.  See :doc:`/getting_started/configuration`.
+A workspace remembers how its areas are divided: The splits, the size of each area, and the type of each area.  It also remembers its name, and the position of its tab.  Umamo saves all of that in your settings as you change it, so the next start has the same tabs.  See :doc:`/getting_started/configuration`.
 
-A workspace does not remember what is in the editors.  The pan and zoom of a viewport, the open branches of the Outliner, the filters, and the other state of each area belong to the puppet file that you have open, and are saved in it.  See :doc:`/files/uma`.
+A workspace does not remember what is in the areas.  The pan and zoom of a viewport, the open branches of the Outliner, the filters, and the other state of each area belong to the puppet file that you have open, and are saved in it.  See :doc:`/files/uma`.
 
 .. seealso::
 

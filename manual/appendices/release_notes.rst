@@ -20,14 +20,14 @@ Added
 * **Keymap, UI** - :guilabel:`Hide Unselected` (:kbd:`Shift-H`) and :guilabel:`Unhide All` (:kbd:`Alt-H`) are new commands.
 * **Operation Strip** - Grabbing lattice points now has a :guilabel:`Move Depth` option.
 * **Outliner** - Deformers now have a visibility toggle.
-* **Parameters** - The context menu of a parameter has a :guilabel:`Control` submenu, to override the preference with a slider, dial, pad, or two dials.
-* **Parameters** - Repeating parameters are now implemented.  They show a circular dial and draw in their own accent color.
+* **Parameters** - The context menu of a parameter has a :guilabel:`Control` submenu, to override the setting with a slider, dial, pad, or two dials.
+* **Parameters** - Repeating parameters are now implemented.  They show a circular dial and draw in their own accent color.  See :doc:`/rigging/parameters`.
 * **Parameters** - Dragging the slider or the 2D pad of a repeating parameter past an end wraps the pointer around to the other end.
 * **Parameters** - The 2D pad shows the keys of its parameters as lines and pips.  Hold :kbd:`Ctrl` while dragging to snap to them.
 * **Parameters** - Each parameter can now hold a note.  Umamo also handles the parameter description field of a CMO3.
 * **Pose Mode** - 3D Depth Rotation can change the lattice surface shape between unchanged, flat, cylinder, or sphere.
 * **Pose Mode** - 3D Depth Rotation can set the Y axis depth forwards or backwards, to set the Y origin of a warp lattice rotation.
-* **Pose Mode** - :guilabel:`To Shape (Cylinder)` and :guilabel:`To Shape (Sphere)` bend the lattice of a warp deformer into those shapes.
+* **Pose Mode** - :guilabel:`To Shape (Cylinder)` and :guilabel:`To Shape (Sphere)` bend the lattice of a warp deformer into those shapes.  See :doc:`/rigging/depth_rotation`.
 * **Properties** - The relation pickers (:guilabel:`Masked By`, :guilabel:`Parent Deformer`, and :guilabel:`Parent Part`) now have context menus.
 * **Properties** - The :guilabel:`Parent Deformer` relation picker can now pick from the deformers in the 2D Viewport and the Outliner.
 * **Settings** - The keybindings interface has been revamped, with categories and search.
@@ -36,7 +36,7 @@ Added
 * **UI** - The command palette now shows the icon of each command beside its name.
 * **UI** - The status bar now shows a progress bar while a CMO3 or a MOC3 is exported.
 * **UI** - Viewport Overlays has a new Lattice section.  :guilabel:`Dim Back-Facing` and :guilabel:`Back-Facing Opacity` dim the back sides of the lattice, to show which cells are facing away.
-* **UI** - The cursor now shows a busy hourglass while opening, saving, importing, or exporting.
+* **UI** - The pointer now shows a busy hourglass while opening, saving, importing, or exporting.
 
 Changed
 -------
@@ -47,7 +47,7 @@ Changed
 * **Parameters** - Scrubbing the number field of a parameter now previews the pose live.
 * **Settings** - The unused Off-key colors have been removed from the Mesh Editing colors.
 * **Settings** - The Settings window has been redesigned to match the rest of the interface, and settings now have tooltip descriptions.
-* **UI** - Clicking the decrease and increase chevrons on a number input now changes it by a tenth of a step.
+* **UI** - Clicking the decrease and increase chevrons on the value field of a parameter now changes it by about a tenth of its range.
 * **UI** - Dragging a workspace tab now slides the other tabs aside to show where it will land.
 * **UI** - A menu bar entry or a command button is now grayed out exactly when its command is unavailable, such as :menuselection:`File --> Import --> Artwork…` with a MOC3 open.
 * **UI** - Pie menus now place their choices clockwise from West in numerical order, so that the numeric input choice is in the same place on every pie menu.
@@ -120,7 +120,7 @@ Changed
 * **Source Artwork** - Adding artwork to a puppet that was created from an imported MOC3 is now refused, and a notice says to export a CMO3 and add the artwork to that.
 * **Splash Screen** - New splash screen art by RAHIBIZ.
 * **UI** - The mode dropdown chip of the 2D Viewport is now pinned instead of collapsing into the more chip.
-* **UI** - The Object and Data tabs of the Properties editor show the active item when several are selected, and keep showing the last active item after a deselect.
+* **UI** - The Object and Data tabs of the Properties area show the active item when several are selected, and keep showing the last active item after a deselect.
 * **UI** - Keybindings can now use the Control key itself, separate from the primary modifier (Command on MacOS).
 
 Fixed
@@ -149,7 +149,7 @@ Added
 -----
 
 * **Format** - A new native UMA file format.  See :doc:`/files/uma`.
-* **Format** - A UMA file remembers the open branches, filters, and tab of each panel, and the texture choice of the UV Editor, per area.
+* **Format** - A UMA file remembers the open branches, filters, and tab of each area, and the texture choice of the UV Editor.
 * **Format** - A UMA file reopens to the pose, the selection, the mode, the cursors, the pivot and proportional editing settings, and the pan and zoom of each viewport that it was saved with.
 * **Format** - The ``.uma`` file type is now declared for the desktop packages, for Android, and in the freedesktop files of the Linux build, which register it per user.
 * **UI** - A Quick Setup splash screen opens on first launch, to select the basic settings.
@@ -159,14 +159,14 @@ Added
 * **UI** - Files can now be dragged and dropped on the window.  Puppet files are opened, and artwork is added to the open puppet.
 * **UI** - When a text entry box is active, the mouse cursor now shows the text entry cursor everywhere, to show that text entry is active.
 * **UI** - :guilabel:`Previous Workspace` and :guilabel:`Next Workspace` are now in the Workspace menu.
-* **UI** - The Properties editor and the Operation Strip now have hover tooltips.
+* **UI** - The Properties area and the Operation Strip now have hover tooltips.
 * **UI** - At startup, a notification with instructions appears if the memory option is not set or there is not enough system RAM.  This applies to JAR based distributions.
 * **UI** - The text of an alert can now be selected and copied.
 * **UI** - :menuselection:`Help --> Check for Updates…` checks for a newer version.  There is also an update check on startup, which can be turned off.  See :doc:`/getting_started/updating`.
 * **Parameters** - The parameters are now searchable.
 * **Source Artwork** - The operation strip now offers to adjust the canvas placement of imported artwork to an existing puppet.  The alignment and the offset can be changed.
-* **Source Artwork** - Hovering a layer, art, or drawable row in the Sources editor previews its art.
-* **Source Artwork** - A new Import preference shows the layer positions of the Sources editor measured from the world axes, instead of from the top-left corner of the artwork file.
+* **Source Artwork** - Hovering a layer, art, or drawable row in the Sources area previews its art.
+* **Source Artwork** - A new Import preference shows the layer positions of the Sources area measured from the world axes, instead of from the top-left corner of the artwork file.
 * **Export** - Image export of the current 2D Viewport, with options for transparent, solid, and grid backgrounds.
 * **Diagnostics** - Desktop sessions now write the log into the ``umamo/logs`` directory.
 * **Diagnostics** - :menuselection:`Help --> Open Log Folder…` opens the folder that holds the session logs.
@@ -184,13 +184,13 @@ Changed
 * **UI** - Add Artwork and Import Artwork are standardized to one command, which imports and adds artwork to the open puppet.
 * **UI** - Confirmation dialogs now have custom button names and actions, along with a new third button.
 * **UI** - Clicking away from all text input fields now commits the change and ends text entry, so that it no longer eats other inputs.
-* **UI** - The command palette now lists only the commands that apply to the editor area under the pointer.  For example, :guilabel:`Mirror UVs` no longer shows while a mesh is edited in the 2D Viewport.
-* **UI** - The shortcut suggestions of the status bar now follow the editor area under the pointer.  This is the first version of this feature, and it will be improved.
+* **UI** - The command palette now lists only the commands that apply to the area under the pointer.  For example, :guilabel:`Mirror UVs` no longer shows while a mesh is edited in the 2D Viewport.
+* **UI** - The shortcut suggestions of the status bar now follow the area under the pointer.  This is the first version of this feature, and it will be improved.
 * **UI** - The popup overlap picker now uses the name of the drawable, with the name of the part in parentheses.
 * **UI** - Buttons now use the accent color when pressed.
-* **UI** - Positions in the Properties editor are now measured from the world axes, and the Origin fields place those axes from the bottom-left corner of the canvas.
+* **UI** - Positions in the Properties area are now measured from the world axes, and the Origin fields place those axes from the bottom-left corner of the canvas.
 * **UI** - Before the 2D cursor is placed, the 2D Cursor pivot now turns about the world origin, the same point that the cursor snaps already used, instead of the median of the selection.
-* **UI** - Committing an edit now redraws only the panels and rows that show what changed.  Before, every area updated.
+* **UI** - Committing an edit now redraws only the areas and rows that show what changed.  Before, every area updated.
 * **UV Editor** - Clicking inside a UV island in Object Mode now selects it even where its texture is transparent.  Where islands overlap, the one with visible art under the cursor still wins.
 * **UV Editor** - Switching to another page or layer for the first time refits the camera, then remembers the camera position from there on.
 * **UV Editor** - :guilabel:`Fit View` now also frames meshes that sit past the edge of the atlas page.
@@ -211,7 +211,7 @@ Fixed
 
 * **UI** - Escape closed the settings before the confirmation dialog.  It now closes the dialog first.
 * **UI** - Unsaved changes were lost when opening a new puppet, because the check for unsaved changes was broken.
-* **UI** - The state of a panel (open branches, filters, and the texture choice of the UV Editor) no longer resets when switching workspace tabs.
+* **UI** - The state of an area (open branches, filters, and the texture choice of the UV Editor) no longer resets when switching workspace tabs.
 * **UI** - Pressing Escape while rebinding a key would close the settings instead of only cancelling the rebind.
 * **UI** - The clear button of the keybindings editor no longer sits underneath the scrollbar.
 * **UI** - Double-clicking a workspace tab after reordering the tabs now renames the tab that was clicked, instead of the tab that used to be in that spot.
@@ -272,19 +272,19 @@ Added
 * **Texture Atlas** - The options of :guilabel:`Repack Atlas` can now be adjusted after it runs, from a small settings strip in the corner of the viewport or the UV Editor (or with :kbd:`F9`).  They are :guilabel:`Max Page Size`, rotation, gutter, extrusion, :guilabel:`Alpha Threshold`, and the square, power-of-two, and shrink-to-fit flags.  The strip re-runs the repack instantly from where it started, instead of asking for the options in a dialog first.  Add Artwork, Reload, Match Automatically, and moving, rotating, and scaling placed artwork get the same adjustable strip for their own settings: :guilabel:`Alpha Threshold`, Birth Mesh Margin, Match Threshold, and the move, rotate, and scale amounts.
 * **UI** - A new Operation Strip appears after the last operation in the focused 2D Viewport or UV Editor, to make adjustments.
 * **Parameters** - New default seed parameters are applied when artwork is imported for the first time.
-* **Source Artwork** - A new Sources editor lists every artwork file behind a puppet.  It shows the layers of each file with a bound, bound-by-name, or unbound status as a traffic-light colored icon, the tiles and drawables under each bound layer, and an :guilabel:`Unbound Art` group for anything left over.  A filter shows Unbound, Missing, or Needs Review.
+* **Source Artwork** - A new Sources area lists every artwork file behind a puppet.  It shows the layers of each file with a bound, bound-by-name, or unbound status as a traffic-light colored icon, the tiles and drawables under each bound layer, and an :guilabel:`Unbound Art` group for anything left over.  A filter shows Unbound, Missing, or Needs Review.
 * **Source Artwork** - A new :menuselection:`File --> Import --> Artwork…` command opens a PSD, CLIP, or Krita (KRA) file, or a flat PNG, BMP, JPEG, WebP, or TIFF, straight in as an editable rig.
 * **Source Artwork** - An automatic birth mesh is created for every new drawable on a fresh import.
-* **Source Artwork** - The Reload button in the header of the Sources editor re-reads every artwork file that is still on disk, and folds in what changed.  The tile of a matched layer gets the new pixels, an untouched area is re-cut from the new art, and a hand-edited mesh keeps its vertices and keeps sampling the same spot on the canvas.  A layer that went missing or was renamed is never silently dropped from the rig, but left alone and flagged for review.  A puppet that was imported from a CMO3 can still relink and reload from its own original layers when the source file is not at its recorded path or fails to read, by falling back to the layer images that are embedded in the CMO3.
+* **Source Artwork** - The Reload button in the header of the Sources area re-reads every artwork file that is still on disk, and folds in what changed.  The tile of a matched layer gets the new pixels, an untouched area is re-cut from the new art, and a hand-edited mesh keeps its vertices and keeps sampling the same spot on the canvas.  A layer that went missing or was renamed is never silently dropped from the rig, but left alone and flagged for review.  A puppet that was imported from a CMO3 can still relink and reload from its own original layers when the source file is not at its recorded path or fails to read, by falling back to the layer images that are embedded in the CMO3.
 * **Source Artwork** - Artwork files can now be watched for changes, to reload automatically or to notify you to reload.  See the :guilabel:`Import` category of the settings.
-* **Source Artwork** - A new :guilabel:`Match Automatically` command scores every layer that went missing from a reload against the rest of the file, by name, folder, position, size, and pixel content, and proposes a match right on its row in the Sources editor.
+* **Source Artwork** - A new :guilabel:`Match Automatically` command scores every layer that went missing from a reload against the rest of the file, by name, folder, position, size, and pixel content, and proposes a match right on its row in the Sources area.
 
 Changed
 -------
 
 * **Texture Atlas** - The place of each piece of source artwork on the atlas is now part of the puppet, instead of being derived again every time it is opened, so it can be edited, undone, and written back out.
 * **MOC3 to CMO3 conversion** - The stand-in source puppet that is rebuilt from the atlas pages of a MOC3 now also opens and renders correctly in the official Cubism Editor, including when switching between its layered art and texture atlas display modes.  The export notice now describes what is still lost this way (the layers are baked atlas slices, not the original editable artwork), instead of claiming that the file would not render at all.
-* **Source Artwork** - The relink and file action menus of the Sources editor, and the :guilabel:`Find by Artwork` layer picker of the UV Editor, are rebuilt on the standard menu component of the application.  They gain grouped section headings and a searchable filter for long lists.
+* **Source Artwork** - The relink and file action menus of the Sources area, and the :guilabel:`Find by Artwork` layer picker of the UV Editor, are rebuilt on the standard menu component of the application.  They gain grouped section headings and a searchable filter for long lists.
 
 Fixed
 -----
@@ -341,7 +341,7 @@ Added
 
 * **CMO3 export** - Alpha level support for writing CMO3 files that comply with Cubism 5.4.
 * **MOC3 to CMO3 conversion** - Development level support for writing Cubism 5.4 CMO3 files that were converted from a MOC3.  Source artwork reconciliation is not implemented yet, so the converted files do not display textures in the official Cubism Editor.
-* **Keyform Sheet** - A new editor area for editing the key forms and blend shapes of all keyable properties.
+* **Keyform Sheet** - A new area for editing the key forms and blend shapes of all keyable properties.
 * **Runtime Target** - The :guilabel:`Runtime Target` of the puppet can now be selected, including Ayagami and Cubism 3.0 through 5.4.  Selecting a target automatically hides the features of the UI that are not available for that runtime.  See :doc:`/files/runtime_targets`.
 * **UI** - A context menu (Cut, Copy, Paste, and Select All) on text input fields throughout the UI.  It replaces the built-in Compose menu, which was blocking some context menus.
 * **Viewport** - Super sampling options to toggle off for performance improvements, in the viewport rendering settings.
@@ -349,13 +349,13 @@ Added
 Changed
 -------
 
-* **Properties** - The Properties editor is expanded and updated for the Keyform Sheet.  Missing properties are implemented, and hovering over a property and pressing a shortcut now keys it.
+* **Properties** - The Properties area is expanded and updated for the Keyform Sheet.  Missing properties are implemented, and hovering over a property and pressing a shortcut now keys it.
 
 Fixed
 -----
 
-* **UI** - Dragging a panel splitter gutter no longer lags and fails to work on slow systems.  This was caused by how the movement input was accumulated.
-* **UI** - Dragging a panel splitter gutter now writes the layout settings only after a short delay.
+* **UI** - Dragging the splitter gutter between two areas no longer lags and fails to work on slow systems.  This was caused by how the movement input was accumulated.
+* **UI** - Dragging the splitter gutter between two areas now writes the layout settings only after a short delay.
 
 0.1.0-dev
 =========

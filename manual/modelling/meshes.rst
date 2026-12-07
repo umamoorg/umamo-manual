@@ -10,14 +10,14 @@ What a Drawable Mesh Is
 A mesh is a set of **vertices** joined into **triangles**.  Meshes only have triangles: There are no quads or larger(n-gon) faces.  Each vertex has:
 
 * **Position** - Where the vertex is at rest.
-* **Texture coordinate** - The point of the art that the vertex shows.  Moving a vertex in the viewport keeps its texture coordinate, so the art stretches.  Moving the texture coordinate in the UV Editor does the opposite.  See :doc:`/editors/uv_editor/editing`.
+* **Texture coordinate** - The point of the art that the vertex shows.  Moving a vertex in the viewport keeps its texture coordinate, so the art stretches.  Moving the texture coordinate in the UV Editor does the opposite.  See :doc:`/areas/uv_editor/editing`.
 * **Keyed motion** - How the vertex moves at each key of a keyed mesh and in each blend shape.  The mesh that is drawn is the rest position with the motion of the current pose applied.
 
-A drawable can have no mesh.  It then has nothing to select or edit and is skipped by transforms.  The Data tab of the Properties editor shows ``No mesh`` or the number of vertices and triangles, which the status bar also shows as ``Verts`` and ``Tris``.  See :doc:`/editors/properties/data_tab`.
+A drawable can have no mesh.  It then has nothing to select or edit and is skipped by transforms.  The Data tab of the Properties area shows ``No mesh`` or the number of vertices and triangles, which the status bar also shows as ``Verts`` and ``Tris``.  See :doc:`/areas/properties/data_tab`.
 
 The **topology** of a mesh is how its vertices are joined.  Moving vertices keeps the topology.  The operations on this page change it by adding, removing, or joining vertices.  The motion at every key and in every blend shape is carried along with each vertex, so editing a mesh does not undo a rig that is already keyed.
 
-The mesh being edited is always drawn over the art.  The :guilabel:`Wireframe` overlay also draws the meshes of the other drawables.  See :doc:`/editors/viewport_2d/overlays`.
+The mesh being edited is always drawn over the art.  The :guilabel:`Wireframe` overlay also draws the meshes of the other drawables.  See :doc:`/areas/viewport_2d/overlays`.
 
 Mesh Editing Operators
 ======================
@@ -114,7 +114,7 @@ Rip depends on the position of the pointer, so it is run with its shortcut over 
 The Viewport Context Menu
 =========================
 
-Right-click in the viewport to open a menu of commands for the current mode.  In Edit Mode it has :guilabel:`Merge Vertices` as a submenu, :guilabel:`Connect Vertices`, :guilabel:`Duplicate`, :guilabel:`Select All`, :guilabel:`Invert Selection`, :guilabel:`Select Linked`, :guilabel:`Snap`, :guilabel:`Generate Mesh from Art`, :guilabel:`Generate Quad Mesh`, :guilabel:`Subdivide Lattice`, and :guilabel:`Frame Selected`.  Entries that cannot be used are greyed out.  See :doc:`/editors/viewport_2d/index`.
+Right-click in the viewport to open a menu of commands for the current mode.  In Edit Mode it has :guilabel:`Merge Vertices` as a submenu, :guilabel:`Connect Vertices`, :guilabel:`Duplicate`, :guilabel:`Select All`, :guilabel:`Invert Selection`, :guilabel:`Select Linked`, :guilabel:`Snap`, :guilabel:`Generate Mesh from Art`, :guilabel:`Generate Quad Mesh`, :guilabel:`Subdivide Lattice`, and :guilabel:`Frame Selected`.  Entries that cannot be used are greyed out.  See :doc:`/areas/viewport_2d/index`.
 
 Rip and Vertex Slide are not in the menu because they depend on the position of the pointer.  Use their shortcuts or the command palette.
 
@@ -139,5 +139,5 @@ Current Limitations
 	* :doc:`/modelling/transforming`
 	* :doc:`/modelling/generate_mesh`
 	* :doc:`/rigging/deformers`
-	* :doc:`/editors/uv_editor/editing`
+	* :doc:`/areas/uv_editor/editing`
 	* :doc:`/troubleshooting/common_messages`

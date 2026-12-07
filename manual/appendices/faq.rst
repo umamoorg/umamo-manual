@@ -32,7 +32,7 @@ Features and Roadmap
 ====================
 
 Does Umamo do animation yet?
-	Not yet.  It is a long-term goal.  The modelling tools, the UV editor, and the physics interface come first.
+	Not yet.  It is a long-term goal.  The modelling tools, the UV Editor, and the physics interface come first.
 
 Does Umamo have physics?
 	Not yet.  Umamo does not edit or play physics.  It keeps the physics of a model that has them, and writes them back when you export.  See :doc:`/rigging/physics`.
@@ -45,6 +45,12 @@ Is there an Android or an iPad version?
 
 Can I make rotation deformers, glue, or blend shapes?
 	Not yet.  Umamo keeps them from an import, plays them, and writes them back on export, and it can create warp deformers.  See :doc:`/rigging/index`.
+
+Can a parameter repeat, for a wheel or a tail?
+	Yes.  Turn on :guilabel:`Repeat` in the range editor of the parameter.  See :doc:`/rigging/parameters`.
+
+Can I turn a head in 3D?
+	Umamo is two dimensional, but in Pose Mode a warp lattice can be rotated in depth and wrapped round a cylinder or a sphere.  See :doc:`/rigging/depth_rotation`.
 
 Why are some controls missing?
 	The Runtime Target of the puppet hides the controls of the features that the target version of Cubism cannot play.  Nothing is removed from the puppet.  Set the target to :guilabel:`No Target (All Features)` to see all of them.  See :doc:`/files/runtime_targets`.
@@ -71,7 +77,7 @@ Umamo does not read a newer version of a file format.  Can you add it?
 	Yes, please.  Search the GitHub issues, and if nobody has reported it, open a new issue that describes the problem and attach a sample file.  See :doc:`/troubleshooting/reporting_bugs`.
 
 Can Umamo open UMA files from an older version?
-	Yes, with one exception: UMA files that hold meshes and were saved by version 0.4.0 cannot be read by 0.5.0.  A file from a newer version opens read-only if it needs something that your version lacks.  See :doc:`/files/uma`.
+	Yes, with one exception: UMA files that hold meshes and were saved by version 0.4.0 cannot be read by 0.5.0 or later.  A file from a newer version opens read-only if it needs something that your version lacks.  See :doc:`/files/uma`.
 
 Data Safety
 ===========
@@ -95,7 +101,7 @@ Where are my settings, and how do I reset them?
 	In the ``settings.json`` file of your user folder.  Quit Umamo and delete it to go back to the defaults.  See :doc:`/getting_started/configuration`.
 
 Where are the log files?
-	:menuselection:`Help --> Open Log Folder…` opens the folder.  The newest file is the one to attach to a bug report.  See :doc:`/editors/logs`.
+	:menuselection:`Help --> Open Log Folder…` opens the folder.  The newest file is the one to attach to a bug report.  See :doc:`/areas/logs`.
 
 How do I change the language?
 	Open :menuselection:`Edit --> Settings…`, choose the :guilabel:`Interface` category, and set :guilabel:`Language`.  See :doc:`/interface/settings`.
@@ -103,11 +109,14 @@ How do I change the language?
 How do I change a shortcut, or choose another set of shortcuts?
 	In the :guilabel:`Keybindings` category of Settings.  See :doc:`/interface/keymap`, and :doc:`/appendices/default_shortcuts` for the lists.
 
+My shortcuts went back to the defaults after I updated.  Why?
+	Version 0.6.0 stores changed shortcuts in a new way, so the ones that you changed in 0.5.0 or earlier are back on the preset.  Set them again in the :guilabel:`Keybindings` category.  See :doc:`/interface/keymap`.
+
 How do I put the windows back where they were?
-	Choose :menuselection:`Workspace --> Reset Workspace`.  See :doc:`/interface/workspaces`.
+	Choose :menuselection:`Workspace --> Reset Workspace`, which puts the areas of the current workspace back to its starting layout.  See :doc:`/interface/workspaces`.
 
 How do I turn off the check for updates?
-	Clear :guilabel:`Check for updates when Umamo starts`, in the :guilabel:`Interface` category of Settings.  See :doc:`/getting_started/updating`.
+	Clear :guilabel:`At Startup`, under :guilabel:`Check for Updates` in the :guilabel:`Interface` category of Settings.  See :doc:`/getting_started/updating`.
 
 Platforms
 =========

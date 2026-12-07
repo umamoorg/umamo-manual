@@ -54,14 +54,14 @@ What is edited depends on the selection when Edit Mode is entered:
 #. Otherwise the meshes of the selected drawables are edited.
 #. If nothing selected has a mesh, the drawable that was edited last is selected and edited, or else the first drawable that can be.
 
-The pose is locked in Edit Mode.  The viewport shows the model at its default pose and the Parameters editor shows every slider at its default and locks it.  The parameter values come back when leaving Edit Mode.  Keys can be selected in the Keyform Sheet, but cannot be changed.  See :doc:`/editors/parameters`.
+The pose is locked in Edit Mode.  The viewport shows the model at its default pose and the Parameters area shows every slider at its default and locks it.  The parameter values come back when leaving Edit Mode.  Keys can be selected in the Keyform Sheet, but cannot be changed.  See :doc:`/areas/parameters`.
 
 Pose Mode
 ---------
 
 Pose Mode shapes the lattices of warp deformers at the current pose so that the shape can be keyed.  The pose is not locked: set the pose with the parameters and then shape the lattice at that pose.
 
-Lattice points are moved as they are in Edit Mode.  The new shape is an edit that is **not keyed** until it is stored with :guilabel:`Insert Keyframe` on :kbd:`I` or :guilabel:`Insert Key by Type` on :kbd:`K`.  See :doc:`/rigging/posing_warps`.
+Lattice points are moved as they are in Edit Mode.  The new shape is an edit that is **not keyed** until it is stored with :guilabel:`Insert Key` on :kbd:`I` or :guilabel:`Insert Key by Type` on :kbd:`K`.  See :doc:`/rigging/posing_warps`.
 
 Pose Mode edits the selected warp deformers that are drawn at the current pose.  It can still be entered when there are none, to move the parameters and insert keys.
 
@@ -121,7 +121,7 @@ A mode that cannot be entered leaves the current mode as it is.  In most cases a
 	  - There is nothing in it to edit.
 	* - Edit
 	  - A part or deformer above the warp deformer is hidden.  ``This warp deformer is not drawn at the default pose, so its lattice cannot be edited.``
-	  - Show what is above it.  See :doc:`/editors/outliner`.
+	  - Show what is above it.  See :doc:`/areas/outliner`.
 	* - Edit
 	  - A part or deformer above every selected drawable is hidden.  ``Nothing to edit, every selected drawable is hidden by a parent.``
 	  - Show the parent or select something else.
@@ -137,4 +137,4 @@ A mode that cannot be entered leaves the current mode as it is.  In most cases a
 	* :doc:`/modelling/selecting`
 	* :doc:`/modelling/transforming`
 	* :doc:`/rigging/posing_warps`
-	* :doc:`/editors/viewport_2d/index`
+	* :doc:`/areas/viewport_2d/index`

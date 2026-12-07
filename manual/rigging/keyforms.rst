@@ -2,7 +2,7 @@
 Keyforms
 ********
 
-A **keyform** stores what an object, or one of its properties, looks like at a particular value of a parameter.  Keyforms are stored at the values that matter and Umamo blends between them.  For example, a head with keyforms at Angle X of -30, 0, and 30 turns smoothly through every value in between.  See :doc:`/editors/parameters` for the sliders and :doc:`/editors/keyform_sheet` for viewing and rearranging the keys.
+A **keyform** stores what an object, or one of its properties, looks like at a particular value of a parameter.  Keyforms are stored at the values that matter and Umamo blends between them.  For example, a head with keyforms at Angle X of -30, 0, and 30 turns smoothly through every value in between.  See :doc:`/areas/parameters` for the sliders and :doc:`/areas/keyform_sheet` for viewing and rearranging the keys.
 
 Keyform Grids
 =============
@@ -37,20 +37,20 @@ The keyform at the default of every parameter is the rest shape of the object, w
 
 	Warp deformer with its key information in the Parameters, Keyform Sheet, and Properties areas.
 
-Insert and Delete Keyframes
-===========================
+Insert and Delete Keys
+======================
 
 To insert a key, set the pose, edit the object at that pose, and then key it:
 
-#. **Target the parameter** - Click its grip or an empty part of its island in the Parameters editor.  The key is inserted on the targeted parameter.  If two are targeted, as with a linked pad, Umamo asks which one.  A notice is shown if none is targeted.
+#. **Target the parameter** - Click its grip or an empty part of its island in the Parameters area.  The key is inserted on the targeted parameter.  If two are targeted, as with a linked pad, Umamo asks which one.  A notice is shown if none is targeted.
 #. **Move the parameter** - Set it to the value for the key.
-#. **Edit** - For a property, type a value into its field in the Properties editor.  For the lattice of a warp, shape it in Pose Mode.  The edit is **pending** until it is keyed.  It is shown, but it is lost when the parameter is moved.
+#. **Edit** - For a property, type a value into its field in the Properties area.  For the lattice of a warp, shape it in Pose Mode.  The edit is **pending** until it is keyed.  It is shown, but it is lost when the parameter is moved.
 #. **Key** - Press :kbd:`I` with the pointer over the field, the track, or the viewport.
 
 The first key of a property on a parameter also adds keys at the minimum, default, and maximum of the parameter that store the current value, so nothing changes at the other values.  If the pose is between two existing keys, a key that keeps the current blend is inserted there first and then takes the edit, so inserting a key does not change the blend around it.  A lattice that is keyed on other parameters as well gets a key on each of them where the pose is not on a key, and the new shape is stored in the one cell at the pose.
 
-Insert Keyframe
----------------
+Insert Key
+----------
 
 .. admonition:: Reference
 	:class: refbox
@@ -61,14 +61,14 @@ Insert Keyframe
 
 Keys what is under the pointer:
 
-* **Field in the Properties editor** - Keys the field at the pose.  If the field has a pending edit, the edit is what the key stores.  Otherwise the key stores the current value of the field.
+* **Field in the Properties area** - Keys the field at the pose.  If the field has a pending edit, the edit is what the key stores.  Otherwise the key stores the current value of the field.
 * **Track in the Keyform Sheet** - Inserts a key at the value under the pointer that keeps the shape of the track.  If the object has a pending edit, the edit is keyed at the pose instead, wherever the pointer is on the track.
 * **2D Viewport in Pose Mode** - Keys the lattice of every posed warp, along with any pending opacity or color edits of those warps.  See :doc:`/rigging/posing_warps`.
 
 A notice is shown if nothing under the pointer can be keyed.
 
-Delete Keyframe
----------------
+Delete Key
+----------
 
 .. admonition:: Reference
 	:class: refbox
@@ -77,9 +77,9 @@ Delete Keyframe
 	:Menu: Context menu
 	:Shortcut: :kbd:`Alt-I`
 
-Removes a key from the same three places as :guilabel:`Insert Keyframe`:
+Removes a key from the same three places as :guilabel:`Insert Key`:
 
-* **Field in the Properties editor** - Removes the key at the pose.
+* **Field in the Properties area** - Removes the key at the pose.
 * **Track in the Keyform Sheet** - Removes the key under the pointer.
 * **2D Viewport in Pose Mode** - Removes the key at the pose from every posed warp.
 
@@ -114,7 +114,7 @@ The same choices are available as the commands :guilabel:`Insert Lattice Key`, :
 Editing Keys on the Sheet
 =========================
 
-Keys are viewed and rearranged in the Keyform Sheet.  Drag a mark to move its key along the parameter, or nudge it with :kbd:`Left` and :kbd:`Right`.  Use :guilabel:`Delete Keyframe` to remove a key and :guilabel:`Insert Keyframe` to add one at a value.  Moving a key changes the value at which its keyform applies but not the keyform.  A key can be moved past its neighbors.  Keys cannot be inserted, removed, or moved in Edit Mode.  See :doc:`/editors/keyform_sheet`.
+Keys are viewed and rearranged in the Keyform Sheet.  Drag a mark to move its key along the parameter, or nudge it with :kbd:`Left` and :kbd:`Right`.  Use :guilabel:`Delete Key` to remove a key and :guilabel:`Insert Key` to add one at a value.  Moving a key changes the value at which its keyform applies but not the keyform.  A key can be moved past its neighbors.  Keys cannot be inserted, removed, or moved in Edit Mode.  See :doc:`/areas/keyform_sheet`.
 
 Current Limitations
 ===================
@@ -122,13 +122,13 @@ Current Limitations
 * Only the lattice of a warp can be shaped at a pose.  The mesh of a drawable and the pivot of a rotation deformer cannot be keyed by hand.  The keys that they have from an imported model can be moved, removed, and inserted in the Keyform Sheet, and an inserted key keeps the existing shape.
 * There is no automatic keying.  An edit to a keyed field is pending until :kbd:`I` is pressed.
 * The keys of a blend shape are shown as squares and cannot be selected or moved.  See :doc:`/rigging/blend_shapes`.
-* The intensity of a glue can be keyed in the Keyform Sheet, but has no field in the Properties editor.  See :doc:`/rigging/glue`.
+* The intensity of a glue can be keyed in the Keyform Sheet, but has no field in the Properties area.  See :doc:`/rigging/glue`.
 * Blending between keys is always linear.
 
 .. seealso::
 
 	* :doc:`/rigging/posing_warps`
-	* :doc:`/editors/keyform_sheet`
-	* :doc:`/editors/properties/index`
+	* :doc:`/areas/keyform_sheet`
+	* :doc:`/areas/properties/index`
 	* :doc:`/rigging/parameters`
 	* :doc:`/rigging/blend_shapes`

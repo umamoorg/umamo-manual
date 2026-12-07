@@ -11,7 +11,7 @@ Quick Setup opens over the window the first time Umamo launches when there is no
 
 To open it again, choose :menuselection:`Help --> Quick Setup…` or you can change the settings later in :menuselection:`Edit --> Settings…`, in the :guilabel:`Interface` category.
 
-.. figure:: /images/getting_started/quick_setup.png
+.. figure:: /images/getting_started/quick_setup.webp
 
 	Quick Setup.
 
@@ -46,7 +46,7 @@ Chooses between :guilabel:`Dark`, :guilabel:`Light`, or :guilabel:`System` which
 Check for Updates
 -----------------
 
-:guilabel:`Check for updates when Umamo starts` is turned on by default.  When it is on, Umamo will check GitHub once a day whether a newer release is available and inform you when one is available.  This check is the only feature in Umamo that uses the network.  Use :menuselection:`Help --> Check for Updates…` to check for an update manually.  See :doc:`/getting_started/updating`.
+:guilabel:`At Startup` is turned on by default.  When it is on, Umamo will check GitHub once a day whether a newer release is available and inform you when one is available.  This check is the only feature in Umamo that uses the network.  Use :menuselection:`Help --> Check for Updates…` to check for an update manually.  See :doc:`/getting_started/updating`.
 
 A New Puppet Opens
 ==================
@@ -57,13 +57,13 @@ Umamo always starts to a new puppet.  If you start it without a file, it will be
 
 	Umamo after the first start with an empty puppet in the Modelling workspace.
 
-The window is divided into areas and each area shows one editor.  Umamo starts in the Modelling workspace:
+The window is divided into areas, and each area has a type.  Umamo starts in the Modelling workspace:
 
-* The **Parameters** editor is on the left.
+* The **Parameters** area is on the left.
 * The **2D Viewport**, where the model is drawn, is in the middle, above the **Keyform Sheet**.
-* The **Outliner** is on the right, above the **Properties** editor.
+* The **Outliner** is on the right, above the **Properties** area.
 
-The tabs along the top switch between workspaces.  There are three default workspaces: Modelling, Texture, and Physics.  The viewport is empty and the editors have nothing to show because the puppet does not have any content yet.  Adding artwork or importing a model will fill them with puppet contents.  See :doc:`/interface/window_system` and :doc:`/interface/workspaces`.
+The tabs along the top switch between workspaces.  There are three default workspaces: Modelling, Texture, and Physics.  The viewport is empty and the areas have nothing to show because the puppet does not have any content yet.  Adding artwork or importing a model will fill them with puppet contents.  See :doc:`/interface/window_system` and :doc:`/interface/workspaces`.
 
 Opening Your First File
 =======================

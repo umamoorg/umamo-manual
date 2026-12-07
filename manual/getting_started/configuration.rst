@@ -41,9 +41,9 @@ What It Stores
 	* - ``localization``
 	  - The language of the interface.
 	* - ``input.keybinding``
-	  - The keyboard shortcut preset and changed shortcuts.
+	  - The keyboard shortcut preset and the shortcuts that you changed, listed by command.  See :doc:`/interface/keymap`.
 	* - ``interface``
-	  - The theme, the number of undo steps, the layout of the workspaces, and the size and place of the window.
+	  - The theme, the number of undo steps, the control of repeating parameters, which cards of Settings are folded, the layout of the workspaces, and the size and place of the window.
 	* - ``viewport``
 	  - The zoom steps, the grids, colors, and others.
 	* - ``import``
@@ -72,7 +72,7 @@ Umamo writes a log file for each session to a ``logs`` folder:
 	* - Linux
 	  - ``~/.local/share/umamo/logs``, or ``$XDG_DATA_HOME/umamo/logs`` when that variable is set
 
-:menuselection:`Help --> Open Log Folder…` opens this folder.  Umamo keeps the logs of the last ten sessions.  When reporting bugs please attach the newest file.  Note, log folders may contain personal information such as your user profile folder name.  See :doc:`/troubleshooting/reporting_bugs` and :doc:`/editors/logs`.
+:menuselection:`Help --> Open Log Folder…` opens this folder.  Umamo keeps the logs of the last ten sessions.  When reporting bugs please attach the newest file.  Note, log folders may contain personal information such as your user profile folder name.  See :doc:`/troubleshooting/reporting_bugs` and :doc:`/areas/logs`.
 
 Resetting Settings
 ==================
@@ -95,7 +95,7 @@ Window and Layout Persistence
 
 **The window.**  When you close the window Umamo saves its size, its position on the screen, and whether it is maximized.  A maximized window remembers the size it had before and returns to it when you unmaximize it.
 
-**The layout.**  The workspaces are saved as you change them.  This includes which workspace is active, the tab names, the order of the tabs, how each is split into areas, the size of the areas, and which editor each area shows.  See :doc:`/interface/workspaces`.
+**The layout.**  The workspaces are saved as you change them.  This includes which workspace is active, the tab names, the order of the tabs, how each is split into areas, the size of the areas, and the type of each area.  See :doc:`/interface/workspaces`.
 
 **Moving a layout.**  A layout is part of ``settings.json`` which can be exported to a file of its own to share it or to move it to another computer:
 

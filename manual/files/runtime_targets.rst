@@ -18,7 +18,7 @@ A target limits what you can *author*.  It does not delete any existing authored
 Choosing a Target
 =================
 
-The :guilabel:`Target` list is in the :guilabel:`Runtime` section of the Puppet tab of the Properties editor.  See :doc:`/editors/properties/document_tab`.  Changing it is an undoable step that the History editor labels ``Set Runtime Target``.
+The :guilabel:`Target` list is in the :guilabel:`Runtime` section of the Puppet tab of the Properties area.  See :doc:`/areas/properties/puppet_tab`.  Changing it is an undoable step that the History area labels ``Set Runtime Target``.
 
 .. figure:: /images/files/runtime_target.png
 
@@ -83,7 +83,7 @@ Target List
 Gated Features
 ==============
 
-Each feature is available starting with the listed target.  The names here are the ones shown in the Properties editor.
+Each feature is available starting with the listed target.  The names here are the ones shown in the Properties area.
 
 .. list-table::
 	:header-rows: 1
@@ -121,9 +121,6 @@ Each feature is available starting with the listed target.  The names here are t
 	* - Part Composite (Offscreen Drawing)
 	  - Cubism 5.3
 	  - Isolated parts, which draw into an offscreen buffer.
-	* - Parameter Repeat
-	  - Cubism 5.3
-	  - Parameters that repeat.
 	* - Art Path
 	  - No Target
 	  - Umamo does not support this feature and it is for informational purposes only.  This is an editor only feature from the Cubism Editor and is not supported by any runtime.
@@ -133,7 +130,7 @@ What Gating Does and Does Not Do
 
 What a restricted target does in the editor:
 
-* Controls for a whole feature are hidden.  The Multiply Color and Screen Color rows, the invert-mask row, the bilinear option of a warp deformer, and the composite rows of an isolated part are not shown.  :guilabel:`Add Blend Shape Parameter` is also missing from the Parameters editor's menus.
+* Controls for a whole feature are hidden.  The Multiply Color and Screen Color rows, the invert-mask row, the bilinear option of a warp deformer, and the composite rows of an isolated part are not shown.  :guilabel:`Add Blend Shape Parameter` is also missing from the Parameters area's menus.
 * Lists of choices are reduced to what the target supports.  The blend modes and alpha blend modes are limited to the older ones and :guilabel:`Isolated` is no longer offered as a group mode.
 * A new warp deformer is created with the older method.
 * When the model has a value selected that is not supported by the current runtime, a control that would normally be hidden will remain visible.  Changing the value from an unsupported value will then hide the control.  For example, if :guilabel:`Group Mode` :guilabel:`Isolated` is selected while a runtime target lower than 5.3 is selected, the :guilabel:`Isolated` value will remain visible until it is changed to another supported value.
@@ -147,7 +144,7 @@ A MOC3 export is the only place where a target removes anything.  It writes a fi
 
 .. seealso::
 
-	* :doc:`/editors/properties/document_tab`
+	* :doc:`/areas/properties/puppet_tab`
 	* :doc:`/files/cubism_interchange`
 	* :doc:`/files/exporting`
 	* :doc:`/modelling/blending_and_masking`
