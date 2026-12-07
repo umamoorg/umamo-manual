@@ -20,14 +20,14 @@ Added
 * **Keymap, UI** - :guilabel:`Hide Unselected` (:kbd:`Shift-H`) and :guilabel:`Unhide All` (:kbd:`Alt-H`) are new commands.
 * **Operation Strip** - Grabbing lattice points now has a :guilabel:`Move Depth` option.
 * **Outliner** - Deformers now have a visibility toggle.
-* **Parameters** - The context menu of a parameter has a :guilabel:`Control` submenu, to override the preference with a slider, dial, pad, or two dials.
-* **Parameters** - Repeating parameters are now implemented.  They show a circular dial and draw in their own accent color.
+* **Parameters** - The context menu of a parameter has a :guilabel:`Control` submenu, to override the setting with a slider, dial, pad, or two dials.
+* **Parameters** - Repeating parameters are now implemented.  They show a circular dial and draw in their own accent color.  See :doc:`/rigging/parameters`.
 * **Parameters** - Dragging the slider or the 2D pad of a repeating parameter past an end wraps the pointer around to the other end.
 * **Parameters** - The 2D pad shows the keys of its parameters as lines and pips.  Hold :kbd:`Ctrl` while dragging to snap to them.
 * **Parameters** - Each parameter can now hold a note.  Umamo also handles the parameter description field of a CMO3.
 * **Pose Mode** - 3D Depth Rotation can change the lattice surface shape between unchanged, flat, cylinder, or sphere.
 * **Pose Mode** - 3D Depth Rotation can set the Y axis depth forwards or backwards, to set the Y origin of a warp lattice rotation.
-* **Pose Mode** - :guilabel:`To Shape (Cylinder)` and :guilabel:`To Shape (Sphere)` bend the lattice of a warp deformer into those shapes.
+* **Pose Mode** - :guilabel:`To Shape (Cylinder)` and :guilabel:`To Shape (Sphere)` bend the lattice of a warp deformer into those shapes.  See :doc:`/rigging/depth_rotation`.
 * **Properties** - The relation pickers (:guilabel:`Masked By`, :guilabel:`Parent Deformer`, and :guilabel:`Parent Part`) now have context menus.
 * **Properties** - The :guilabel:`Parent Deformer` relation picker can now pick from the deformers in the 2D Viewport and the Outliner.
 * **Settings** - The keybindings interface has been revamped, with categories and search.
@@ -47,7 +47,7 @@ Changed
 * **Parameters** - Scrubbing the number field of a parameter now previews the pose live.
 * **Settings** - The unused Off-key colors have been removed from the Mesh Editing colors.
 * **Settings** - The Settings window has been redesigned to match the rest of the interface, and settings now have tooltip descriptions.
-* **UI** - Clicking the decrease and increase chevrons on a number input now changes it by a tenth of a step.
+* **UI** - Clicking the decrease and increase chevrons on the value field of a parameter now changes it by about a tenth of its range.
 * **UI** - Dragging a workspace tab now slides the other tabs aside to show where it will land.
 * **UI** - A menu bar entry or a command button is now grayed out exactly when its command is unavailable, such as :menuselection:`File --> Import --> Artwork…` with a MOC3 open.
 * **UI** - Pie menus now place their choices clockwise from West in numerical order, so that the numeric input choice is in the same place on every pie menu.
