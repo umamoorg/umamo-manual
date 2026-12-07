@@ -1,9 +1,15 @@
 # Builds the manual and publishes it to GitHub Pages, which serves it at
 # https://docs.umamo.org/.
 #
-# Every pull request runs the same strict build as `make check`.  Only a push
-# to master, or a manual run on master, deploys.  A build that fails never
-# deploys, so the last good version stays online.
+# `make site` builds every version in every language (see
+# publish/build_site.py): master as /en/stable/, and each older version from its
+# newest tag, such as /en/0.5/ from v0.5.0.  Its English build of master is as
+# strict as `make check`.
+#
+# Every pull request runs the same build.  Only a push to master, or a manual
+# run on master, deploys.  A build that fails never deploys, so the last good
+# version stays online.  Pushing a tag does not deploy: after tagging a fix to
+# an older version, run this workflow on master.
 name: Manual
 
 on:
@@ -24,9 +30,12 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      # The older versions are built from their tags, so fetch the whole
+      # history.  The build stops if the clone is shallow.
       - name: Check out the repository
         uses: actions/checkout@v7
         with:
+          fetch-depth: 0
           persist-credentials: false
 
       - name: Set up Python
@@ -39,17 +48,18 @@ jobs:
       - name: Install the build dependencies
         run: python -m pip install -r requirements.txt
 
-      # Warnings are errors.  Without a .venv, the Makefile uses the
-      # sphinx-build that pip just installed.
-      - name: Build the manual
-        run: make check
+      # Warnings in the English build of the checked-out branch are errors.
+      # Without a .venv, the Makefile uses the Python that pip installed into.
+      - name: Build the site
+        run: make site
 
-      # Dotfiles (.buildinfo, .doctrees) are left out of the upload.
+      # build/site has no dotfiles: the doctrees stay in build/site-work, and
+      # build_site.py removes each .buildinfo.
       - name: Upload the site
         if: github.ref == 'refs/heads/master'
         uses: actions/upload-pages-artifact@v5
         with:
-          path: build/html
+          path: build/site
 
   deploy:
     if: github.ref == 'refs/heads/master'

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<!-- GitHub Pages serves this page for any address that has no file.
+     publish/build_site.py fills in the placeholders.  The script sends the
+     reader on when it can tell where the page went:
+
+     * /<language>/<stable's number>/... goes to /<language>/stable/...
+     * a version that lacks the language goes to the same version in English
+     * a version that is no longer published goes to the newest version that
+       has the page
+     * an address with no language goes to /en/<version>/..., in the newest
+       version that has the page; these are the addresses from before the
+       manual had versions
+
+     Every address it sends the reader to has a language and a version, which
+     is why it can never send a reader around in a circle. -->
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="robots" content="noindex">
+	<title>Page Not Found - Umamo Manual</title>
+	<script>
+	(function () {
+		"use strict";
+		var site = ${site};
+		var base = site.base;
+		var path = location.pathname;
+
+		if (path.indexOf(base) !== 0) {
+			return;
+		}
+
+		var rest = path.slice(base.length);
+		var parts = rest.split("/");
+
+		function find(slug) {
+			for (var i = 0; i < site.versions.length; i++) {
+				if (site.versions[i].slug === slug) {
+					return site.versions[i];
+				}
+			}
+			return null;
+		}
+
+		function has(list, item) {
+			return list.indexOf(item) >= 0;
+		}
+
+		// The pages an address can mean: "rigging/" is rigging/index.html,
+		// and "rigging" may be rigging.html or rigging/index.html.
+		function candidates(page) {
+			if (page === "" || page.charAt(page.length - 1) === "/") {
+				return [page + "index.html"];
+			}
+
+			var dot = page.lastIndexOf(".");
+
+			if (dot > page.lastIndexOf("/")) {
+				var extension = page.slice(dot);
+
+				if (extension === ".md" || extension === ".rst" || extension === ".txt") {
+					return [page.slice(0, dot) + ".html"];
+				}
+
+				return [page];
+			}
+
+			return [page + ".html", page + "/index.html"];
+		}
+
+		// The newest version with one of the pages, as a site path.
+		function newest(language, page, versions) {
+			var pages = candidates(page);
+
+			for (var i = 0; i < versions.length; i++) {
+				for (var j = 0; j < pages.length; j++) {
+					if (has(versions[i].pages, pages[j])) {
+						var slug = has(versions[i].languages, language) ? language : "en";
+						return slug + "/" + versions[i].slug + "/" + pages[j];
+					}
+				}
+			}
+
+			return null;
+		}
+
+		function route() {
+			var first = parts[0];
+
+			if (has(site.languages, first)) {
+				var slug = parts[1] || "";
+				var page = parts.slice(2).join("/");
+
+				if (slug === site.stableNumber) {
+					return first + "/stable/" + page;
+				}
+
+				var version = find(slug);
+
+				if (version) {
+					return has(version.languages, first) ? null : "en/" + slug + "/" + page;
+				}
+
+				// The end-of-text sign is written twice; build_site.py makes it one.
+				if (!/^\d+\.\d+$$/.test(slug)) {
+					page = parts.slice(1).join("/");
+				}
+
+				return newest(first, page, site.versions);
+			}
+
+			if (first === site.stableNumber) {
+				return "en/stable/" + parts.slice(1).join("/");
+			}
+
+			if (find(first)) {
+				return "en/" + rest;
+			}
+
+			return newest("en", rest, site.versions);
+		}
+
+		var target = route();
+
+		if (target) {
+			document.documentElement.style.visibility = "hidden";
+			location.replace(base + target + location.search + location.hash);
+		}
+	})();
+	</script>
+	<style>
+		:root {
+			color-scheme: light dark;
+			font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+			line-height: 1.5;
+		}
+		main {
+			margin: 4rem auto;
+			max-width: 40rem;
+			padding: 0 1rem;
+		}
+	</style>
+</head>
+<body>
+	<main>
+		<h1>Page Not Found</h1>
+		<p>This page is not in the Umamo Manual.  It may have moved, or the address may be mistyped.</p>
+		<p><a href="${home}">Go to the start of the manual</a></p>
+	</main>
+</body>
+</html>

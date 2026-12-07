@@ -60,6 +60,25 @@ This builds the manual again, but it treats every warning as an error and is str
 
 A page that has not been written yet shows a box for its ``todo``.  That is expected, and it is not a warning.
 
+Previewing the Published Site
+=============================
+
+docs.umamo.org holds every version of the manual in every language with menus to switch between them.  To build the whole site the same way, run:
+
+.. code-block:: bash
+
+	make site
+
+The result is in ``build/site``.  The current source is built as ``/en/stable/``, and each older version is built from its newest Git tag, such as ``/en/0.5/`` from the tag ``v0.5.0``.  A language is built once it has a translation.  This needs a full clone of the repository, because a shallow clone has no tags.  The English build of the current source is as strict as ``make check``.
+
+To look at the site, serve it with:
+
+.. code-block:: bash
+
+	make serve-site
+
+This serves the site at http://127.0.0.1:8000 in the same way that GitHub Pages does, so that addresses from before the manual had versions are sent to the right page.  If ``make livehtml`` is already running on that port, run ``make serve-site PORT=8001``.  On Windows, run ``.venv\Scripts\python publish\build_site.py`` and then ``.venv\Scripts\python publish\serve.py``.
+
 Project Layout
 ==============
 
@@ -74,12 +93,12 @@ Project Layout
 	  - Static files for the HTML output, such as CSS and the logo.
 	* - ``locale/``
 	  - Translation catalogs: ``locale/<language>/LC_MESSAGES/*.po``.
+	* - ``publish/``
+	  - The published site: the script that builds every version and language, the menus, the redirects, and a server to preview it.
 	* - ``requirements.txt``
-	  - What it takes to build the manual.  Read the Docs installs this file.
+	  - What it takes to build the manual.  The GitHub Pages workflow installs this file.
 	* - ``requirements-dev.txt``
 	  - The same, plus ``sphinx-autobuild`` and ``sphinx-intl``.
-	* - ``.readthedocs.yaml``
-	  - The Read the Docs build.
 	* - ``.editorconfig``
 	  - Editor settings.  reStructuredText is indented with tabs.
 

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<!-- The root of the published manual.  publish/build_site.py fills in the
+     placeholders.  It sends the reader to the start page of the language they
+     chose last time, or else of their browser's language, or else English. -->
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Umamo Manual</title>
+	<link rel="canonical" href="${canonical}">
+	<noscript><meta http-equiv="refresh" content="0; url=${fallback}"></noscript>
+	<script>
+	(function () {
+		"use strict";
+		var targets = ${targets};
+		var wanted = [];
+
+		try {
+			var chosen = localStorage.getItem("umamo-language");
+
+			if (chosen) {
+				wanted.push(chosen);
+			}
+		} catch (error) {
+			// Storage can be turned off.
+		}
+
+		var browser = navigator.languages || [navigator.language || ""];
+
+		for (var i = 0; i < browser.length; i++) {
+			var code = String(browser[i]).toLowerCase().replace(/_/g, "-");
+			wanted.push(code, code.split("-")[0]);
+		}
+
+		var target = targets.en;
+
+		for (var j = 0; j < wanted.length; j++) {
+			if (Object.prototype.hasOwnProperty.call(targets, wanted[j])) {
+				target = targets[wanted[j]];
+				break;
+			}
+		}
+		location.replace(target + location.hash);
+	})();
+	</script>
+</head>
+<body>
+	<p><a href="${fallback}">Umamo Manual</a></p>
+</body>
+</html>
