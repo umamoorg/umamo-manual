@@ -31,7 +31,7 @@ To set your own limits instead, use the ``-Xms`` and ``-Xmx`` options:
 
 	java -Xms512m -Xmx2g -jar umamo-<target>-<version>.jar
 
-The log records the limit that every session got.  Near the top is a line such as ``started from the jar umamo-linux-x64-0.5.0.jar; the heap may grow to 8192 MiB``.  See :doc:`/troubleshooting/reporting_bugs`.
+The log records the limit that every session got.  Near the top is a line such as ``started from the jar umamo-linux-x64-0.6.0.jar; the heap may grow to 8192 MiB``.  See :doc:`/troubleshooting/reporting_bugs`.
 
 How much memory do you need?  The web site gives 16 GB as the minimum and 32 GB or more as the recommended amount.  8 GB has been tested, but heavy models with many layers and large atlases can run out of memory.  A model with three 8192 by 8192 pixel atlas pages needs about 1.3 GB just to export.  The puppet that is open, the viewport, and everything else need memory on top of that.  See :doc:`/getting_started/system_requirements`.
 

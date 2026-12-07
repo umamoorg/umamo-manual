@@ -9,7 +9,7 @@ Check your computer against :doc:`/getting_started/system_requirements` first.  
 Choosing a Download
 ===================
 
-In a file name, ``<version>`` is the version number.  For example, ``0.5.0``.
+In a file name, ``<version>`` is the version number.  For example, ``0.6.0``.
 
 .. list-table::
 	:header-rows: 1

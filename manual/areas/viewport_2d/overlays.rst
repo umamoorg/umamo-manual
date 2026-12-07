@@ -14,7 +14,7 @@ The overlay controls are at the end of the header of a 2D Viewport or UV Editor:
 
 Hover over an entry in the list for a description.
 
-.. figure:: /images/areas/viewport_overlays.png
+.. figure:: /images/areas/viewport_overlays.webp
 
 	The Viewport Overlays list.
 

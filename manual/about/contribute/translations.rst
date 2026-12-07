@@ -7,7 +7,7 @@ There are two things to translate: Umamo's interface, and this manual.  Human tr
 Languages Today
 ===============
 
-Umamo's interface is available in four languages.
+Umamo's interface is available in seven languages.
 
 .. list-table::
 	:header-rows: 1
@@ -20,13 +20,22 @@ Umamo's interface is available in four languages.
 	  - Everything.  It is the default.
 	* - Japanese
 	  - 日本語
-	  - Almost everything.
+	  - Everything.
 	* - Korean
 	  - 한국어
-	  - A little over half.
+	  - Everything.
 	* - French
 	  - Français
-	  - About two thirds.
+	  - Everything.
+	* - Simplified Chinese
+	  - 简体中文
+	  - A little over half.
+	* - Traditional Chinese
+	  - 繁體中文
+	  - Nothing yet.  It is in the list, and the interface stays in English.
+	* - Indonesian
+	  - Bahasa Indonesia
+	  - Everything.
 
 These figures are for Umamo |release|.  Translators are thanked on the :doc:`Credits </appendices/credits>` page.
 

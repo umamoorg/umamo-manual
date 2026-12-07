@@ -252,7 +252,7 @@ UMA is a new format and it is still changing while Umamo is in development.
 
 .. warning::
 
-	Version 0.5.0 changed how mesh positions are stored.  UMA files saved by version 0.4.0 that hold meshes cannot be read by version 0.5.0.  Keep a copy of the original artwork or Cubism files that those puppet files were made from.
+	Version 0.5.0 changed how mesh positions are stored.  UMA files saved by version 0.4.0 that hold meshes cannot be read by version 0.5.0 or later.  Keep a copy of the original artwork or Cubism files that those puppet files were made from.
 
 .. seealso::
 

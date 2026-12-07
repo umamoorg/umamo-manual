@@ -116,7 +116,7 @@ Context Menu
 
 Right-click in the viewport to open a menu of common commands for the current mode.  Entries that open a pie show its choices as a submenu.
 
-.. figure:: /images/areas/viewport_context_menu.png
+.. figure:: /images/areas/viewport_context_menu.webp
 
 	The context menu in Edit Mode.
 

@@ -16,6 +16,7 @@ Thank you to the people who translated the interface of Umamo.
 
 * **한국어 / Korean:** Nyaro.
 * **Français / French:** skueee (Robin Brams).
+* **Bahasa Indonesia / Indonesian:** Karkovb and ARS.
 
 Human translations for more languages are wanted.  See :doc:`/about/contribute/translations`.
 
