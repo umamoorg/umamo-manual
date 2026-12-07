@@ -2,9 +2,9 @@
 Menus
 *****
 
-The menu bar is at the top left of the window, before the workspace tabs.  It has four menus: File, Edit, Workspace, and Help.  The menus are built into Umamo and do not use the native operating system menus.  To open a menu, click on a name once.  With a  menu open move the cursor along the menu to highlight menu entries and click on them to select them.  :kbd:`Escape` closes the open menu.
+The menu bar is at the top left of the window, before the workspace tabs.  It has five menus: File, Edit, Select, Workspace, and Help.  The menus are built into Umamo and do not use the native operating system menus.  To open a menu, click on a name once.  With a  menu open move the pointer along the menu to highlight menu entries and click on them to select them.  :kbd:`Escape` closes the open menu.
 
-A menu entry that cannot be select will be greyed out.  An entry with a small arrow opens a submenu.  The shortcut of a entry, if it has one, is written at its right side.  The shortcuts shown are those of the keymap preset used to invoke the command and this page gives those of the default preset.  See :doc:`/interface/keymap`.
+A menu entry is greyed out for as long as its command cannot run, such as :menuselection:`File --> Import --> Artwork…` while a MOC3 is open.  An entry with a small arrow opens a submenu.  The shortcut of a entry, if it has one, is written at its right side.  The shortcuts shown are those of the keymap preset used to invoke the command and this page gives those of the default preset.  See :doc:`/interface/keymap`.
 
 Every entry is also a command in the command palette, so any of them can be run without the menu.  See :doc:`/interface/command_palette`.
 
@@ -39,7 +39,7 @@ File
 	  - —
 	  - A submenu.  See below.
 	* - :guilabel:`Exit`
-	  - —
+	  - :kbd:`Ctrl-Q`
 	  - Closes Umamo, after asking about unsaved changes.
 
 The first five rows work on UMA files.  See :doc:`/files/uma`.  The window's close button and the quit command of your system do what :guilabel:`Exit` does.
@@ -105,6 +105,34 @@ Edit
 
 The History area lists the steps and can jump to any of them.  See :doc:`/areas/history`.  The settings are described in :doc:`/interface/settings`.
 
+Select
+======
+
+.. list-table::
+	:header-rows: 1
+
+	* - Entry
+	  - Shortcut
+	  - Does
+	* - :guilabel:`Select All`
+	  - :kbd:`A`
+	  - Selects everything.
+	* - :guilabel:`Invert Selection`
+	  - :kbd:`Ctrl-I`
+	  - Selects what was not selected, and deselects what was.
+	* - :guilabel:`Select All of Type`
+	  - —
+	  - A submenu.  Replaces the selection with every object of one kind.
+	* - :guilabel:`Invert Selection of Type`
+	  - —
+	  - A submenu.  Inverts the selection among the objects of one kind, and leaves the other kinds as they are.
+
+Both submenus list :guilabel:`Parts`, :guilabel:`Drawables`, :guilabel:`Warp Deformers`, and :guilabel:`Rotation Deformers`.  They work in Object Mode and are greyed out in the other modes.  The command palette lists them with full names, such as :guilabel:`Select All Parts` and :guilabel:`Invert Drawable Selection`.  See :doc:`/modelling/selecting`.
+
+.. figure:: /images/interface/select_menu.png
+
+	The Select menu and its Select All of Type submenu.
+
 Workspace
 =========
 
@@ -126,6 +154,15 @@ Workspace
 	* - :guilabel:`Reset Workspace`
 	  - —
 	  - Puts the current workspace back to its starting layout.
+	* - :guilabel:`Rename`
+	  - —
+	  - Opens the name on the tab of the current workspace for editing.
+	* - :guilabel:`Duplicate`
+	  - —
+	  - Adds a copy of the current workspace, with ``copy`` after its name.
+	* - :guilabel:`Delete`
+	  - —
+	  - Removes the current workspace.  Greyed out when it is the only one.
 	* - :guilabel:`Import Workspace…`
 	  - —
 	  - Reads a workspace or all workspaces from a file.
@@ -168,6 +205,7 @@ Help
 .. seealso::
 
 	* :doc:`/interface/workspaces`
+	* :doc:`/modelling/selecting`
 	* :doc:`/files/uma`
 	* :doc:`/files/exporting`
 	* :doc:`/interface/settings`
