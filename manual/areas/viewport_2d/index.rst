@@ -16,8 +16,8 @@ Layout
 
 * **Header** - A strip across the top with the mode and the editing controls.  See `Header Controls`_.
 * **Toolbar** - A column of tools at the left edge.  See `Toolbar`_.
-* **Sidebar** - Sections at the right edge that are closed by default.  See :doc:`/areas/viewport_2d/sidebar`.
-* **HUD** - The active object at the top left, the zoom at the bottom left, and a badge at the top center during a transform.  See `HUD`_.
+* **Sidebar** - Sections at the right edge.  See :doc:`/areas/viewport_2d/sidebar`.
+* **HUD** - The active object at the top left, the zoom at the bottom left, a badge at the top center during a transform, and a depth inset at the bottom right during a rotate in depth.  See `HUD`_.
 * **Operation strip** - Appears at the bottom left after an operation has run.
 
 .. figure:: /images/areas/viewport_layout.png
@@ -95,7 +95,7 @@ The toolbar is the short collapsible column at the left edge.  Its five buttons 
 
 Despite their names, the three transform buttons work on whole objects in Object Mode and on lattice points in Pose Mode.  See :doc:`/modelling/transforming`.
 
-:kbd:`T` toggles the toolbar for the area under the pointer.  :guilabel:`Show Toolbar by Default` in :doc:`/interface/settings` sets whether new areas show it.
+:kbd:`T` toggles the toolbar for the area under the pointer.  :guilabel:`Toolbar`, under :guilabel:`Show by Default` in :doc:`/interface/settings`, sets whether new areas show it.  During a rotate in Pose Mode, :kbd:`T` changes the surface instead.  See :doc:`/rigging/depth_rotation`.
 
 Selecting in Object Mode
 ========================
@@ -123,17 +123,27 @@ Right-click in the viewport to open a menu of common commands for the current mo
 Object Mode
 -----------
 
-:guilabel:`Duplicate`, :guilabel:`Toggle Visibility`, :guilabel:`Snap`, :guilabel:`Generate Mesh from Art`, :guilabel:`Generate Quad Mesh`, :guilabel:`Create Warp Deformer`, and :guilabel:`Frame Selected`.
+:guilabel:`Duplicate`, :guilabel:`Toggle Visibility`, :guilabel:`Hide Unselected`, :guilabel:`Unhide All`, :guilabel:`Select`, :guilabel:`Snap`, :guilabel:`Generate Mesh from Art`, :guilabel:`Generate Quad Mesh`, :guilabel:`Create Warp Deformer`, and :guilabel:`Frame Selected`.
+
+:guilabel:`Select` is a submenu with everything that the Select menu of the menu bar contains.  See :doc:`/interface/menus`.
+
+.. figure:: /images/areas/viewport_context_menu_object.webp
+
+	The context menu in Object Mode.
 
 Edit Mode
 ---------
 
-:guilabel:`Merge Vertices`, :guilabel:`Connect Vertices`, :guilabel:`Duplicate`, :guilabel:`Select All`, :guilabel:`Invert Selection`, :guilabel:`Select Linked`, :guilabel:`Snap`, :guilabel:`Generate Mesh from Art`, :guilabel:`Generate Quad Mesh`, :guilabel:`Subdivide Lattice`, and :guilabel:`Frame Selected`.
+:guilabel:`Merge Vertices`, :guilabel:`Connect Vertices`, :guilabel:`Duplicate`, :guilabel:`Select`, :guilabel:`Snap`, :guilabel:`Generate Mesh from Art`, :guilabel:`Generate Quad Mesh`, :guilabel:`Subdivide Lattice`, and :guilabel:`Frame Selected`.
+
+The :guilabel:`Select` submenu has :guilabel:`Select All`, :guilabel:`Invert Selection`, and :guilabel:`Select Linked`.
 
 Pose Mode
 ---------
 
-:guilabel:`Insert Key`, :guilabel:`Delete Key`, :guilabel:`Insert Key by Type`, :guilabel:`Clear Pose Edits`, :guilabel:`Select All`, :guilabel:`Invert Selection`, :guilabel:`Snap`, and :guilabel:`Frame Selected`.
+:guilabel:`Insert Key`, :guilabel:`Delete Key`, :guilabel:`Insert Key by Type`, :guilabel:`Clear Pose Edits`, :guilabel:`Select`, :guilabel:`Snap`, and :guilabel:`Frame Selected`.
+
+The :guilabel:`Select` submenu has :guilabel:`Select All` and :guilabel:`Invert Selection`.
 
 Rip and Vertex Slide are not in the menu because they depend on the position of the pointer.
 
@@ -147,7 +157,8 @@ HUD
 
 * **Active object** - At the top left.  Shows the active drawable as ``Part | Name`` with its parent deformer below it.  For a warp deformer it shows the deformer, its part, and its parent deformer.
 * **Zoom** - At the bottom left, as a percentage.
-* **Operator badge** - At the top center during a transform.  Shows the transform, the locked axis if any, and whether proportional editing is in use.
+* **Operator badge** - At the top center during a transform.  Shows the transform, the locked axis if any, and whether proportional editing is in use.  For a rotate in depth the axis reads ``About X`` or ``About Z``.
+* **Depth inset** - At the bottom right while a rotate in Pose Mode turns about a locked axis.  It draws the pivot behind or in front of the art, over a line such as ``Depth 40 px · Cylinder``.  See :doc:`/rigging/depth_rotation`.
 
 The active object and zoom can be hidden with the :guilabel:`General Information` overlay.  The badge is always shown.
 
@@ -187,8 +198,8 @@ These are the shortcuts of the default keymap for the 2D Viewport.  The full lis
 	  - Select Linked under Cursor, Select Linked
 	* - :kbd:`Alt-Q`
 	  - Switch Editing Object
-	* - :kbd:`H`
-	  - Toggle Visibility
+	* - :kbd:`H`, :kbd:`Shift-H`, :kbd:`Alt-H`
+	  - Toggle Visibility, Hide Unselected, Unhide All
 	* - :kbd:`Shift-D`
 	  - Duplicate
 	* - :kbd:`M`, :kbd:`J`, :kbd:`V`, :kbd:`Shift-V`
@@ -214,5 +225,6 @@ These are the shortcuts of the default keymap for the 2D Viewport.  The full lis
 	* :doc:`/areas/viewport_2d/overlays`
 	* :doc:`/modelling/modes`
 	* :doc:`/modelling/selecting`
+	* :doc:`/rigging/depth_rotation`
 	* :doc:`/interface/pie_menus`
 	* :doc:`/interface/operation_strip`
