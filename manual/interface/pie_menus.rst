@@ -9,7 +9,7 @@ Using a Pie
 
 Press the key of a pie.  The ring opens centered on the pointer, with its name in the middle and up to eight choices around it.  If the pointer is near the edge of the window, the ring moves in so that it fits.
 
-.. figure:: /images/interface/pie_menu.png
+.. figure:: /images/shared/snap_pie.png
 
 	The Snap pie, with its eight choices and their numbers.
 

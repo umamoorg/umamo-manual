@@ -11,7 +11,7 @@ Press :kbd:`Ctrl-P`.  The default keymap also opens it with :kbd:`Space`, and th
 
 The palette opens near the top of the window, over everything, with the search field ready for typing.
 
-.. figure:: /images/interface/command_palette.png
+.. figure:: /images/interface/command_palette.webp
 
 	The command palette.
 

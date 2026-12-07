@@ -11,7 +11,7 @@ Snapping in Umamo is done with commands.  A snap happens once when it is chosen:
 
 There are eight snaps in the 2D Viewport and seven in the UV Editor.  They are in the Snap pie on :kbd:`Shift-S`, the snap menu in the header of the area, and the command palette.
 
-.. figure:: /images/modelling/snap_pie.png
+.. figure:: /images/shared/snap_pie.png
 
 	The Snap pie in the 2D Viewport.
 

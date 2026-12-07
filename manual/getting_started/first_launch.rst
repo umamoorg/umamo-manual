@@ -11,7 +11,7 @@ Quick Setup opens over the window the first time Umamo launches when there is no
 
 To open it again, choose :menuselection:`Help --> Quick Setup…` or you can change the settings later in :menuselection:`Edit --> Settings…`, in the :guilabel:`Interface` category.
 
-.. figure:: /images/getting_started/quick_setup.png
+.. figure:: /images/getting_started/quick_setup.webp
 
 	Quick Setup.
 
