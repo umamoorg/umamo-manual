@@ -19,3 +19,12 @@ figure.sphinx-contrib-video-container > video {
 	margin: 0 auto;
 	max-width: 100%;
 }
+
+/*
+ * The cards on the front page.  Crop every picture to 16:9, so that
+ * screenshots of different sizes line up in the grid.
+ */
+.index-cards .sd-card-img-top {
+	aspect-ratio: 16 / 9;
+	object-fit: cover;
+}

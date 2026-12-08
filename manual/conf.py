@@ -54,7 +54,7 @@ gettext_compact = False
 # -- HTML output -------------------------------------------------------------
 
 html_theme = "furo"
-html_title = f"Umamo Manual {version}"
+html_title = f"Umamo {version} Manual"
 # Where the manual is published (see .github/workflows/pages.yml).  Sphinx
 # uses it for the canonical link on every page.  publish/build_site.py sets it
 # again for each language and version, such as /en/0.5/.

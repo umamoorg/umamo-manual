@@ -152,5 +152,3 @@ Pages Not Yet Available
 =======================
 
 Some pages describe a feature that Umamo does not have yet.  They start with a ``Not yet available`` admonition and outline Current Status, What Works Today, and Planned.  A page for a feature that works, but not completely, ends with a Current Limitations section instead.
-
-.. todo:: Write the rest of the guide: tone.

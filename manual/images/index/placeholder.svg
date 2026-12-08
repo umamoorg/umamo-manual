@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+	<rect width="640" height="360" fill="#c9ced6"/>
+	<g fill="none" stroke="#7a828e" stroke-width="8" stroke-linejoin="round">
+		<rect x="260" y="110" width="120" height="90" rx="8"/>
+		<path d="M268 190 l34 -38 l24 26 l14 -14 l32 26"/>
+	</g>
+	<circle cx="350" cy="138" r="10" fill="#7a828e"/>
+	<text x="320" y="250" fill="#5b636e" font-family="sans-serif" font-size="26" text-anchor="middle">Screenshot needed</text>
+</svg>
